@@ -19,7 +19,7 @@ But I don't want to start yet another physical collection of stuff, when every r
 - lyrics available in sync with the music
 - choose the turntable finish and simulated vinyl crackle
 
-The app lives at <a target="_blank" href="https://mco.dev/turntable">mco.dev/turntable</a>. Here's a video demo:
+Here's a video demo:
 
 <br>
 
@@ -27,4 +27,4 @@ The app lives at <a target="_blank" href="https://mco.dev/turntable">mco.dev/tur
 
 As with all my apps, Turntable is free, ad-free and tracker-free. It has no server of its own: it talks only to Spotify, and to LRCLIB for lyrics.
 
-Try it at mco.dev/turntable (source on GitHub). Playing music needs Spotify Premium and your own free Spotify developer Client ID; Settings shows how to get one in about two minutes. No Premium? Click one of the demo records to see the whole show, minus the music.
+Try it at <a target="_blank" href="https://mco.dev/turntable">mco.dev/turntable</a> (source on <a target="_blank" href="https://github.com/mco-gh/turntable">GitHub</a>). Playing music needs Spotify Premium and your own free Spotify developer Client ID; Settings shows how to get one in about two minutes. No Premium? Click one of the demo records to see the whole show, minus the music.
