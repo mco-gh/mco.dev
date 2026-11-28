@@ -52,3 +52,6 @@
 [submodule "static/mpsg"]
 	path = static/mpsg
 	url = https://github.com/mco-gh/mpsg.git
+[submodule "static/turntable"]
+	path = static/turntable
+	url = https://github.com/mco-gh/turntable.git

@@ -168,6 +168,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "turntable") }}
+    <li class="ac-app">
+      <a href="/turntable/" target="_blank">
+        <img src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers, playing a demo record" width="1280" height="860" loading="lazy">
+        <strong>Turntable</strong>
+        <span>Any album on Spotify, played the old way</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>
