@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music", "Turntable"]
+tags = ["music", "Turntable", "Vinyl", "Spotify"]
 title = "Virtual Turntable"
 date = "2026-11-28"
 coverImage = "/img/turntable.png"
@@ -15,8 +15,8 @@ But I don't want to start yet another physical collection of stuff, when every r
 <br>
 
 - full Spotify search for albums (and optionally singles and EPs)
-- animated placement of platters and tone arm movement
-- lyrics available in synch with the music
+- animated placement of records and tone arm movement
+- lyrics available in sync with the music
 - choose the turntable finish and simulated vinyl crackle
 
 The app lives at <a target="_blank" href="https://mco.dev/turntable">mco.dev/turntable</a>. Here's a video demo:
@@ -25,7 +25,6 @@ The app lives at <a target="_blank" href="https://mco.dev/turntable">mco.dev/tur
 
 {{< youtube 89NCp542mXQ >}}
 
-As with all my apps, Turntable is free to use, ad-free, and 100% privacy preserving.
+As with all my apps, Turntable is free, ad-free and tracker-free. It has no server of its own: it talks only to Spotify, and to LRCLIB for lyrics.
 
-**Caveat**: Turntable requires Spotify Premium and a developer client ID (Settings shows how, in about two minutes). Your client ID never leaves your local computer.
-
+Try it at mco.dev/turntable (source on GitHub). Playing music needs Spotify Premium and your own free Spotify developer Client ID; Settings shows how to get one in about two minutes. No Premium? Click one of the demo records to see the whole show, minus the music.
