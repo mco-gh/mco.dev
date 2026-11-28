@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music", "Turntable", "Vinyl", "Spotify"]
+tags = ["music", "turntable", "vinyl", "spotify"]
 title = "Virtual Turntable"
 date = "2026-11-28"
 coverImage = "/img/turntable.png"
