@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music", "Turnable"]
+tags = ["music", "Turntable"]
 title = "Virtual Turntable"
 date = "2026-11-28"
 coverImage = "/img/turntable.png"
@@ -10,7 +10,7 @@ I grew up in the 60s. The ritual of putting a vinyl record onto a turntable is d
 
 <!--more-->
 
-But I don't want to start yet another physical collection of stuff, when every record I'd ever want to listen to is available online in digital form. So I made the next best thing: **a virtual turntable with all the sights, sounds, and feel of a real turnable**, featuring:
+But I don't want to start yet another physical collection of stuff, when every record I'd ever want to listen to is available online in digital form. So I made the next best thing: **<a target="_blank" href="https://mco.dev/turntable">a virtual turntable with all the sights, sounds, and feel of a real turntable</a>**, featuring:
 
 <br>
 
@@ -19,7 +19,7 @@ But I don't want to start yet another physical collection of stuff, when every r
 - lyrics available in synch with the music
 - choose the turntable finish and simulated vinyl crackle
 
-Here's a video demo:
+The app lives at <a target="_blank" href="https://mco.dev/turntable">mco.dev/turntable</a>. Here's a video demo:
 
 <br>
 
