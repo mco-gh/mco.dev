@@ -55,3 +55,6 @@
 [submodule "static/turntable"]
 	path = static/turntable
 	url = https://github.com/mco-gh/turntable.git
+[submodule "static/pomo"]
+	path = static/pomo
+	url = https://github.com/mco-gh/pomo.git

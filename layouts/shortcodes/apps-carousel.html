@@ -177,6 +177,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "pomo") }}
+    <li class="ac-app">
+      <a href="/pomo/" target="_blank">
+        <img src="/img/apps/pomo.jpg" alt="The Pomo timer: a smiling tomato inside a coral and gold progress ring, mid-way through a focus session" width="1280" height="860" loading="lazy">
+        <strong>Pomo</strong>
+        <span>A cheerful Pomodoro timer</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>

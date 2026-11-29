@@ -287,4 +287,18 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
+<div class="app-card">
+<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h2 id="pomo"><a href="/pomo/">Pomo</a></h2>
+<p class="app-tagline">A cheerful Pomodoro timer</p>
+<p>Focus for 25 minutes, take a short break, and after four rounds take a long one. Every focus session you finish drops a tomato into today's harvest, with a burst of confetti and a little tomato who cheers you on and naps through your long breaks. Each timer has its own colors, and the whole page glides from one to the next. Set your own timers and daily goal, start breaks automatically, pick a chime, marimba or bell, get a notification when time's up, and see your streak and the last week in your stats. It keeps time in a background tab, works offline and can be installed like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), Web Audio for the alerts, the Notifications and Screen Wake Lock APIs, a canvas for the confetti, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/pomo/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pomo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
 </div>
