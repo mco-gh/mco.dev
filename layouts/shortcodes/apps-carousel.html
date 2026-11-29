@@ -33,6 +33,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "turntable") }}
+    <li class="ac-app">
+      <a href="/turntable/" target="_blank">
+        <img src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers, playing a demo record" width="1280" height="860" loading="lazy">
+        <strong>Turntable</strong>
+        <span>Any album on Spotify, played the old way</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "words") }}
     <li class="ac-app">
       <a href="/words/" target="_blank">
@@ -165,15 +174,6 @@
         <img src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy">
         <strong>Modelage</strong>
         <span>From lump of clay to finished sculpture</span>
-      </a>
-    </li>
-    {{- end }}
-    {{- if not (in $skip "turntable") }}
-    <li class="ac-app">
-      <a href="/turntable/" target="_blank">
-        <img src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers, playing a demo record" width="1280" height="860" loading="lazy">
-        <strong>Turntable</strong>
-        <span>Any album on Spotify, played the old way</span>
       </a>
     </li>
     {{- end }}

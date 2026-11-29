@@ -64,6 +64,20 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card">
+<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h2 id="turntable"><a href="/turntable/">Turntable</a></h2>
+<p class="app-tagline">Any album on Spotify, played the old way</p>
+<p>A retro record player for Spotify. Search for any album and click it: the sleeve flies over, the record slides out and drops onto the platter, the tone arm swings across and the needle comes down, and the music streams while the record turns and the arm creeps toward the middle, track by track. Show synced lyrics that follow along line by line, skip tracks and watch the arm move to the right groove, and pick a walnut, teak, white or black turntable, colored or splatter vinyl, 33⅓ or 45, and a little vinyl crackle. Play through your browser or any Spotify Connect speaker. It needs Spotify Premium and your own free Spotify developer Client ID, and you can try the demo records without either.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the Spotify Web API (PKCE sign-in) and Web Playback SDK, LRCLIB synced lyrics, Web Animations, Web Audio for the crackle, SVG</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/turntable/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/turntable" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card">
 <a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h2 id="words"><a href="/words/">Words</a></h2>
@@ -269,20 +283,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/modelage/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/modelage" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card">
-<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h2 id="turntable"><a href="/turntable/">Turntable</a></h2>
-<p class="app-tagline">Any album on Spotify, played the old way</p>
-<p>A retro record player for Spotify. Search for any album and click it: the sleeve flies over, the record slides out and drops onto the platter, the tone arm swings across and the needle comes down, and the music streams while the record turns and the arm creeps toward the middle, track by track. Show synced lyrics that follow along line by line, skip tracks and watch the arm move to the right groove, and pick a walnut, teak, white or black turntable, colored or splatter vinyl, 33⅓ or 45, and a little vinyl crackle. Play through your browser or any Spotify Connect speaker. It needs Spotify Premium and your own free Spotify developer Client ID, and you can try the demo records without either.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the Spotify Web API (PKCE sign-in) and Web Playback SDK, LRCLIB synced lyrics, Web Animations, Web Audio for the crackle, SVG</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/turntable/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/turntable" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
