@@ -5,7 +5,7 @@ url = "/build"
 comments = false
 showMeta = false
 showActions = false
-price = "$200 · €200 · £200"   # shown in the dates list; Stripe charges the buyer's local one
+price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges the buyer's local one
 
 # Published at /build but unlisted: kept out of the home page, tag and
 # archive lists, the RSS feed and the sitemap. Only people with the link find it.
@@ -37,6 +37,9 @@ price = "$200 · €200 · £200"   # shown in the dates list; Stripe charges th
 .bab-hero { margin: 0 0 4rem; padding: 4.8rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
 .post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; }
 .post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2rem; line-height: 1.55; color: rgba(255,255,255,.95); max-width: 56rem; }
+.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.7rem; line-height: 1.5; }
+.bab-charity > span:first-child { font-size: 2.2rem; line-height: 1.2; }
+.post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
 .post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.5rem; font-weight: 600; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
@@ -109,6 +112,7 @@ price = "$200 · €200 · £200"   # shown in the dates list; Stripe charges th
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
+  <p class="bab-charity"><span aria-hidden="true">💚</span> <span><strong>All earnings from this course go to charity:</strong> the charities featured on <a target="_blank" href="https://growingwatermelons.com/">growingwatermelons.com</a>.</span></p>
   <details class="bab-cal" id="dates">
     <summary class="bab-btn">📅 Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
@@ -166,7 +170,7 @@ To be clear about what it isn't: this isn't a programming course, and you won't 
   <div class="bab-fact" style="--c:var(--blue)"><b>6</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hrs</b><small>project time per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$200 · €200 · £200</b><small>in your currency · concessions available</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>in your currency · all earnings to charity</small></div>
 </div>
 
 ## Your teacher
