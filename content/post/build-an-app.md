@@ -131,7 +131,7 @@ Every one of these free apps was built with AI tools, using the same approach yo
 
 ## Why now?
 
-Not long ago, building an app meant months of learning to code first. That's changed. Today's AI agents can plan a project, write the code, fix their own mistakes and put the result online, as long as someone gives them a clear idea and good direction. **That someone is you.** This course teaches you how to be a good director: how to install and use the latest AI tools, describe what you want to build, check what the AI built, and steer it toward what you had in mind.
+Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. That's changed. Today's AI agents can plan a project, write the code, fix their own mistakes and put the result online, as long as someone gives them a clear idea and good direction. **That someone is you.** This course teaches you how to be a good director: how to install and use the latest AI tools, describe what you want to build, check what the AI built, and steer it toward what you had in mind.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
