@@ -22,7 +22,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 [[offerings]]
   start = "2027-02-01"
   schedule = "Mondays, 7–9pm UK time"
-  link = "https://book.stripe.com/aFa14n5Xa9f5gt99jNf3a00"
+  link = "https://book.stripe.com/fZu3cv3P2bnddgX67Bf3a02"
   status = "open"
 [[offerings]]
   start = "2027-03-15"
