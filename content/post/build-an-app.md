@@ -38,13 +38,13 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; text-align: center; }
 .post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2.4rem; line-height: 1.5; color: rgba(255,255,255,.95); max-width: 66rem; }
 .post .post-content .bab-hero > p:first-child { margin-left: auto; margin-right: auto; text-align: center; }
-.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.6rem; line-height: 1.5; }
+.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.8rem; line-height: 1.5; }
 .bab-charity > span:first-child { font-size: 2.2rem; line-height: 1; margin-right: .6rem; vertical-align: -.2rem; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
 /* Banner contents are centred; the dates list that opens below stays left-aligned. */
 .post .post-content .bab-hero .bab-pills { justify-content: center; }
-.post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: .4rem 1rem; text-align: center; }
+.post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: .9rem 1.6rem; text-align: center; }
 .bab .bab-hero .bab-cal > summary.bab-btn { display: flex; width: fit-content; margin: 0 auto; }
 .post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.65rem; font-weight: 600; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
