@@ -38,7 +38,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; text-align: center; }
 .post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2.2rem; line-height: 1.55; color: rgba(255,255,255,.95); max-width: 62rem; }
 .post .post-content .bab-hero > p:first-child { margin-left: auto; margin-right: auto; text-align: center; }
-.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 2rem; line-height: 1.5; }
+.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.9rem; line-height: 1.5; }
 .bab-charity > span:first-child { font-size: 2.2rem; line-height: 1; margin-right: .6rem; vertical-align: -.2rem; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
