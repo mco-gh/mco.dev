@@ -156,11 +156,11 @@ Not long ago, building an app meant months of learning to code first, then weeks
 Each lesson has a short talk, a live demo and time to work on your own project, with a little homework between sessions to keep things moving.
 
 <ol class="bab-weeks">
-  <li style="--c:var(--blue)"><strong>Build your first web page</strong><span>Understand how the web works. You'll make a web page of your own and put it online in the first session.</span></li>
-  <li style="--c:var(--teal)"><strong>From web pages to web apps</strong><span>The building blocks of a web app: front ends, back ends, and when you need each one.</span></li>
-  <li style="--c:var(--violet)"><strong>Assembling your tool kit</strong><span>GitHub, Netlify, and Claude Code.</span></li>
-  <li style="--c:var(--pink)"><strong>Develop and deploy your app</strong><span>A practical workflow for building with AI, saving your work safely on GitHub, and deploying your app with Netlify.</span></li>
-  <li style="--c:var(--green)"><strong>Show and tell</strong><span>Testing, debugging, and cost management. Conclude with show and tell demos of student apps.</span></li>
+  <li style="--c:var(--blue)"><strong>Your first website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
+  <li style="--c:var(--teal)"><strong>Get to know GitHub</strong><span>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</span></li>
+  <li style="--c:var(--violet)"><strong>Deploy your website</strong><span>Open a Netlify account, connect it to your GitHub repo, and deploy your website.</span></li>
+  <li style="--c:var(--pink)"><strong>Build your first app</strong><span>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it with Netlify.</span></li>
+  <li style="--c:var(--green)"><strong>Show and tell</strong><span>Student project demos and maintenance topics.</span></li>
 </ol>
 
 ## Is this course for you?
