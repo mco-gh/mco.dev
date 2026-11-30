@@ -1,5 +1,5 @@
 +++
-description = "A six-week, hands-on course: go from an idea to a working web app you can share, with AI agents doing the heavy lifting."
+description = "A five-week, hands-on course: go from an idea to a working web app you can share, with AI agents doing the heavy lifting."
 title = "Build an App with AI"
 url = "/build"
 comments = false
@@ -15,7 +15,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 
 # Upcoming offerings, listed by the "Upcoming dates" button in the banner.
 # One block per course run, in date order.
-#   start    – first lesson date (YYYY-MM-DD); the last lesson is shown 5 weeks later
+#   start    – first lesson date (YYYY-MM-DD); the last lesson is shown 4 weeks later
 #   schedule – day, time and time zone of the weekly lesson
 #   link     – the Stripe Payment Link for this run (https://book.stripe.com/...)
 #   status   – "open", "full" (shows "Full", no button) or "soon" (shows "Coming soon")
@@ -112,7 +112,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <div class="bab-hero">
   <p>You have an idea for an app. Learn how to build and deploy&nbsp;it, with a link you can share with anyone.</p>
   <ul class="bab-pills">
-    <li>6 weeks x 2 hours</li>
+    <li>5 weeks x 2 hours</li>
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
@@ -151,17 +151,16 @@ Not long ago, building an app meant months of learning to code first, then weeks
   </div>
 </div>
 
-## The six weeks
+## The five weeks
 
 Each lesson has a short talk, a live demo and time to work on your own project, with a little homework between sessions to keep things moving.
 
 <ol class="bab-weeks">
-  <li style="--c:var(--blue)"><strong>Build your first web page</strong><span>How the web works. You'll make a page of your own and put it online in the first session.</span></li>
-  <li style="--c:var(--teal)"><strong>From web pages to web apps</strong><span>The building blocks of a web app: front end, back end and when you need each one.</span></li>
-  <li style="--c:var(--violet)"><strong>Plan and start your app</strong><span>Choosing AI tools, writing good prompts, and turning your idea into a project plan the AI can follow.</span></li>
-  <li style="--c:var(--pink)"><strong>Develop your app</strong><span>A practical workflow for building with AI, adding a back end, and saving your work safely on GitHub.</span></li>
-  <li style="--c:var(--orange)"><strong>Deploy your app</strong><span>Put your app on the web for real, and learn how to keep hosting and AI costs under control.</span></li>
-  <li style="--c:var(--green)"><strong>Show and tell</strong><span>Testing, debugging and next steps. Then everyone demos what they built.</span></li>
+  <li style="--c:var(--blue)"><strong>Build your first web page</strong><span>Understand how the web works. You'll make a web page of your own and put it online in the first session.</span></li>
+  <li style="--c:var(--teal)"><strong>From web pages to web apps</strong><span>The building blocks of a web app: front ends, back ends, and when you need each one.</span></li>
+  <li style="--c:var(--violet)"><strong>Assembling your tool kit</strong><span>GitHub, Netlify, and Claude Code.</span></li>
+  <li style="--c:var(--pink)"><strong>Develop and deploy your app</strong><span>A practical workflow for building with AI, saving your work safely on GitHub, and deploying your app with Netlify.</span></li>
+  <li style="--c:var(--green)"><strong>Show and tell</strong><span>Testing, debugging, and cost management. Conclude with show and tell demos of student apps.</span></li>
 </ol>
 
 ## Is this course for you?
@@ -171,7 +170,7 @@ It's for anyone who's curious and has an idea they'd like to build: a tool, a ho
 To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
 
 <div class="bab-facts">
-  <div class="bab-fact" style="--c:var(--blue)"><b>6</b><small>weekly lessons</small></div>
+  <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hrs</b><small>project time per week</small></div>
   <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>in your currency · all earnings to charity</small></div>

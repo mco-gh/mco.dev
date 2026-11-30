@@ -6,12 +6,12 @@
   <ul class="bab-cal-list">
   {{- range $offerings }}
     {{- $start := time.AsTime .start }}
-    {{- $end := $start.AddDate 0 0 35 }}
+    {{- $end := $start.AddDate 0 0 28 }}
     <li class="bab-cal-row">
       <div class="bab-cal-date" aria-hidden="true"><span>{{ $start.Format "Jan" }}</span><b>{{ $start.Format "2" }}</b></div>
       <div class="bab-cal-info">
         <strong>{{ .schedule }}</strong>
-        <span>{{ $start.Format "Mon 2 Jan" }} – {{ $end.Format "Mon 2 Jan 2006" }} · 6 lessons</span>
+        <span>{{ $start.Format "Mon 2 Jan" }} – {{ $end.Format "Mon 2 Jan 2006" }} · 5 lessons</span>
         {{- with .sample }}<em class="bab-cal-sample">Sample date</em>{{ end }}
       </div>
       {{- if eq .status "full" }}
