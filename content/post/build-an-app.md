@@ -112,7 +112,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
-  <p class="bab-charity"><span aria-hidden="true">💚</span> <span><strong>All earnings from this course go to charity:</strong> the charities featured on <a target="_blank" href="https://growingwatermelons.com/">growingwatermelons.com</a>.</span></p>
+  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> <span><strong>All earnings from this course go to the charities featured on <a target="_blank" href="https://growingwatermelons.com/">growingwatermelons.com</a>.</strong></span></p>
   <details class="bab-cal" id="dates">
     <summary class="bab-btn">📅 Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
