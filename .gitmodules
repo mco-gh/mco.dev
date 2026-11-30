@@ -58,3 +58,6 @@
 [submodule "static/pomo"]
 	path = static/pomo
 	url = https://github.com/mco-gh/pomo.git
+[submodule "static/bridge"]
+	path = static/bridge
+	url = https://github.com/mco-gh/bridge.git

@@ -201,6 +201,20 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/gin" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
+
+<div class="app-card">
+<a href="/bridge/"><img class="app-shot" src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a name box, Chicago or rubber scoring, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h2 id="bridge"><a href="/bridge/">Bridge</a></h2>
+<p class="app-tagline">Contract bridge with friends, anywhere</p>
+<p>Play contract bridge with up to three friends, wherever they are. Start a table and send them the code: there's nothing to sign up for, and the computer plays any seat nobody takes, or all three if you'd rather play alone. If someone drops out mid-deal, the computer keeps their seat warm until they rejoin. Bid with a tap-friendly bidding box, watch the dummy go down after the opening lead, and chat as you play. Choose Chicago or rubber scoring and the score is kept for you. Turn on learning mode and a coach comments on every bid and card: it says what the computer's Standard American system would bid and why, explains any bid in the auction, compares your card with the best one across dozens of possible layouts of the hidden cards, and lets you take things back or replay the deal.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a hand-written rules engine and rule-based bidding system that explains its own bids, DDS (the double-dummy solver) compiled to WebAssembly in a Web Worker for Monte Carlo card play, WebRTC data channels (PeerJS) in a star with the host's browser as the table, CSS container units, 3D transforms and transitions for the cards, an installable offline web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/bridge/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/bridge" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
 </div>
 
 <div class="app-card">

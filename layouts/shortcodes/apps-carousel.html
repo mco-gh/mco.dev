@@ -123,6 +123,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "bridge") }}
+    <li class="ac-app">
+      <a href="/bridge/" target="_blank">
+        <img src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" loading="lazy">
+        <strong>Bridge</strong>
+        <span>Contract bridge with friends, anywhere</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "sheet") }}
     <li class="ac-app">
       <a href="/sheet/" target="_blank">
