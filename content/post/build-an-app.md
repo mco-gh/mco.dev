@@ -34,7 +34,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <style>
 /* The theme sets 1rem = 10px. */
 .bab { --blue:#349ef3; --violet:#7c5cff; --pink:#e84c8a; --orange:#f59e0b; --green:#10b981; --teal:#06b6d4; --ink:#2f3a44; --muted:#6b7780; --line:#e3e7ea; }
-.bab-hero { margin: 0 0 4rem; padding: 4.8rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
+.bab-hero { margin: 0 0 4rem; padding: 7.7rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
 .post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; text-align: center; }
 .post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2rem; line-height: 1.55; color: rgba(255,255,255,.95); max-width: 56rem; }
 .post .post-content .bab-hero > p:first-child { margin-left: auto; margin-right: auto; text-align: center; }
@@ -44,7 +44,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
 /* Banner contents are centred; the dates list that opens below stays left-aligned. */
 .post .post-content .bab-hero .bab-pills { justify-content: center; }
-.post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: min(100%, 48rem); margin-left: auto; margin-right: auto; text-align: center; text-wrap: balance; }
+.post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: .7rem 1.4rem; text-align: center; }
 .bab .bab-hero .bab-cal > summary.bab-btn { display: flex; width: fit-content; margin: 0 auto; }
 .post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.5rem; font-weight: 600; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
@@ -98,7 +98,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-me { display: flex; gap: 2.4rem; align-items: center; margin: 2.4rem 0 4rem; padding: 2.4rem; border-radius: 16px; background: #f4f8fb; }
 .bab-me img { flex: none; width: 11rem; height: 11rem; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 4px 14px rgba(0,0,0,.1); margin: 0 !important; }
 .post .post-content .bab-me p { margin: 0; font-size: 1.6rem; line-height: 1.65; }
-@media (max-width: 560px) { .bab-hero { padding: 3.2rem 2.2rem; } .post .post-content .bab-hero h2 { font-size: 3rem; } .bab-me { flex-direction: column; text-align: center; } .post .post-content .bab-weeks > li { padding-left: 7.4rem; } }
+@media (max-width: 560px) { .bab-hero { padding: 5.5rem 2.2rem; } .post .post-content .bab-hero h2 { font-size: 3rem; } .bab-me { flex-direction: column; text-align: center; } .post .post-content .bab-weeks > li { padding-left: 7.4rem; } }
 
 
 .bab-cta { margin: 4rem 0 2rem; padding: 3.2rem; border-radius: 18px; text-align: center; background: linear-gradient(125deg, #e8f3fe, #f1edff 60%, #fde8f1); }
@@ -116,7 +116,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
-  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> <span><strong>All earnings from this course go to the charities featured on <a target="_blank" href="https://growingwatermelons.com/">growingwatermelons.com</a>.</strong></span></p>
+  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> <span><strong>All earnings from this course go to the charities<br>featured on <a target="_blank" href="https://growingwatermelons.com/">growingwatermelons.com</a>.</strong></span></p>
   <details class="bab-cal" id="dates">
     <summary class="bab-btn">📅 Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
