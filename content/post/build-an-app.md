@@ -37,7 +37,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-hero { margin: 0 0 4rem; padding: 3rem 2.8rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
 .post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; text-align: center; }
 .post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2.4rem; line-height: 1.5; color: rgba(255,255,255,.95); max-width: 66rem; }
-.post .post-content .bab-hero > p:first-child { margin-top: 0; margin-left: auto; margin-right: auto; text-align: center; }
+.post .post-content .bab-hero > p:first-child { margin-top: 0; text-wrap: balance; margin-left: auto; margin-right: auto; text-align: center; }
 .post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.8rem; line-height: 1.5; }
 .bab-charity > span:first-child { font-size: 2.2rem; line-height: 1; margin-right: .6rem; vertical-align: -.2rem; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
@@ -110,7 +110,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <div class="bab">
 
 <div class="bab-hero">
-  <p>You have an idea for an app. Learn how to build and deploy it, with a link you can share with anyone.</p>
+  <p>You have an idea for an app. Learn how to build and deploy&nbsp;it, with a link you can share with anyone.</p>
   <ul class="bab-pills">
     <li>6 weeks x 2 hours</li>
     <li>Live online</li>
