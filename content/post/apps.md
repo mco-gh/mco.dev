@@ -201,6 +201,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/gin" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
+</div>
 
 <div class="app-card">
 <a href="/bridge/"><img class="app-shot" src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a name box, Chicago or rubber scoring, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" loading="lazy"></a>
@@ -212,7 +213,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/bridge/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/bridge" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
 </div>
 </div>
 </div>
