@@ -110,7 +110,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <div class="bab">
 
 <div class="bab-hero">
-  <p>You have an idea for an app. Learn how to build a working app, live on the web, with a link you can share with anyone. No programming experience needed.</p>
+  <p>You have an idea for an app. Learn how to build and deploy it, with a link you can share with anyone. No programming experience needed.</p>
   <ul class="bab-pills">
     <li>6 weeks x 2 hours</li>
     <li>Live online</li>
