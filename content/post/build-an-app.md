@@ -42,6 +42,10 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-charity > span:first-child { font-size: 2.2rem; line-height: 1.2; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
+/* Banner contents are centred; the dates list that opens below stays left-aligned. */
+.post .post-content .bab-hero .bab-pills { justify-content: center; }
+.post .post-content .bab-hero p.bab-charity { justify-content: center; text-align: center; }
+.bab .bab-hero .bab-cal > summary.bab-btn { display: flex; width: fit-content; margin: 0 auto; }
 .post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.5rem; font-weight: 600; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
 .bab a.bab-btn:hover { background: #f1edff; text-decoration: none; }
