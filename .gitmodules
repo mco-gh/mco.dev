@@ -61,3 +61,6 @@
 [submodule "static/bridge"]
 	path = static/bridge
 	url = https://github.com/mco-gh/bridge.git
+[submodule "static/ai"]
+	path = static/ai
+	url = https://github.com/mco-gh/ai.git
