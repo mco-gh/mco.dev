@@ -47,7 +47,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: .9rem 1.6rem; text-align: center; }
 .bab .bab-hero .bab-cal > summary.bab-btn { display: flex; width: fit-content; margin: 0 auto; }
 .post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.65rem; font-weight: 600; }
-.bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
+.bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
 .bab a.bab-btn:hover { background: #f1edff; text-decoration: none; }
 
 /* Upcoming dates: a <details> whose summary is the banner button; the list opens inside the banner. */
@@ -115,13 +115,13 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <div class="bab-hero">
   <p>You have an idea for an app. Learn how to build and deploy&nbsp;it, with a link you can share with anyone.</p>
   <ul class="bab-pills">
-    <li>5 weeks x 2 hours</li>
+    <li>5 weeks × 2 hours</li>
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
   <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> <span><strong>All earnings go to charities<br>featured on <a target="_blank" href="https://growingwatermelons.com/">GrowingWatermelons.com</a></strong></span></p>
   <details class="bab-cal" id="dates">
-    <summary class="bab-btn">📅 Upcoming dates &amp; sign up</summary>
+    <summary class="bab-btn"><span aria-hidden="true">📅</span> Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
   </details>
 </div>
@@ -134,29 +134,29 @@ Every one of these free apps was built with AI tools, using the same approach yo
 
 ## Why now?
 
-Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agents and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision.
+Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agents and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
-    <h3>Understand the web and supporting tools</h3>
-    <p>Learn how web pages and web apps work, how to save your code, and serve your apps.</p>
+    <h3>Understand the web, GitHub, and Netlify</h3>
+    <p>Learn how web pages and web apps work, how to save your code, and how to serve your apps.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
     <div class="bab-icon">🤖</div>
     <h3>Work with AI agents</h3>
-    <p>Use AI to plan, write, test, debug and explain code, and learn which tasks it's good at and where it needs your help.</p>
+    <p>Use AI to plan, write, test, debug, and explain code, and learn which tasks it’s good at and where it needs your help.</p>
   </div>
   <div class="bab-tile" style="--c:var(--pink)">
     <div class="bab-icon">🚀</div>
     <h3>Ship your own app</h3>
-    <p>Plan, build and deploy a working prototype of <em>your</em> idea, then show it to the class.</p>
+    <p>Plan, build, and deploy a working prototype of <em>your</em> idea, then show it to the class.</p>
   </div>
 </div>
 
 ## The five weeks
 
-Each lesson has a short talk, a live demo and time to work on your own project, with a little homework between sessions to keep things moving.
+Each lesson has a short talk, a live demo, and time to work on your own project, with a little homework between sessions to keep things moving.
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
@@ -168,29 +168,29 @@ Each lesson has a short talk, a live demo and time to work on your own project, 
 
 ## Is this course for you?
 
-It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any math, programming, or technical background.**
+It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.**
 
 To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
 
 <div class="bab-facts">
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
-  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hrs</b><small>project time per week</small></div>
+  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>project time per week</small></div>
   <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>in your currency · all earnings to charity</small></div>
 </div>
 
-<div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You'll also need a Claude Pro subscription.</strong> It's what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong> (or $17/month billed annually). It's paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
+<div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong> (or $17/month billed annually), or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
 
 ## Your teacher
 
 <div class="bab-me">
   <img src="/img/mco.png" alt="Marc Cohen">
-  <p>I'm Marc Cohen, an American software engineer based in London. I've spent over 40 years as a developer and engineering manager at Bell Labs, Lucent and Google, and I now build tools, tutorials and courses that make computing more accessible to everyone. I built the <a href="/apps">free apps on this site</a> with the same AI tools and techniques you'll learn in this course.</p>
+  <p>I’m Marc Cohen, an American software engineer based in London. I’ve spent over 40 years as a developer and engineering manager at Bell Labs, Lucent, and Google, and I now build tools, tutorials, and courses that make computing more accessible to everyone. I built the <a href="/apps">free apps on this site</a> with the same AI tools and techniques you’ll learn in this course.</p>
 </div>
 
 <div class="bab-cta">
   <p><strong>Ready to build your app?</strong><br>Pick a start date that suits you and book your place.</p>
-  <a class="bab-btn" href="#dates" onclick="document.getElementById('dates').open = true">📅 See upcoming dates</a>
+  <a class="bab-btn" href="#dates" onclick="document.getElementById('dates').open = true"><span aria-hidden="true">📅</span> See upcoming dates</a>
 </div>
 
 </div>
