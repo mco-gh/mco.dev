@@ -156,7 +156,7 @@ Not long ago, building an app meant months of learning to code first, then weeks
 
 ## The five weeks
 
-Each lesson has a short talk, a live demo, and time to work on your own project, with a little homework between sessions to keep things moving.
+Each lesson has a short talk, a live demo, and time to work on your own project, with a little homework between sessions to keep things moving. *The topics and class structure will be fine-tuned over time.*
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
