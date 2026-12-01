@@ -176,7 +176,7 @@ To be clear about what it isn't: this isn't a programming course, and you won't 
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>project time per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>in your currency · all earnings to charity</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription · all earnings to charity</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong> (or $17/month billed annually), or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
