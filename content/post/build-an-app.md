@@ -5,6 +5,7 @@ url = "/build"
 comments = false
 showMeta = false
 showActions = false
+thumbnailImage = "/img/build-course.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
 price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges the buyer's local one
 
 # Published at /build but unlisted: kept out of the home page, tag and
@@ -130,8 +131,6 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 
 It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.**
 
-To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
-
 ## Apps I've built this way
 
 Every one of these free apps was built with AI tools, using the same approach you'll learn in the course. Each one runs in your browser, so tap a card to try it.
@@ -169,8 +168,12 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
   <li style="--c:var(--teal)"><strong>Web Apps and GitHub</strong><span>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</span></li>
   <li style="--c:var(--violet)"><strong>Deploy Your Website</strong><span>Open a Netlify account, connect it to your GitHub repo, and deploy your website.</span></li>
   <li style="--c:var(--pink)"><strong>Build and Deploy Your App</strong><span>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it onto your website served by Netlify.</span></li>
-  <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Student project demos and maintenance topics.</span></li>
+  <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Testing, debugging, costs, and looking after your app. Then everyone demos what they built.</span></li>
 </ol>
+
+## What to expect
+
+To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
 
 <div class="bab-facts">
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
@@ -179,7 +182,7 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
   <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription · all earnings to charity</small></div>
 </div>
 
-<div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong> (or $17/month billed annually), or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
+<div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
 
 ## Your teacher
 
