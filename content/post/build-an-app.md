@@ -137,7 +137,7 @@ Not long ago, building an app meant months of learning to code first, then weeks
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
     <h3>Understand the web and supporting tools</h3>
-    <p>Learn how web pages and web apps work, how to save your code and serve your apps.</p>
+    <p>Learn how web pages and web apps work, how to save your code, and serve your apps.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
     <div class="bab-icon">🤖</div>
