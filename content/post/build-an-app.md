@@ -94,6 +94,9 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-fact { padding: 1.8rem; border-radius: 14px; text-align: center; background: color-mix(in srgb, var(--c) 10%, #fff); }
 .bab-fact b { display: block; font-family: "Open Sans", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
 .bab-fact small { font-size: 1.4rem; color: var(--muted); }
+.bab-note { display: flex; gap: 1.4rem; align-items: flex-start; margin: -2.4rem 0 4rem; padding: 1.8rem 2.2rem; border-radius: 14px; background: #fff8eb; border-left: 5px solid var(--orange); }
+.bab-note > span { font-size: 2.6rem; line-height: 1.2; }
+.post .post-content .bab-note p { margin: 0; font-size: 1.7rem; line-height: 1.55; }
 
 .bab-me { display: flex; gap: 2.4rem; align-items: center; margin: 2.4rem 0 4rem; padding: 2.4rem; border-radius: 16px; background: #f4f8fb; }
 .bab-me img { flex: none; width: 11rem; height: 11rem; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 4px 14px rgba(0,0,0,.1); margin: 0 !important; }
@@ -175,6 +178,8 @@ To be clear about what it isn't: this isn't a programming course, and you won't 
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hrs</b><small>project time per week</small></div>
   <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>in your currency · all earnings to charity</small></div>
 </div>
+
+<div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You'll also need a Claude Pro subscription.</strong> It's what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong> (or $17/month billed annually). It's paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
 
 ## Your teacher
 
