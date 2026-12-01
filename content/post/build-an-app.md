@@ -126,6 +126,12 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
   </details>
 </div>
 
+## Is this course for you?
+
+It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.**
+
+To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
+
 ## Apps I've built this way
 
 Every one of these free apps was built with AI tools, using the same approach you'll learn in the course. Each one runs in your browser, so tap a card to try it.
@@ -165,12 +171,6 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
   <li style="--c:var(--pink)"><strong>Build and Deploy Your App</strong><span>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it onto your website served by Netlify.</span></li>
   <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Student project demos and maintenance topics.</span></li>
 </ol>
-
-## Is this course for you?
-
-It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.**
-
-To be clear about what it isn't: this isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
 
 <div class="bab-facts">
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
