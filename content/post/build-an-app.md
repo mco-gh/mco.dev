@@ -163,7 +163,7 @@ Each lesson has a short talk, a live demo and time to work on your own project, 
   <li style="--c:var(--teal)"><strong>Web Apps and getting to know GitHub</strong><span>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</span></li>
   <li style="--c:var(--violet)"><strong>Deploy your website</strong><span>Open a Netlify account, connect it to your GitHub repo, and deploy your website.</span></li>
   <li style="--c:var(--pink)"><strong>Build your first app</strong><span>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it onto your website served by Netlify.</span></li>
-  <li style="--c:var(--green)"><strong>Show and tell</strong><span>Student project demos and maintenance topics.</span></li>
+  <li style="--c:var(--green)"><strong>Final topics and Show &amp; Tell</strong><span>Student project demos and maintenance topics.</span></li>
 </ol>
 
 ## Is this course for you?
