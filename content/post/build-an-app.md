@@ -131,18 +131,18 @@ Every one of these free apps was built with AI tools, using the same approach yo
 
 ## Why now?
 
-Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes and put the result online, as long as someone gives them a clear idea and good direction. **That someone is you.** This course teaches you how to be a good director: how to install and use the latest AI tools, describe what you want to build, check what the AI built, and steer it toward what you had in mind.
+Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be a modern developer: how to install and use the latest AI tools, describe what you want to build, check what the AI built, and steer it toward what you had in mind.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
-    <h3>Understand the web</h3>
-    <p>Learn how web pages and web apps actually work: front end, back end and how they talk to each other.</p>
+    <h3>Understand the web and supporting tools</h3>
+    <p>Learn how web pages and web apps work, how to save your code and serve your apps.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
     <div class="bab-icon">🤖</div>
     <h3>Work with AI agents</h3>
-    <p>Use AI to plan, write, test, debug and explain code, and learn which tasks it's good at and where it needs you.</p>
+    <p>Use AI to plan, write, test, debug and explain code, and learn which tasks it's good at and where it needs your help.</p>
   </div>
   <div class="bab-tile" style="--c:var(--pink)">
     <div class="bab-icon">🚀</div>
