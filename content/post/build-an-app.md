@@ -1,5 +1,5 @@
 +++
-description = "A five-week, hands-on course: go from an idea to a working web app you can share, with AI agents doing the heavy lifting."
+description = "A five-week, hands-on course: go from an idea to a working web app you can share, with AI doing the heavy lifting."
 title = "Build an App with AI"
 url = "/build"
 comments = false
@@ -126,7 +126,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
   <span class="bab-glow g1" aria-hidden="true"></span><span class="bab-glow g2" aria-hidden="true"></span>
   <svg class="bab-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="16" fill="rgba(255,255,255,.2)" stroke="rgba(255,255,255,.6)" stroke-width="2"/><path d="M18 22l-8 10 8 10M46 22l8 10-8 10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 16l3.2 9.3L44 28l-8.8 3.2L32 40l-3.2-8.8L20 28l8.8-2.7z" fill="#fff"/></svg>
   <p class="bab-title" aria-hidden="true">Build an App with AI</p>
-  <p class="bab-lede">Have an idea for an app? Learn to build it and put it on the web, with AI agents doing the heavy lifting.</p>
+  <p class="bab-lede">Have an idea for an app? Learn to build it and put it on the web, with AI doing the heavy lifting.</p>
   <ul class="bab-pills">
     <li>5 weeks × 2 hours</li>
     <li>Live online</li>
