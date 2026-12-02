@@ -136,7 +136,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
     <summary class="bab-btn"><span aria-hidden="true">📅</span> Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
   </details>
-  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> All earnings go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a></p>
+  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> All proceeds go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a></p>
 </div>
 
 ## Is this course for you?
@@ -235,6 +235,7 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
 <details><summary>What if I miss a class?</summary><p>Every lesson is recorded, so you can watch the video and catch up. You can email me questions at any time.</p></details>
 <details><summary>What does it cost in total?</summary><p>The course fee, plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the length of the course: usually two monthly payments. GitHub and Netlify are free.</p></details>
 <details><summary>Can I get a refund?</summary><p>Yes. If you decide after the first class that the course isn’t for you, let me know and I’ll refund you.</p></details>
+<details><summary>Where do the proceeds go?</summary><p>All proceeds from the course go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a>, an independent US legal organisation founded in 2012. It protects the rights of people who speak out for Palestinian freedom, mostly students, teachers, and grassroots activists, with legal advice, Know Your Rights training, advocacy, and support in court, and it documents attempts to silence them. I’m donating everything because I want this course to support people standing up for Palestinian rights, and for everyone’s right to speak out.</p></details>
 </div>
 
 <div class="bab-cta">
