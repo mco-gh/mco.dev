@@ -98,6 +98,9 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .bab-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.2rem; margin: 2.4rem 0 4rem; }
 .bab-fact { padding: 1.8rem; border-radius: 14px; text-align: center; background: color-mix(in srgb, var(--c) 10%, #fff); }
 .bab-fact b { display: block; font-family: "Open Sans", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
+/* The price fills its bubble: as big as the bubble allows, never bigger than the other numbers. */
+.bab-price { container-type: inline-size; }
+.bab-fact.bab-price b { white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 12.8cqi); }
 .bab-fact small { font-size: 1.4rem; color: var(--muted); }
 .bab-note { display: flex; gap: 1.4rem; align-items: flex-start; margin: -2.4rem 0 4rem; padding: 1.8rem 2.2rem; border-radius: 14px; background: #fff8eb; border-left: 5px solid var(--orange); }
 .bab-note > span { font-size: 2.6rem; line-height: 1.2; }
@@ -149,7 +152,7 @@ This isn't a programming course, and you won't come out of it a professional dev
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>homework per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem; white-space:nowrap">£100/$100/€100</b><small>plus Claude Pro</small></div>
+  <div class="bab-fact bab-price" style="--c:var(--green)"><b>£100/$100/€100</b><small>plus Claude Pro</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
