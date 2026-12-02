@@ -5,7 +5,7 @@ url = "/build"
 comments = false
 showMeta = false
 showActions = false
-thumbnailImage = "/img/build-share.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
+thumbnailImage = "/img/build-preview.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
 price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges the buyer's local one
 
 # Published at /build but unlisted: kept out of the home page, tag and
