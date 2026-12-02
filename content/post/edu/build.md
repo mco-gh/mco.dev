@@ -2,15 +2,15 @@
 categories = ["Education"]
 tags = ["reading"]
 title = "New course: Build an App with AI"
-date = "2024-12-05"
-coverImage = "/img/Build.jpg"
+date = "2026-12-05"
+coverImage = "/img/build.jpg"
 +++
 
-**Have an idea for an app? Learn to build it and put it on the web, with AI doing the heavy lifting.**
-
-👉 **[Read the full course announcement and sign up](https://mco.dev/build/)**
+Have an idea for an app? Learn to build it and put it on the web, with AI doing the heavy lifting.
 
 <!--more-->
+
+👉 **[Read the full course announcement and sign up](https://mco.dev/build/)**
 
 Over the past few weeks I've built more than twenty apps with AI: games, flashcards, a drum machine, a chess analyser, and more. A few years ago, each of these would have meant months of coding. Now the hard part isn't writing code; it's knowing what you want and guiding the AI to build it well. That's a skill anyone can learn, so I'm teaching it.
 
