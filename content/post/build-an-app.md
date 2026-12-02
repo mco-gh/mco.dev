@@ -142,7 +142,7 @@ This isn't a programming course, and you won't come out of it a professional dev
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>project time per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription · all earnings to charity</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription · all earnings to Palestine Legal</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
@@ -161,17 +161,17 @@ The apps you'll build in this course are **static** web apps. They run entirely 
   <div class="bab-tile" style="--c:var(--green)">
     <div class="bab-icon">🌐</div>
     <h3>Static, runs in the browser</h3>
-    <p>The server just hands over files; everything else happens on the visitor's own device. Anyone with the link can use it, on any device with a browser.</p>
+    <p>The server just hands over files; everything else happens on the visitor’s own device. Anyone with the link can use it, on any device with a browser.</p>
   </div>
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">💾</div>
     <h3>Remembers on your device</h3>
-    <p>Settings, scores, and progress are saved in the browser's local storage, so they're still there next time.</p>
+    <p>Settings, scores, and progress are saved in the browser’s local storage, so they’re still there next time.</p>
   </div>
   <div class="bab-tile" style="--c:var(--orange)">
     <div class="bab-icon">📱</div>
     <h3>One device at a time</h3>
-    <p>The key trade-off: with no database, accounts, or cloud storage, your history and progress stay on the device where you saved them. Start on your phone, switch to your laptop, and they won't follow you.</p>
+    <p>The key trade-off: with no database, accounts, or cloud storage, your history and progress stay on the device where you saved them. Start on your phone, switch to your laptop, and they won’t follow you.</p>
   </div>
 </div>
 
@@ -195,13 +195,13 @@ Not long ago, building an app meant months of learning to code first, then weeks
   <div class="bab-tile" style="--c:var(--pink)">
     <div class="bab-icon">🚀</div>
     <h3>Ship your own app</h3>
-    <p>Plan, build, and deploy a working app of <em>your</em> idea, then show it to the class.</p>
+    <p>Plan, build, and deploy <em>your</em> idea as a working app, then show it to the class.</p>
   </div>
 </div>
 
 ## The five weeks
 
-Each lesson has a short talk, a live demo, and time to work on your own project, with a little homework between sessions to keep things moving. *The topics and class structure will be fine-tuned over time.*
+Each lesson has a short talk, a live demo, and time to work on your own project, with some homework between sessions to keep things moving. *The topics and class structure will be fine-tuned over time.*
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
@@ -221,13 +221,13 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
 ## Questions
 
 <div class="bab-faq">
-<details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can't run Claude Code.</p></details>
-<details><summary>Do I need to know how to code?</summary><p>No. You'll describe what you want in plain English and learn to guide the AI. You'll pick up how the pieces fit together along the way.</p></details>
-<details><summary>How big is the class?</summary><p>Up to 12 people, so there's time to help everyone with their own project.</p></details>
-<details><summary>Where do the lessons happen?</summary><p>Live on Google Meet. You'll get the link by email before the first class.</p></details>
+<details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
+<details><summary>Do I need to know how to code?</summary><p>No. You’ll describe what you want in plain English and learn to guide the AI. You’ll pick up how the pieces fit together along the way.</p></details>
+<details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
+<details><summary>Where do the lessons happen?</summary><p>Live on Google Meet. You’ll get the link by email before the first class.</p></details>
 <details><summary>What if I miss a class?</summary><p>Every lesson is recorded, so you can watch the video and catch up. You can email me questions at any time.</p></details>
-<details><summary>What does it cost in total?</summary><p>The course fee, plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the five weeks. GitHub and Netlify are free.</p></details>
-<details><summary>Can I get a refund?</summary><p>Yes. If you decide after the first class that the course isn't for you, let me know and I'll refund you.</p></details>
+<details><summary>What does it cost in total?</summary><p>The course fee, plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the length of the course: usually two monthly payments. GitHub and Netlify are free.</p></details>
+<details><summary>Can I get a refund?</summary><p>Yes. If you decide after the first class that the course isn’t for you, let me know and I’ll refund you.</p></details>
 </div>
 
 <div class="bab-cta">
