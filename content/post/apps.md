@@ -19,9 +19,13 @@ These are small, free web apps I've built. They run entirely in your browser: th
 @media (min-width: 800px) { .app-grid { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
 /* Category jump links above the grid, as pill buttons. */
 .app-cats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.4rem 0 0; }
-.app-cats a, .app-cats a:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 1.8rem; border: 2px solid #349ef3; border-radius: 999px; background: #fff; color: #349ef3; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
-.app-cats a:hover { background: #eef6fe; color: #1f86d8; text-decoration: none; }
-.app-cat-count { padding: .1rem .8rem; border-radius: 999px; background: #eef6fe; font-size: 1.2rem; }
+.app-cats button { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 1.8rem; border: 2px solid #349ef3; border-radius: 999px; background: #fff; color: #349ef3; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; cursor: pointer; transition: background-color .15s, color .15s; }
+.app-cats button:hover { background: #eef6fe; color: #1f86d8; }
+.app-cats button[aria-pressed="true"] { background: #349ef3; color: #fff; }
+.app-cat-count { padding: .1rem .8rem; border-radius: 999px; background: #eef6fe; color: #349ef3; font-size: 1.2rem; }
+.app-cats button[aria-pressed="true"] .app-cat-count { background: rgba(255,255,255,.25); color: #fff; }
+/* The filter hides whole sections and their cards. */
+.app-grid [hidden] { display: none; }
 /* Section headings span the whole grid row, so each category starts on a fresh row. */
 .app-section { grid-column: 1 / -1; margin: 2.4rem 0 -1.2rem; padding-bottom: 1.2rem; border-bottom: 2px solid #e3e7ea; }
 .app-section:first-child { margin-top: 0; }
@@ -57,21 +61,22 @@ These are small, free web apps I've built. They run entirely in your browser: th
 }
 </style>
 
-<nav class="app-cats" aria-label="App categories">
-<a href="#games"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></a>
-<a href="#learning"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></a>
-<a href="#music"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">3</span></a>
-<a href="#tools"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">5</span></a>
-</nav>
+<div class="app-cats" role="group" aria-label="Show apps by category">
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">20</span></button>
+<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
+<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
+<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">3</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">5</span></button>
+</div>
 
 <div class="app-grid">
 
-<div class="app-section">
+<div class="app-section" data-cat="games">
 <h2 id="games"><span aria-hidden="true">🎲</span> Games</h2>
 <p>Play a friend anywhere, straight from your browser, or take on the computer.</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/quiz/"><img class="app-shot" src="/img/apps/quiz.jpg" alt="The Quiz landing page, with boxes to join a game with a code or to host a quiz" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="quiz"><a href="/quiz/">Quiz</a></h3>
@@ -85,7 +90,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/chess/"><img class="app-shot" src="/img/apps/chess.jpg" alt="The Chess landing page, with a colorful chess board mid-game, a color picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="chess"><a href="/chess/">Chess</a></h3>
@@ -99,7 +104,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/analyze/"><img class="app-shot" src="/img/apps/analyze.jpg" alt="Analyze reviewing Morphy's Opera Game, with an evaluation bar, a great-move badge on the board, accuracy for each player and the engine's top lines" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="analyze"><a href="/analyze/">Analyze</a></h3>
@@ -113,7 +118,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/bg/"><img class="app-shot" src="/img/apps/bg.jpg" alt="The BG landing page, with a colorful backgammon board, a color picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bg"><a href="/bg/">BG</a></h3>
@@ -127,7 +132,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/four/"><img class="app-shot" src="/img/apps/four.jpg" alt="The Four landing page, with a blue board of red and yellow discs mid-game, a choice of who goes first and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="four"><a href="/four/">Four</a></h3>
@@ -141,7 +146,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/code/"><img class="app-shot" src="/img/apps/code.jpg" alt="The Code landing page, with a board of colored guesses and scoring pegs below a hidden code, a level picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="code"><a href="/code/">Code</a></h3>
@@ -155,7 +160,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/gin/"><img class="app-shot" src="/img/apps/gin.jpg" alt="The Gin landing page, with a fanned hand of cards grouped into colored melds, a choice of how many points to play to and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="gin"><a href="/gin/">Gin</a></h3>
@@ -169,7 +174,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/bridge/"><img class="app-shot" src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a name box, Chicago or rubber scoring, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bridge"><a href="/bridge/">Bridge</a></h3>
@@ -183,7 +188,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="games">
 <a href="/riffle/"><img class="app-shot" src="/img/apps/riffle.jpg" alt="A solved Riffle puzzle: the letter strip coloured by word, CONTAIN, FALSE and UPPER found, and a Perfect riffle result with a colour barcode to share" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="riffle"><a href="/riffle/">Riffle</a></h3>
@@ -197,12 +202,12 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-section">
+<div class="app-section" data-cat="learning">
 <h2 id="learning"><span aria-hidden="true">🧠</span> Learning</h2>
 <p>Flashcards with spaced repetition: a few minutes a day.</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="learning">
 <a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="words"><a href="/words/">Words</a></h3>
@@ -216,7 +221,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="learning">
 <a href="/geo/"><img class="app-shot" src="/img/apps/geo.jpg" alt="The Geo landing page, showing a map flashcard with France highlighted and the prompt Name this country" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="geo"><a href="/geo/">Geo</a></h3>
@@ -230,7 +235,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="learning">
 <a href="/frets/"><img class="app-shot" src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="frets"><a href="/frets/">Frets</a></h3>
@@ -244,12 +249,12 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-section">
+<div class="app-section" data-cat="music">
 <h2 id="music"><span aria-hidden="true">🎸</span> Music</h2>
 <p>For listening, practicing and playing along.</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="music">
 <a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="turntable"><a href="/turntable/">Turntable</a></h3>
@@ -263,7 +268,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="music">
 <a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="drum"><a href="/drum/">Drum</a></h3>
@@ -277,7 +282,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="music">
 <a href="/sheet/"><img class="app-shot" src="/img/apps/sheet.jpg" alt="The Sheet landing page, with a row of colorful instrument buttons, a song search box and suggested pieces to try" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="sheet"><a href="/sheet/">Sheet</a></h3>
@@ -291,12 +296,12 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-section">
+<div class="app-section" data-cat="tools">
 <h2 id="tools"><span aria-hidden="true">🧰</span> Tools</h2>
 <p>Handy helpers for talking, reading, making and focusing.</p>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="tools">
 <a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="talk"><a href="/talk/">Talk</a></h3>
@@ -310,7 +315,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="tools">
 <a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bookshelf"><a href="/bookshelf/">Bookshelf</a></h3>
@@ -324,7 +329,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="tools">
 <a href="/modelage/"><img class="app-shot" src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="modelage"><a href="/modelage/">Modelage</a></h3>
@@ -338,7 +343,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="tools">
 <a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="pomo"><a href="/pomo/">Pomo</a></h3>
@@ -352,7 +357,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<div class="app-card">
+<div class="app-card" data-cat="tools">
 <a href="/fb/"><img class="app-shot" src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="fb"><a href="/fb/">Fringe Benefits</a></h3>
@@ -366,3 +371,30 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 </div>
+
+<script>
+/* Category filter: the buttons show one category (or All). The choice is kept in the URL
+   hash (#games), so a link to /apps/#music opens filtered; an app's own hash (#chess) shows All. */
+(function () {
+  var buttons = document.querySelectorAll('.app-cats button');
+  var items = document.querySelectorAll('.app-grid [data-cat]');
+  var cats = Array.prototype.map.call(buttons, function (b) { return b.dataset.filter; });
+  function show(cat) {
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === cat)); });
+    items.forEach(function (el) { el.hidden = cat !== 'all' && el.dataset.cat !== cat; });
+  }
+  function fromHash() {
+    var h = location.hash.slice(1);
+    show(h !== 'all' && cats.indexOf(h) > 0 ? h : 'all');
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var cat = b.dataset.filter;
+      show(cat);
+      history.replaceState(null, '', cat === 'all' ? location.pathname + location.search : '#' + cat);
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
