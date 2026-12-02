@@ -148,8 +148,8 @@ This isn't a programming course, and you won't come out of it a professional dev
 <div class="bab-facts">
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
-  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>project time per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription</small></div>
+  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>homework time per week</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
@@ -182,11 +182,11 @@ The apps you'll build in this course are **static** web apps. They run entirely 
   </div>
 </div>
 
-That still leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, personal tools, and many other kinds of apps.
+That leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, personal tools, and many other kinds of apps.
 
 ## Why now?
 
-Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agents and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision.
+Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agent and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision. You'll also learn how to safely store your generated code on GitHub and how to serve your live app with Netlify.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
@@ -208,7 +208,7 @@ Not long ago, building an app meant months of learning to code first, then weeks
 
 ## The five weeks
 
-Each lesson has a short talk, a live demo, and time to work on your own project, with some homework between sessions to keep things moving. *The topics and class structure will be fine-tuned over time.*
+Each class features a lecture, a live demo, and time to work on your own project, with some homework between sessions to keep things moving.
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
