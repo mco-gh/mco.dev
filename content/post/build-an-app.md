@@ -6,7 +6,7 @@ comments = false
 showMeta = false
 showActions = false
 thumbnailImage = "/img/build-preview.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
-price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges the buyer's local one
+price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges the buyer's local one
 
 # Published at /build but unlisted: kept out of the home page, tag and
 # archive lists, the RSS feed and the sitemap. Only people with the link find it.
@@ -149,7 +149,7 @@ This isn't a programming course, and you won't come out of it a professional dev
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>homework per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:1.8rem">£100 · $100 · €100</b><small>plus Claude Pro</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
@@ -191,8 +191,8 @@ Not long ago, building an app meant months of learning to code first, then weeks
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
-    <h3>Understand the web, GitHub, and Netlify</h3>
-    <p>Learn how web pages and web apps work, how to save your code, and how to serve your apps.</p>
+    <h3>Understand the web</h3>
+    <p>Learn how web pages and web apps work, and how they get onto the internet.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
     <div class="bab-icon">🤖</div>
