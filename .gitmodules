@@ -67,3 +67,6 @@
 [submodule "static/drum"]
 	path = static/drum
 	url = https://github.com/mco-gh/drum.git
+[submodule "static/aipac"]
+	path = static/aipac
+	url = https://github.com/mco-gh/aipac.git
