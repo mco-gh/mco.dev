@@ -120,6 +120,20 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card">
+<a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h2 id="drum"><a href="/drum/">Drum</a></h2>
+<p class="app-tagline">A drummer for your songs</p>
+<p>A colorful drum machine for guitarists and songwriters. Pick one of 18 styles, from rock, funk and blues shuffle to bossa nova, jazz swing and a 6/8 ballad, set the tempo (or tap it), and lay out your song: intro, verses, choruses, a bridge, an outro. Drum plays it the way a drummer would, with a bigger beat in the chorus, fills at the end of each section and a crash on the one. Turn up the energy or complexity, add swing, make it more human, and choose an acoustic, rock, brushes, 808 or lo-fi kit. Want something exact? Fine-tune any section's beat or fill on the grid, with accents and ghost notes. Loop a section to practice, play along on the pads, then export the track as MP3, WAV or a MIDI drum part for your DAW. Every sound is synthesized in your browser, and it works offline.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio (synthesized drum kits, a look-ahead scheduler and OfflineAudioContext rendering), a hand-written MIDI file writer, lamejs for MP3, an installable offline web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/drum/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/drum" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card">
 <a href="/chess/"><img class="app-shot" src="/img/apps/chess.jpg" alt="The Chess landing page, with a colorful chess board mid-game, a color picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h2 id="chess"><a href="/chess/">Chess</a></h2>

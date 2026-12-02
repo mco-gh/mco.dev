@@ -64,3 +64,6 @@
 [submodule "static/ai"]
 	path = static/ai
 	url = https://github.com/mco-gh/ai.git
+[submodule "static/drum"]
+	path = static/drum
+	url = https://github.com/mco-gh/drum.git
