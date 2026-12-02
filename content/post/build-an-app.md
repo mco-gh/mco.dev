@@ -21,7 +21,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 #   link     – the Stripe Payment Link for this run (https://book.stripe.com/...)
 #   status   – "open", "full" (shows "Full", no button) or "soon" (shows "Coming soon")
 [[offerings]]
-  start = "2027-02-06"
+  start = "2027-01-30"
   schedule = "Saturdays, 3–5pm UK time"
   link = "https://book.stripe.com/fZu3cv3P2bnddgX67Bf3a02"
   status = "open"
