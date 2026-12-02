@@ -134,7 +134,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 
 ## Is this course for you?
 
-It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.** You will need a Mac or Windows laptop or desktop: tablets, phones, and Chromebooks can't run the tools we use.
+This course is for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.** You will need a Mac or Windows laptop or desktop: tablets, phones, and Chromebooks can't run the tools we use.
 
 This isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working app, and you'll understand enough to keep going.
 
