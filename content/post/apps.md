@@ -15,7 +15,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 /* The cards flow into as many columns as fit: one on phones, two or three on wider windows.
    The theme's post column is only 750px wide, so the grid widens past it (up to 1200px),
    staying centred on the column; the 4rem leaves room for a scrollbar at the window edges. */
-.app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr)); gap: 3.2rem; align-items: stretch; margin: 2rem 0 4.8rem; }
+.app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr)); gap: 3.2rem; align-items: stretch; margin: 2.8rem 0 4.8rem; }
 @media (min-width: 800px) { .app-grid { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
 /* Category jump links above the grid, as pill buttons. */
 .app-cats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.4rem 0 0; scroll-margin-top: 8rem; }
@@ -26,8 +26,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 .app-cats button[aria-pressed="true"] .app-cat-count { background: rgba(255,255,255,.25); color: #fff; }
 /* The filter hides whole sections and their cards. */
 .app-grid .app-card[hidden] { display: none; }
-/* A line under the filters describing the chosen tag (empty for All). */
-.post .post-content p.app-cat-blurb { min-height: 2.6rem; margin: 1.2rem 0 0; color: #909ba2; font-size: 1.6rem; }
 /* Each card's tags, as small chips; clicking one filters to that tag. */
 .post .post-content .app-card .app-card-body > p.app-tags { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.6rem; }
 .app-tags button { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem 1rem; border: 0; border-radius: 999px; background: #eef6fe; color: #1f86d8; font-family: "Open Sans", sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.6; cursor: pointer; }
@@ -64,12 +62,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
 <button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">20</span></button>
-<button type="button" data-filter="games" aria-pressed="false" data-blurb="Play a friend anywhere, straight from your browser, or take on the computer."><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
-<button type="button" data-filter="learning" aria-pressed="false" data-blurb="Flashcards with spaced repetition: a few minutes a day."><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
-<button type="button" data-filter="music" aria-pressed="false" data-blurb="For listening, practicing and playing along."><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="tools" aria-pressed="false" data-blurb="Handy helpers for talking, reading, making and focusing."><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">5</span></button>
+<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
+<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
+<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">5</span></button>
 </div>
-<p class="app-cat-blurb" aria-live="polite"></p>
 
 <div class="app-grid">
 
@@ -383,7 +380,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 (function () {
   var bar = document.querySelector('.app-cats');
   var buttons = bar.querySelectorAll('button');
-  var blurb = document.querySelector('.app-cat-blurb');
   var cards = document.querySelectorAll('.app-grid .app-card');
   var byTag = {};
   buttons.forEach(function (b) { if (b.dataset.filter !== 'all') byTag[b.dataset.filter] = b; });
@@ -396,14 +392,12 @@ These are small, free web apps I've built. They run entirely in your browser: th
     cards.forEach(function (c) {
       c.hidden = selected.length > 0 && !c.dataset.tags.split(' ').some(function (t) { return selected.indexOf(t) >= 0; });
     });
-    /* One tag selected: show its description. None or several: nothing. */
-    blurb.textContent = selected.length === 1 ? byTag[selected[0]].dataset.blurb || '' : '';
   }
   function save() {
     history.replaceState(null, '', selected.length ? '#' + selected.join('+') : location.pathname + location.search);
   }
   function set(tags) {
-    /* Keep the buttons' order, so the hash and blurb read the same whatever order you click. */
+    /* Keep the buttons' order, so the hash reads the same whatever order you click. */
     selected = Object.keys(byTag).filter(function (t) { return tags.indexOf(t) >= 0; });
     render();
   }
