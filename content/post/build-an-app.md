@@ -5,7 +5,7 @@ url = "/build"
 comments = false
 showMeta = false
 showActions = false
-thumbnailImage = "/img/build-course.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
+thumbnailImage = "/img/build-share.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it
 price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges the buyer's local one
 
 # Published at /build but unlisted: kept out of the home page, tag and
@@ -35,19 +35,22 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <style>
 /* The theme sets 1rem = 10px. */
 .bab { --blue:#349ef3; --violet:#7c5cff; --pink:#e84c8a; --orange:#f59e0b; --green:#10b981; --teal:#06b6d4; --ink:#2f3a44; --muted:#6b7780; --line:#e3e7ea; }
-.bab-hero { margin: 0 0 4rem; padding: 3rem 2.8rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
-.post .post-content .bab-hero h2 { margin: 0 0 1.2rem; color: #fff; font-size: 4rem; line-height: 1.15; letter-spacing: -.02em; text-align: center; }
-.post .post-content .bab-hero p { margin: 0 0 2.4rem; font-size: 2.4rem; line-height: 1.5; color: rgba(255,255,255,.95); max-width: 66rem; }
-.post .post-content .bab-hero > p:first-child { margin-top: 0; text-wrap: balance; margin-left: auto; margin-right: auto; text-align: center; }
-.post .post-content .bab-hero p.bab-charity { display: flex; gap: 1.2rem; align-items: flex-start; max-width: none; margin: -.4rem 0 2.8rem; padding: 1.4rem 1.8rem; border-radius: 12px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4); font-size: 1.8rem; line-height: 1.5; }
-.bab-charity > span:first-child { font-size: 2.2rem; line-height: 1; margin-right: .6rem; vertical-align: -.2rem; }
+/* The theme's page title is hidden visually (kept for search and screen readers); the banner shows it instead, styled like the link-preview image. */
+.post-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.bab-hero { position: relative; overflow: hidden; isolation: isolate; margin: 0 0 4rem; padding: 4.4rem 4.4rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
+.bab-glow { position: absolute; z-index: -1; border-radius: 50%; background: #fff; filter: blur(8px); pointer-events: none; }
+.bab-glow.g1 { width: 30rem; height: 30rem; right: -9rem; top: -11rem; opacity: .22; }
+.bab-glow.g2 { width: 19rem; height: 19rem; right: 12rem; bottom: -12rem; opacity: .13; }
+.bab-mark { display: block; width: 5.6rem; height: 5.6rem; margin: 0 0 2rem; }
+.post .post-content .bab-hero p { margin: 0; color: #fff; }
+.post .post-content .bab-hero p.bab-title { margin: 0 0 1.4rem; font-family: "Open Sans", sans-serif; font-size: 5.4rem; font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
+.post .post-content .bab-hero p.bab-lede { margin: 0 0 2.6rem; max-width: 58rem; font-size: 2.2rem; line-height: 1.45; opacity: .95; }
+.post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 2.8rem; padding: 0; list-style: none; }
+.post .post-content .bab-hero p.bab-charity { margin: 2.6rem 0 0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; opacity: .92; }
+.bab-charity > span:first-child { margin-right: .5rem; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
-.post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2.4rem 0 2.8rem; padding: 0; list-style: none; }
-/* Banner contents are centred; the dates list that opens below stays left-aligned. */
-.post .post-content .bab-hero .bab-pills { justify-content: center; }
-.post .post-content .bab-hero p.bab-charity { display: block; width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; padding: .9rem 1.6rem; text-align: center; }
-.bab .bab-hero .bab-cal > summary.bab-btn { display: flex; width: fit-content; margin: 0 auto; }
-.post .post-content .bab-pills li { margin: 0; padding: .5rem 1.4rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35); font-size: 1.65rem; font-weight: 600; }
+@media (max-width: 560px) { .bab-hero { padding: 3rem 2.2rem 2.8rem; } .post .post-content .bab-hero p.bab-title { font-size: 3.8rem; } .post .post-content .bab-hero p.bab-lede { font-size: 1.9rem; } .bab-mark { width: 4.6rem; height: 4.6rem; margin-bottom: 1.6rem; } }
+.post .post-content .bab-pills li { margin: 0; padding: .6rem 1.6rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1.5px solid rgba(255,255,255,.45); font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
 .bab a.bab-btn:hover { background: #f1edff; text-decoration: none; }
 
@@ -102,7 +105,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-me { display: flex; gap: 2.4rem; align-items: center; margin: 2.4rem 0 4rem; padding: 2.4rem; border-radius: 16px; background: #f4f8fb; }
 .bab-me img { flex: none; width: 11rem; height: 11rem; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 4px 14px rgba(0,0,0,.1); margin: 0 !important; }
 .post .post-content .bab-me p { margin: 0; font-size: 1.6rem; line-height: 1.65; }
-@media (max-width: 560px) { .bab-hero { padding: 2.4rem 1.8rem 2.8rem; } .post .post-content .bab-hero h2 { font-size: 3rem; } .bab-me { flex-direction: column; text-align: center; } .post .post-content .bab-weeks > li { padding-left: 7.4rem; } }
+@media (max-width: 560px) { .bab-me { flex-direction: column; text-align: center; } .post .post-content .bab-weeks > li { padding-left: 7.4rem; } }
 
 
 .bab-faq { margin: 2.4rem 0 4rem; }
@@ -119,17 +122,20 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 <div class="bab">
 
 <div class="bab-hero">
-  <p>You have an idea for an app. Learn how to build and deploy&nbsp;it, with a link you can share with anyone.</p>
+  <span class="bab-glow g1" aria-hidden="true"></span><span class="bab-glow g2" aria-hidden="true"></span>
+  <svg class="bab-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="16" fill="rgba(255,255,255,.2)" stroke="rgba(255,255,255,.6)" stroke-width="2"/><path d="M18 22l-8 10 8 10M46 22l8 10-8 10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 16l3.2 9.3L44 28l-8.8 3.2L32 40l-3.2-8.8L20 28l8.8-2.7z" fill="#fff"/></svg>
+  <p class="bab-title" aria-hidden="true">Build an App with AI</p>
+  <p class="bab-lede">Have an idea for an app? Learn to build it and put it on the web, with AI agents doing the heavy lifting.</p>
   <ul class="bab-pills">
     <li>5 weeks × 2 hours</li>
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
-  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> <span><strong>All earnings go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a></strong></span></p>
   <details class="bab-cal" id="dates">
     <summary class="bab-btn"><span aria-hidden="true">📅</span> Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
   </details>
+  <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> All earnings go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a></p>
 </div>
 
 ## Is this course for you?
@@ -142,7 +148,7 @@ This isn't a programming course, and you won't come out of it a professional dev
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
   <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>project time per week</small></div>
-  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription · all earnings to Palestine Legal</small></div>
+  <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro subscription</small></div>
 </div>
 
 <div class="bab-note"><span aria-hidden="true">🤖</span><p><strong>You’ll also need a Claude Pro subscription, set up before the first lesson.</strong> It’s what gives you Claude Code, the AI agent we build with, and costs <strong>$20/month</strong>, or the equivalent in your local currency. It’s paid to Anthropic, separately from the course fee, and you can cancel it once the course ends.</p></div>
