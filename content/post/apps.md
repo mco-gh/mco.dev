@@ -393,15 +393,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
       var f = b.dataset.filter;
       b.setAttribute('aria-pressed', String(f === 'all' ? !selected.length : selected.indexOf(f) >= 0));
     });
-    var shown = 0;
     cards.forEach(function (c) {
-      var hit = !selected.length || c.dataset.tags.split(' ').some(function (t) { return selected.indexOf(t) >= 0; });
-      c.hidden = !hit;
-      if (hit) shown++;
+      c.hidden = selected.length > 0 && !c.dataset.tags.split(' ').some(function (t) { return selected.indexOf(t) >= 0; });
     });
-    if (selected.length === 1) blurb.textContent = byTag[selected[0]].dataset.blurb || '';
-    else if (selected.length > 1) blurb.textContent = selected.map(function (t) { return byTag[t].querySelector('[aria-hidden]').nextSibling.textContent.trim(); }).join(' or ') + ': ' + shown + ' apps';
-    else blurb.textContent = '';
+    /* One tag selected: show its description. None or several: nothing. */
+    blurb.textContent = selected.length === 1 ? byTag[selected[0]].dataset.blurb || '' : '';
   }
   function save() {
     history.replaceState(null, '', selected.length ? '#' + selected.join('+') : location.pathname + location.search);
