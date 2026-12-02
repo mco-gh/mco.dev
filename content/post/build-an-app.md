@@ -141,7 +141,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 
 ## Is this course for you?
 
-This course is for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.** You will need a Mac or Windows laptop or desktop: tablets, phones, and Chromebooks can't run the tools we use.
+This course is for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.** You'll need a Mac or Windows laptop or desktop: tablets, phones, and Chromebooks can't run the tools we use.
 
 This isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working app, and you'll understand enough to keep going.
 
@@ -233,7 +233,7 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
 <details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
 <details><summary>Where do the lessons happen?</summary><p>Live on Google Meet. You’ll get the link by email before the first class.</p></details>
 <details><summary>What if I miss a class?</summary><p>Every lesson is recorded, so you can watch the video and catch up. You can email me questions at any time.</p></details>
-<details><summary>What does it cost in total?</summary><p>The course fee, plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the length of the course: usually two monthly payments. GitHub and Netlify are free.</p></details>
+<details><summary>What does it cost in total?</summary><p>£100 (or $100 / €100), plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the length of the course: usually two monthly payments. GitHub and Netlify are free.</p></details>
 <details><summary>Can I get a refund?</summary><p>Yes. If you decide after the first class that the course isn’t for you, let me know and I’ll refund you.</p></details>
 <details><summary>Where do the proceeds go?</summary><p>All proceeds from the course go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a>, an independent US legal organisation founded in 2012. It protects the rights of people who speak out for Palestinian freedom, mostly students, teachers, and grassroots activists, with legal advice, Know Your Rights training, advocacy, and support in court, and it documents attempts to silence them. I’m donating everything because I want this course to support people standing up for Palestinian rights, and for everyone’s right to speak out.</p></details>
 </div>
