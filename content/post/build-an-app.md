@@ -187,7 +187,7 @@ The apps you'll build in this course are **static** web apps. They run entirely 
 
 That leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, personal tools, and many other kinds of apps.
 
-## Why now?
+## What you'll learn
 
 Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agent and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision.
 
