@@ -49,7 +49,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-hero p.bab-charity { margin: 2.6rem 0 0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; opacity: .92; }
 .bab-charity > span:first-child { margin-right: .5rem; }
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
-@media (max-width: 560px) { .bab-hero { padding: 3rem 2.2rem 2.8rem; } .post .post-content .bab-hero p.bab-title { font-size: 3.8rem; } .post .post-content .bab-hero p.bab-lede { font-size: 1.9rem; } .bab-mark { width: 4.6rem; height: 4.6rem; margin-bottom: 1.6rem; } }
+@media (max-width: 560px) { .bab-hero { padding: 3rem 2.2rem 2.8rem; } .post .post-content .bab-hero p.bab-title { font-size: 3.8rem; } .post .post-content .bab-hero p.bab-lede { font-size: 1.9rem; } .bab-mark { width: 4.6rem; height: 4.6rem; margin-bottom: 1.6rem; } .post .post-content .bab-pills { gap: .7rem; } .post .post-content .bab-pills li { font-size: 1.4rem; padding: .5rem 1.2rem; } }
 .post .post-content .bab-pills li { margin: 0; padding: .6rem 1.6rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 1.5px solid rgba(255,255,255,.45); font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; }
 .bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
 .bab a.bab-btn:hover { background: #f1edff; text-decoration: none; }
