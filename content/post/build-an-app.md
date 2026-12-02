@@ -216,10 +216,10 @@ Each class features a lecture, a live demo, and time to work on your own project
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
-  <li style="--c:var(--teal)"><strong>Web Apps and GitHub</strong><span>Understand web pages vs. web apps vs. mobile apps. Open a GitHub account, and have Claude Code store your website there.</span></li>
-  <li style="--c:var(--violet)"><strong>Deploy Your Website</strong><span>Open a Netlify account, connect it to your GitHub repo, and deploy your website.</span></li>
-  <li style="--c:var(--pink)"><strong>Build and Deploy Your App</strong><span>Learn how to build a simple app with Claude Code, push it to GitHub, and deploy it onto your website served by Netlify.</span></li>
-  <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Testing, debugging, costs, and looking after your app. Then everyone demos what they built.</span></li>
+  <li style="--c:var(--teal)"><strong>Save and Publish Your Website</strong><span>Store your website safely on GitHub, then put it live on the web with Netlify.</span></li>
+  <li style="--c:var(--violet)"><strong>Build Your App</strong><span>Understand web pages vs. web apps vs. mobile apps, then turn your plan into a first working version of your app, live on your website.</span></li>
+  <li style="--c:var(--pink)"><strong>Improve Your App</strong><span>Testing, debugging, and acting on feedback, so your app works well for real users.</span></li>
+  <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Costs, keeping your app running, and what’s next. Then everyone demos what they built.</span></li>
 </ol>
 
 ## Your teacher
@@ -233,6 +233,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 
 <div class="bab-faq">
 <details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
+<details><summary>Is there anything to do before the first class?</summary><p>Yes, about half an hour of setup: subscribe to Claude Pro, install the Claude app, and open free GitHub and Netlify accounts. You’ll get step-by-step instructions when you book, so class time goes on building.</p></details>
 <details><summary>Do I need to know how to code?</summary><p>No. You’ll describe what you want in plain English and learn to guide the AI. You’ll pick up how the pieces fit together along the way.</p></details>
 <details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
 <details><summary>What time is that where I live?</summary><p>Lessons are on Saturdays, 3–5pm UK time, chosen so people in Europe, India, and the US can all join live: that’s 4–6pm in Central Europe, 8:30–10:30pm in India, 10am–12pm on the US East Coast, and 7–9am on the US West Coast. Every lesson is recorded too, in case the time doesn’t suit you.</p></details>
