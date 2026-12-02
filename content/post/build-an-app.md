@@ -189,13 +189,13 @@ That leaves plenty of room: games, quizzes, flashcards, trackers, calculators, t
 
 ## Why now?
 
-Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agent and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision. You'll also learn how to safely store your generated code on GitHub and how to serve your live app with Netlify.
+Not long ago, building an app meant months of learning to code first, then weeks or months of effort to turn your vision into reality. **That's changed.** Today's AI agents can plan a project, write the code, fix their own mistakes, and put the result online, as long as someone gives them a clear idea and good direction. This course teaches you how to be that person: how to install and use the latest AI agent and supporting tools, describe what you want to build, check what the AI built, and guide it toward your vision.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
-    <h3>Understand the web</h3>
-    <p>Learn how web pages and web apps work, and how they get onto the internet.</p>
+    <h3>Understand the web, GitHub, and Netlify</h3>
+    <p>Learn how web pages and web apps work, how to save your code, and how to serve your apps.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
     <div class="bab-icon">🤖</div>
