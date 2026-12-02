@@ -148,7 +148,7 @@ This isn't a programming course, and you won't come out of it a professional dev
 <div class="bab-facts">
   <div class="bab-fact" style="--c:var(--blue)"><b>5</b><small>weekly lessons</small></div>
   <div class="bab-fact" style="--c:var(--violet)"><b>2 hours</b><small>live online lesson</small></div>
-  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>homework time per week</small></div>
+  <div class="bab-fact" style="--c:var(--pink)"><b>~2 hours</b><small>homework per week</small></div>
   <div class="bab-fact" style="--c:var(--green)"><b style="font-size:2rem">$100 · €100 · £100</b><small>plus Claude Pro</small></div>
 </div>
 
