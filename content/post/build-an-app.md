@@ -21,8 +21,8 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 #   link     – the Stripe Payment Link for this run (https://book.stripe.com/...)
 #   status   – "open", "full" (shows "Full", no button) or "soon" (shows "Coming soon")
 [[offerings]]
-  start = "2027-02-01"
-  schedule = "Mondays, 7–9pm UK time"
+  start = "2027-02-06"
+  schedule = "Saturdays, 3–5pm UK time"
   link = "https://book.stripe.com/fZu3cv3P2bnddgX67Bf3a02"
   status = "open"
 # Hidden for now; uncomment to show the April run again.
@@ -235,6 +235,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 <details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
 <details><summary>Do I need to know how to code?</summary><p>No. You’ll describe what you want in plain English and learn to guide the AI. You’ll pick up how the pieces fit together along the way.</p></details>
 <details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
+<details><summary>What time is that where I live?</summary><p>Lessons are on Saturdays, 3–5pm UK time, chosen so people in Europe, India, and the US can all join live: that’s 4–6pm in Central Europe, 8:30–10:30pm in India, 10am–12pm on the US East Coast, and 7–9am on the US West Coast. Every lesson is recorded too, in case the time doesn’t suit you.</p></details>
 <details><summary>Where do the lessons happen?</summary><p>Live on Google Meet. You’ll get the link by email before the first class.</p></details>
 <details><summary>What if I miss a class?</summary><p>Every lesson is recorded, so you can watch the video and catch up. You can email me questions at any time.</p></details>
 <details><summary>What does it cost in total?</summary><p>£100 (or $100 / €100), plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the length of the course: usually two monthly payments. GitHub and Netlify are free.</p></details>
