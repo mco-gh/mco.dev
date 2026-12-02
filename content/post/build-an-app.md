@@ -170,8 +170,8 @@ The apps you'll build in this course are **static** web apps. They run entirely 
   </div>
   <div class="bab-tile" style="--c:var(--orange)">
     <div class="bab-icon">📱</div>
-    <h3>No database</h3>
-    <p>There are no accounts or cloud storage, so saved data stays on one device and doesn't sync to your other devices.</p>
+    <h3>One device at a time</h3>
+    <p>The key trade-off: with no database, accounts, or cloud storage, your history and progress stay on the device where you saved them. Start on your phone, switch to your laptop, and they won't follow you.</p>
   </div>
 </div>
 
