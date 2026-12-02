@@ -99,8 +99,8 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .bab-fact { padding: 1.8rem; border-radius: 14px; text-align: center; background: color-mix(in srgb, var(--c) 10%, #fff); }
 .bab-fact b { display: block; font-family: "Open Sans", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
 /* The price fills its bubble: as big as the bubble allows, never bigger than the other numbers. */
-.bab-price { container-type: inline-size; }
-.bab-fact.bab-price b { white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 12.8cqi); }
+.bab-fact.bab-price { container-type: inline-size; padding-left: .8rem; padding-right: .8rem; }
+.bab-fact.bab-price b { white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 13.2cqi); }
 .bab-fact small { font-size: 1.4rem; color: var(--muted); }
 .bab-note { display: flex; gap: 1.4rem; align-items: flex-start; margin: -2.4rem 0 4rem; padding: 1.8rem 2.2rem; border-radius: 14px; background: #fff8eb; border-left: 5px solid var(--orange); }
 .bab-note > span { font-size: 2.6rem; line-height: 1.2; }
