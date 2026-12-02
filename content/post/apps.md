@@ -375,36 +375,56 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <script>
-/* Tag filter: each card lists its tags in data-tags (an app can have several). The buttons above
-   the grid show one tag (or All), and so do the tag chips on each card. The choice is kept in the
-   URL hash (#music), so a link to /apps/#music opens filtered; an app's own hash (#chess) shows All. */
+/* Tag filter: each card lists its tags in data-tags (an app can have several). The tag buttons
+   above the grid toggle on and off independently, and the grid shows every app with any selected
+   tag; All (or turning the last tag off) shows everything. A tag chip on a card selects just that
+   tag. The selection is kept in the URL hash (#games+music), so a link opens filtered; an app's
+   own hash (#chess) shows All. */
 (function () {
   var bar = document.querySelector('.app-cats');
   var buttons = bar.querySelectorAll('button');
   var blurb = document.querySelector('.app-cat-blurb');
   var cards = document.querySelectorAll('.app-grid .app-card');
-  var tags = Array.prototype.map.call(buttons, function (b) { return b.dataset.filter; });
-  function show(tag) {
+  var byTag = {};
+  buttons.forEach(function (b) { if (b.dataset.filter !== 'all') byTag[b.dataset.filter] = b; });
+  var selected = [];
+  function render() {
     buttons.forEach(function (b) {
-      var on = b.dataset.filter === tag;
-      b.setAttribute('aria-pressed', String(on));
-      if (on) blurb.textContent = b.dataset.blurb || '';
+      var f = b.dataset.filter;
+      b.setAttribute('aria-pressed', String(f === 'all' ? !selected.length : selected.indexOf(f) >= 0));
     });
-    cards.forEach(function (c) { c.hidden = tag !== 'all' && c.dataset.tags.split(' ').indexOf(tag) < 0; });
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !selected.length || c.dataset.tags.split(' ').some(function (t) { return selected.indexOf(t) >= 0; });
+      c.hidden = !hit;
+      if (hit) shown++;
+    });
+    if (selected.length === 1) blurb.textContent = byTag[selected[0]].dataset.blurb || '';
+    else if (selected.length > 1) blurb.textContent = selected.map(function (t) { return byTag[t].querySelector('[aria-hidden]').nextSibling.textContent.trim(); }).join(' or ') + ': ' + shown + ' apps';
+    else blurb.textContent = '';
   }
-  function choose(tag) {
-    show(tag);
-    history.replaceState(null, '', tag === 'all' ? location.pathname + location.search : '#' + tag);
+  function save() {
+    history.replaceState(null, '', selected.length ? '#' + selected.join('+') : location.pathname + location.search);
   }
-  function fromHash() {
-    var h = location.hash.slice(1);
-    show(tags.indexOf(h) > 0 ? h : 'all');
+  function set(tags) {
+    /* Keep the buttons' order, so the hash and blurb read the same whatever order you click. */
+    selected = Object.keys(byTag).filter(function (t) { return tags.indexOf(t) >= 0; });
+    render();
   }
-  buttons.forEach(function (b) { b.addEventListener('click', function () { choose(b.dataset.filter); }); });
-  /* A chip on a card filters too, then brings the filter bar back into view. */
+  function fromHash() { set(location.hash.slice(1).split('+')); }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.filter;
+      if (f === 'all') set([]);
+      else if (selected.indexOf(f) >= 0) set(selected.filter(function (t) { return t !== f; }));
+      else set(selected.concat(f));
+      save();
+    });
+  });
   document.querySelectorAll('.app-tags button').forEach(function (b) {
     b.addEventListener('click', function () {
-      choose(b.dataset.filter);
+      set([b.dataset.filter]);
+      save();
       bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
