@@ -38,7 +38,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .bab { --sys: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", system-ui, sans-serif; --blue:#349ef3; --violet:#7c5cff; --pink:#e84c8a; --orange:#f59e0b; --green:#10b981; --teal:#06b6d4; --ink:#2f3a44; --muted:#6b7780; --line:#e3e7ea; }
 /* The theme's page title is hidden visually (kept for search and screen readers); the banner shows it instead, styled like the link-preview image. */
 .post-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.bab-hero { position: relative; overflow: hidden; isolation: isolate; margin: 0 0 4rem; padding: 4.4rem 4.4rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
+.bab-hero { position: relative; overflow: hidden; overflow: clip; isolation: isolate; scroll-margin-top: 2rem; margin: 0 0 4rem; padding: 4.4rem 4.4rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
 .bab-glow { position: absolute; z-index: -1; border-radius: 50%; background: #fff; filter: blur(8px); pointer-events: none; }
 .bab-glow.g1 { width: 30rem; height: 30rem; right: -9rem; top: -11rem; opacity: .22; }
 .bab-glow.g2 { width: 19rem; height: 19rem; right: 12rem; bottom: -12rem; opacity: .13; }
@@ -126,7 +126,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 
 <div class="bab">
 
-<div class="bab-hero">
+<div class="bab-hero" id="book">
   <span class="bab-glow g1" aria-hidden="true"></span><span class="bab-glow g2" aria-hidden="true"></span>
   <svg class="bab-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="16" fill="rgba(255,255,255,.2)" stroke="rgba(255,255,255,.6)" stroke-width="2"/><path d="M18 22l-8 10 8 10M46 22l8 10-8 10" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 16l3.2 9.3L44 28l-8.8 3.2L32 40l-3.2-8.8L20 28l8.8-2.7z" fill="#fff"/></svg>
   <p class="bab-title" aria-hidden="true">Build an App with AI</p>
@@ -244,7 +244,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 
 <div class="bab-cta">
   <p><strong>Ready to build your app?</strong><br>Pick a start date that suits you and book your place.</p>
-  <a class="bab-btn" href="#dates" onclick="document.getElementById('dates').open = true"><span aria-hidden="true">📅</span> See upcoming dates</a>
+  <a class="bab-btn" href="#book" onclick="document.getElementById('dates').open = true"><span aria-hidden="true">📅</span> See upcoming dates</a>
 </div>
 
 </div>
