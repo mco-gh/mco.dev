@@ -44,7 +44,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 .bab-mark { display: block; width: 5.6rem; height: 5.6rem; margin: 0 0 2rem; }
 .post .post-content .bab-hero p { margin: 0; color: #fff; }
 .post .post-content .bab-hero p.bab-title { margin: 0 0 1.4rem; font-family: "Open Sans", sans-serif; font-size: 5.4rem; font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
-.post .post-content .bab-hero p.bab-lede { margin: 0 0 2.6rem; max-width: 58rem; font-family: "Open Sans", sans-serif; font-weight: 500; font-size: 2.2rem; line-height: 1.45; opacity: .95; }
+.post .post-content .bab-hero p.bab-lede { margin: 0 0 2.6rem; max-width: 58rem; font-size: 2.2rem; line-height: 1.45; opacity: .95; }
 .post .post-content .bab-pills { display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 2.8rem; padding: 0; list-style: none; }
 .post .post-content .bab-hero p.bab-charity { margin: 2.6rem 0 0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; opacity: .92; }
 .bab-charity > span:first-child { margin-right: .5rem; }
