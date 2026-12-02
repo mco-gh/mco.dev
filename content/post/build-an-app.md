@@ -105,6 +105,11 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 @media (max-width: 560px) { .bab-hero { padding: 2.4rem 1.8rem 2.8rem; } .post .post-content .bab-hero h2 { font-size: 3rem; } .bab-me { flex-direction: column; text-align: center; } .post .post-content .bab-weeks > li { padding-left: 7.4rem; } }
 
 
+.bab-faq { margin: 2.4rem 0 4rem; }
+.bab-faq details { margin: 0 0 1rem; padding: 0 2rem; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.bab-faq summary { cursor: pointer; padding: 1.4rem 0; font-size: 1.7rem; font-weight: 700; color: var(--ink); }
+.bab-faq details[open] summary { border-bottom: 1px solid var(--line); }
+.post .post-content .bab-faq p { margin: 1.2rem 0 1.6rem; font-size: 1.6rem; line-height: 1.6; color: var(--muted); }
 .bab-cta { margin: 4rem 0 2rem; padding: 3.2rem; border-radius: 18px; text-align: center; background: linear-gradient(125deg, #e8f3fe, #f1edff 60%, #fde8f1); }
 .post .post-content .bab-cta p { margin: 0 0 2rem; font-size: 1.8rem; color: var(--ink); }
 .bab-cta a.bab-btn, .bab-cta a.bab-btn:visited { background: #7c5cff; color: #fff; }
@@ -129,7 +134,7 @@ price = "$100 · €100 · £100"   # shown in the dates list; Stripe charges th
 
 ## Is this course for you?
 
-It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.**
+It's for anyone who's curious and has an idea they'd like to build: a tool, a hobby, a game, something for a club or small business, or just an experiment. **You don't need any maths, programming, or technical background.** You will need a Mac or Windows laptop or desktop: tablets, phones, and Chromebooks can't run the tools we use.
 
 This isn't a programming course, and you won't come out of it a professional developer. Real production apps take teams of people and years of experience. You'll build a real, working *prototype*, and you'll understand enough to keep going.
 
@@ -147,6 +152,30 @@ This isn't a programming course, and you won't come out of it a professional dev
 Every one of these free apps was built with AI tools, using the same approach you'll learn in the course. Each one runs in your browser, so tap a card to try it.
 
 {{< apps-carousel >}}
+
+## What kind of apps can you build?
+
+The apps you'll build in this course are **static** web apps. They run entirely in the browser: there's no dynamic, server-side behaviour, no back end, and no database to set up, pay for, or look after. That keeps them simple, free to host, and quick to build. All of the apps above work this way.
+
+<div class="bab-three">
+  <div class="bab-tile" style="--c:var(--green)">
+    <div class="bab-icon">🌐</div>
+    <h3>Static, runs in the browser</h3>
+    <p>The server just hands over files; everything else happens on the visitor's own device. Anyone with the link can use it, on a phone or a computer.</p>
+  </div>
+  <div class="bab-tile" style="--c:var(--blue)">
+    <div class="bab-icon">💾</div>
+    <h3>Remembers on your device</h3>
+    <p>Settings, scores, and progress are saved in the browser's local storage, so they're still there next time.</p>
+  </div>
+  <div class="bab-tile" style="--c:var(--orange)">
+    <div class="bab-icon">📱</div>
+    <h3>No database</h3>
+    <p>There are no accounts or cloud storage, so saved data stays on one device and doesn't sync to your other devices.</p>
+  </div>
+</div>
+
+That still leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, and all kinds of personal tools.
 
 ## Why now?
 
@@ -187,6 +216,18 @@ Each lesson has a short talk, a live demo, and time to work on your own project,
 <div class="bab-me">
   <img src="/img/mco.png" alt="Marc Cohen">
   <p>I’m Marc Cohen, an American software engineer based in London. I’ve spent over 40 years as a developer and engineering manager at Bell Labs, Lucent, and Google, and I now build tools, tutorials, and courses that make computing more accessible to everyone. I built the <a href="/apps">free apps on this site</a> with the same AI tools and techniques you’ll learn in this course.</p>
+</div>
+
+## Questions
+
+<div class="bab-faq">
+<details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can't run Claude Code.</p></details>
+<details><summary>Do I need to know how to code?</summary><p>No. You'll describe what you want in plain English and learn to guide the AI. You'll pick up how the pieces fit together along the way.</p></details>
+<details><summary>How big is the class?</summary><p>Up to 12 people, so there's time to help everyone with their own project.</p></details>
+<details><summary>Where do the lessons happen?</summary><p>Live on Google Meet. You'll get the link by email before the first class.</p></details>
+<details><summary>What if I miss a class?</summary><p>Every lesson is recorded, so you can watch the video and catch up. You can email me questions at any time.</p></details>
+<details><summary>What does it cost in total?</summary><p>The course fee, plus a Claude Pro subscription ($20/month, or the equivalent in your currency) for the five weeks. GitHub and Netlify are free.</p></details>
+<details><summary>Can I get a refund?</summary><p>Yes. If you decide after the first class that the course isn't for you, let me know and I'll refund you.</p></details>
 </div>
 
 <div class="bab-cta">
