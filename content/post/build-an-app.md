@@ -175,7 +175,7 @@ The apps you'll build in this course are **static** web apps. They run entirely 
   </div>
 </div>
 
-That still leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, and all kinds of personal tools.
+That still leaves plenty of room: games, quizzes, flashcards, trackers, calculators, timers, personal tools, and many other kinds of apps.
 
 ## Why now?
 
