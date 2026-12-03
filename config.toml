@@ -48,6 +48,12 @@ canonifyurls = true
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-th-large\"></i>"
   url = "/apps"
 [[menu.main]]
+  weight = 4
+  identifier = "course"
+  name = "Course"
+  pre = "<i class=\"sidebar-button-icon fa fa-lg fa-graduation-cap\"></i>"
+  url = "/build"
+[[menu.main]]
   weight = 5
   identifier = "github"
   name = "GitHub"
