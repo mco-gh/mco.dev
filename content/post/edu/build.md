@@ -2,7 +2,7 @@
 categories = ["Education"]
 tags = ["reading"]
 title = "New course: Build an App with AI"
-date = "2026-12-05"
+date = "2026-12-03"
 coverImage = "/img/build.jpg"
 +++
 
