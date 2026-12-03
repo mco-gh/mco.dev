@@ -166,7 +166,7 @@ Every one of these free apps was built with AI tools, using the same approach yo
 
 ## What kind of apps can you build?
 
-The apps you'll build in this course are **static** web apps. They run entirely in the browser: there's no dynamic, server-side behaviour, no back end, and no database to set up, pay for, or look after. That keeps them simple, free to host, and quick to build. And because they only need a web browser, they work on **any device**: desktops, laptops, tablets, phones, and everything in between. Most of the apps above work this way.
+The apps you'll build in this course are **static** web apps. They run entirely in the browser: there's no dynamic, server-side behaviour, no back end, and no database to set up, pay for, or look after. That keeps them simple, free to host, and quick to build. And because they only need a web browser, they work on **any device**: desktops, laptops, tablets, phones, and everything in between.
 
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--green)">
