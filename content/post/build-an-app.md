@@ -233,7 +233,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 
 <div class="bab-faq">
 <details><summary>Which kind of computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
-<details><summary>Is there anything to do before the first class?</summary><p>Yes, about half an hour of setup: subscribe to Claude Pro, install the Claude app, and open free GitHub and Netlify accounts. You’ll get step-by-step instructions when you book, so class time focusses on building.</p></details>
+<details><summary>Is there anything to do before the first class?</summary><p>Yes, about half an hour of setup: subscribe to Claude Pro, install the Claude app, and open free GitHub and Netlify accounts. You’ll get step-by-step instructions when you book, so class time focuses on building.</p></details>
 <details><summary>Do I need to know how to code?</summary><p>No. You’ll describe what you want in plain English and learn to guide the AI. You’ll pick up how the pieces fit together along the way.</p></details>
 <details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
 <details><summary>What time are classes held where I live?</summary><p>Lessons are on Saturdays, 3–5pm UK time, chosen so people in Europe, India, and the US can all join live: that’s 4–6pm in Central Europe, 8:30–10:30pm in India, 10am–12pm on the US East Coast, and 7–9am on the US West Coast. Every lesson is recorded too, in case the time doesn’t suit you.</p></details>
