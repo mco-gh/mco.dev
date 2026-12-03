@@ -20,7 +20,7 @@ Over the past few weeks I've built more than twenty apps with AI: games, flashca
 
 - **When:** Saturdays, 30 January – 27 February 2027, 3–5pm UK time. That's 10am in New York, 4pm in Paris, and 8:30pm in Delhi. Every lesson is recorded.
 - **Where:** live on Google Meet.
-- **Cost:** £100 / $100 / €100, plus a Claude Pro subscription for the length of the course. If it's not for you after the first class, you get your money back.
+- **Cost:** £100 / $100 / €100, plus a Claude Pro subscription for the length of the course. If it's not for you after the first class, you get your money back. Concession pricing is available: [email me](mailto:marc@mco.dev) to discuss it.
 
 **Every penny goes to a good cause.** All proceeds from the course go to [Palestine Legal](https://palestinelegal.org/). They defend the rights of people who speak out for Palestinian freedom, mostly students, teachers, and grassroots activists. So you'll learn a new skill and support important work at the same time.
 
