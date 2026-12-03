@@ -206,7 +206,7 @@ Not long ago, building an app meant months or years of learning to code first, t
   <div class="bab-tile" style="--c:var(--pink)">
     <div class="bab-icon">🚀</div>
     <h3>Ship your own app</h3>
-    <p>Plan, build, and deploy your idea as a working app, then show it to the class.</p>
+    <p>Plan, build, and deploy your idea as a working app, then show it to the class and share it with the world.</p>
   </div>
 </div>
 
