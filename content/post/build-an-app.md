@@ -216,7 +216,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 
 <ol class="bab-weeks">
   <li style="--c:var(--blue)"><strong>Your First Website</strong><span>Learn about web fundamentals, install Claude Code, and build a first draft of your personal website.</span></li>
-  <li style="--c:var(--teal)"><strong>Save and Publish Your Website</strong><span>Store your website safely on GitHub, then put it live on the web with Netlify.</span></li>
+  <li style="--c:var(--teal)"><strong>Save and Publish Your Website</strong><span>Store your website safely on GitHub, then publish it live on the web with Netlify.</span></li>
   <li style="--c:var(--violet)"><strong>Build Your App</strong><span>Understand web pages vs. web apps vs. mobile apps, then turn your plan into a first working version of your app, live on your website.</span></li>
   <li style="--c:var(--pink)"><strong>Improve Your App</strong><span>Testing, debugging, and acting on feedback, so your app works well for real users.</span></li>
   <li style="--c:var(--green)"><strong>Final Topics and Show &amp; Tell</strong><span>Costs, keeping your app running, and what’s next. Then everyone demos what they built.</span></li>
