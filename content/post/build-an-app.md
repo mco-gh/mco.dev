@@ -232,7 +232,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 ## Questions
 
 <div class="bab-faq">
-<details><summary>What computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
+<details><summary>Which kind of computer do I need?</summary><p>A Mac or Windows laptop or desktop with an up-to-date web browser. Tablets, phones, and Chromebooks can’t run Claude Code.</p></details>
 <details><summary>Is there anything to do before the first class?</summary><p>Yes, about half an hour of setup: subscribe to Claude Pro, install the Claude app, and open free GitHub and Netlify accounts. You’ll get step-by-step instructions when you book, so class time focusses on building.</p></details>
 <details><summary>Do I need to know how to code?</summary><p>No. You’ll describe what you want in plain English and learn to guide the AI. You’ll pick up how the pieces fit together along the way.</p></details>
 <details><summary>How big is the class?</summary><p>Up to 12 people, so there’s time to help everyone with their own project.</p></details>
