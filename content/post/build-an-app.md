@@ -195,7 +195,7 @@ Not long ago, building an app meant months or years of learning to code first, t
 <div class="bab-three">
   <div class="bab-tile" style="--c:var(--blue)">
     <div class="bab-icon">🌐</div>
-    <h3>Understand the web, GitHub, and Netlify</h3>
+    <h3>Understand the Web, GitHub, and Netlify</h3>
     <p>Learn how web pages and web apps work, how to save your code, and how to serve your apps.</p>
   </div>
   <div class="bab-tile" style="--c:var(--violet)">
