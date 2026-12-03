@@ -61,11 +61,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">20</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">21</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">5</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">6</span></button>
 </div>
 
 <div class="app-grid">
@@ -366,6 +366,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="aipac"><a href="/aipac/">AIPAC Money in Congress</a></h3>
+<p class="app-tagline">What AIPAC spent on each member of Congress</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>"Funded by AIPAC" can mean four very different things, so this site keeps them apart: contributions from AIPAC's own PAC, donors' gifts that AIPAC collects and passes on to candidates, and what its super PAC spent to help or to defeat them, including money it routed through other PACs. Look up any member of Congress or candidate by name or zip code, sort by any column, and share anyone's page. Every number comes from Federal Election Commission filings and links to the report it came from, and the site checks for new filings every night.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Node build script that reads FEC bulk files and committees' raw electronic filings (.fec), the OpenFEC API, Census zip-to-district data, a nightly GitHub Actions rebuild, share pages with link previews, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

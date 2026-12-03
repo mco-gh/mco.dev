@@ -204,6 +204,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "aipac") }}
+    <li class="ac-app">
+      <a href="/aipac/" target="_blank">
+        <img src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy">
+        <strong>AIPAC Money in Congress</strong>
+        <span>What AIPAC spent on each member of Congress</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>
