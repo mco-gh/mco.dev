@@ -17,6 +17,9 @@ These are small, free web apps I've built. They run entirely in your browser: th
    staying centred on the column; the 4rem leaves room for a scrollbar at the window edges. */
 .app-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr)); gap: 3.2rem; align-items: stretch; margin: 2.8rem 0 4.8rem; }
 @media (min-width: 800px) { .app-grid { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
+/* Leave room for the sidebar: 75px icon strip at 768–1023px, 200px from 1024px (static/css/mco-style.css). */
+@media (min-width: 800px) and (max-width: 1023px) { .app-grid { inline-size: min(calc(100vw - 75px - 4rem), 120rem); } }
+@media (min-width: 1024px) { .app-grid { inline-size: min(calc(100vw - 200px - 4rem), 120rem); } }
 /* Category jump links above the grid, as pill buttons. */
 .app-cats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.4rem 0 0; scroll-margin-top: 8rem; }
 .app-cats button { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 1.8rem; border: 2px solid #349ef3; border-radius: 999px; background: #fff; color: #349ef3; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; cursor: pointer; transition: background-color .15s, color .15s; }
