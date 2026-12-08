@@ -12,6 +12,9 @@ These are small, free web apps I've built. They run entirely in your browser: th
 
 <style>
 /* The theme sets 1rem = 10px. */
+/* Half the theme's gap between the "Apps" title and the intro paragraph (about 45px down to 22px). */
+.post .post-content { margin-top: 1rem; }
+.post .post-content > .main-content-wrap > p:first-child { margin-top: 1.25rem; }
 /* The cards flow into as many columns as fit: one on phones, two or three on wider windows.
    The theme's post column is only 750px wide, so the grid widens past it (up to 1200px),
    staying centred on the column; the 4rem leaves room for a scrollbar at the window edges. */
