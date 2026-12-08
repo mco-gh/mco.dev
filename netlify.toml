@@ -63,12 +63,24 @@ force = true
 
 [[redirects]]
 from = "/amazoom/*"
-to = "/stars/:splat"
+to = "/starweight/:splat"
 status = 301
-force = true   # AmaZoom was renamed Stars (Starweight in the Chrome Web Store)
+force = true   # AmaZoom became Stars, then Starweight
 
 [[redirects]]
 from = "/amazoom"
-to = "/stars/"
+to = "/starweight/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/stars/*"
+to = "/starweight/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "/stars"
+to = "/starweight/"
 status = 301
 force = true

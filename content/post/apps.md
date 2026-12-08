@@ -392,16 +392,16 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/stars/"><img class="app-shot" src="/img/apps/stars.jpg" alt="The Stars demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
+<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
-<h3 id="stars"><a href="/stars/">Stars</a></h3>
+<h3 id="starweight"><a href="/starweight/">Starweight</a></h3>
 <p class="app-tagline">The best-reviewed product in any Amazon search</p>
 <p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Stars weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then install it in Chrome, Edge or Brave in about a minute.</p>
+<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then install it in Chrome, Edge or Brave in about a minute.</p>
 <div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
 <div class="app-actions">
-<a class="app-btn app-btn-primary" href="/stars/"><span aria-hidden="true">🧩</span>Get the extension</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/stars" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+<a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
