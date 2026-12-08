@@ -70,6 +70,6 @@
 [submodule "static/aipac"]
 	path = static/aipac
 	url = https://github.com/mco-gh/aipac.git
-[submodule "static/amazoom"]
-	path = static/amazoom
-	url = https://github.com/mco-gh/amazoom.git
+[submodule "static/stars"]
+	path = static/stars
+	url = https://github.com/mco-gh/stars.git

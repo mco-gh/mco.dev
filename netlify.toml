@@ -60,3 +60,15 @@ from = "/mm"
 to = "/code/"
 status = 301
 force = true
+
+[[redirects]]
+from = "/amazoom/*"
+to = "/stars/:splat"
+status = 301
+force = true   # AmaZoom was renamed Stars (Starweight in the Chrome Web Store)
+
+[[redirects]]
+from = "/amazoom"
+to = "/stars/"
+status = 301
+force = true
