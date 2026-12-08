@@ -11,3 +11,9 @@
   .post-header-cover[data-behavior="2"] { width: calc(100% - 180px); left: 180px; }
   .share-options-bar[data-behavior="2"] { width: calc(100% - 180px); left: 180px; }
 }
+
+/* Pull the menu up under the logo only when the full sidebar shows. In the 75px icon strip
+   (768–1023px) the logo is small, and the menu would overlap it. */
+@media only screen and (min-width: 1024px) {
+  #sidebar[data-behavior="2"] .sidebar-profile { margin-bottom: -20px; }
+}
