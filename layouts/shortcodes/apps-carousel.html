@@ -213,6 +213,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "amazoom") }}
+    <li class="ac-app">
+      <a href="/amazoom/" target="_blank">
+        <img src="/img/apps/amazoom.jpg" alt="The AmaZoom demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy">
+        <strong>AmaZoom</strong>
+        <span>The best-reviewed product in any Amazon search</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>

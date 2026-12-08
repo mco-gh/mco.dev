@@ -67,11 +67,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">21</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">22</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">6</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
 </div>
 
 <div class="app-grid">
@@ -387,6 +387,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/amazoom/"><img class="app-shot" src="/img/apps/amazoom.jpg" alt="The AmaZoom demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="amazoom"><a href="/amazoom/">AmaZoom</a></h3>
+<p class="app-tagline">The best-reviewed product in any Amazon search</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; AmaZoom weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then install it in Chrome, Edge or Brave in about a minute.</p>
+<div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/amazoom/"><span aria-hidden="true">🧩</span>Get the extension</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/amazoom" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
