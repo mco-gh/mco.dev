@@ -1,13 +1,13 @@
 /* mco.dev overrides, loaded after the Tranquilpeak theme CSS. */
 
-/* Left sidebar: 200px instead of the theme's 250px on screens 1024px and wider
+/* Left sidebar: 180px instead of the theme's 250px on screens 1024px and wider
    (sidebarBehavior = 2 in config.toml). Everything placed beside it moves over to match. */
 @media only screen and (min-width: 1024px) {
-  #sidebar[data-behavior="2"] { width: 200px; }
-  #sidebar[data-behavior="2"].pushed { margin-left: 200px; }
-  #main[data-behavior="2"] { width: calc(100% - 200px); }
-  #bottom-bar[data-behavior="2"] { width: calc(100% - 200px - 15px * 2); left: 200px; }
-  #bottom-bar[data-behavior="2"].pushed { margin-left: 200px; width: calc(100% - 200px); }
-  .post-header-cover[data-behavior="2"] { width: calc(100% - 200px); left: 200px; }
-  .share-options-bar[data-behavior="2"] { width: calc(100% - 200px); left: 200px; }
+  #sidebar[data-behavior="2"] { width: 180px; }
+  #sidebar[data-behavior="2"].pushed { margin-left: 180px; }
+  #main[data-behavior="2"] { width: calc(100% - 180px); }
+  #bottom-bar[data-behavior="2"] { width: calc(100% - 180px - 15px * 2); left: 180px; }
+  #bottom-bar[data-behavior="2"].pushed { margin-left: 180px; width: calc(100% - 180px); }
+  .post-header-cover[data-behavior="2"] { width: calc(100% - 180px); left: 180px; }
+  .share-options-bar[data-behavior="2"] { width: calc(100% - 180px); left: 180px; }
 }
