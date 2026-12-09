@@ -35,6 +35,19 @@ to = "/build/"
 status = 301
 force = true
 
+# /courses also leads to the course page.
+[[redirects]]
+from = "/courses/*"
+to = "/build/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/courses"
+to = "/build/"
+status = 301
+force = true
+
 # Connect4 was renamed Four.
 [[redirects]]
 from = "/connect4/*"
