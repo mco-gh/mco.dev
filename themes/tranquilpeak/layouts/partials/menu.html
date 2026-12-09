@@ -1,9 +1,11 @@
+{{ $here := trim $.root.RelPermalink "/" }}
 {{ range .menu }}
-  <li class="sidebar-button">
+  {{ $current := and (not (in .URL "://")) (eq (trim .URL "/") $here) }}
+  <li class="sidebar-button{{ if $current }} sidebar-button-current{{ end }}">
     {{ if and (or (in .URL "://") (in .URL "mailto:") (in .URL "tel:") (in .URL "callto:") (in .URL "skype:")) (not (in .URL (printf "%s" $.root.Site.BaseURL))) }}
       <a class="sidebar-button-link {{ if eq .Identifier "search" }}open-algolia-search{{ end }}" href="{{ .URL | safeURL }}" target="_blank" rel="noopener">
     {{ else }}
-      <a class="sidebar-button-link {{ if eq .Identifier "search" }}open-algolia-search{{ end }}" href="{{ .URL | relLangURL }}">
+      <a class="sidebar-button-link {{ if eq .Identifier "search" }}open-algolia-search{{ end }}" href="{{ .URL | relLangURL }}"{{ if $current }} aria-current="page"{{ end }}>
     {{ end }}
       {{ .Pre }}
       {{ $name := (i18n (printf "global.%s" .Identifier)) }}
