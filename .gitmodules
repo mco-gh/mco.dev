@@ -73,3 +73,6 @@
 [submodule "static/starweight"]
 	path = static/starweight
 	url = https://github.com/mco-gh/starweight.git
+[submodule "static/playlist"]
+	path = static/playlist
+	url = https://github.com/mco-gh/playlist.git

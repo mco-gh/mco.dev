@@ -222,6 +222,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "playlist") }}
+    <li class="ac-app">
+      <a href="/playlist/" target="_blank">
+        <img src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy">
+        <strong>Playlist</strong>
+        <span>Every song you've played N times or more</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>

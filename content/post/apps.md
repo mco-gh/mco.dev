@@ -67,11 +67,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">22</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">23</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
-<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
+<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">8</span></button>
 </div>
 
 <div class="app-grid">
@@ -397,11 +397,26 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <h3 id="starweight"><a href="/starweight/">Starweight</a></h3>
 <p class="app-tagline">The best-reviewed product in any Amazon search</p>
 <p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then install it in Chrome, Edge or Brave in about a minute.</p>
+<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then add it from the Chrome Web Store in one click (it works in Edge and Brave too).</p>
 <div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="music tools">
+<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="playlist"><a href="/playlist/">Playlist</a></h3>
+<p class="app-tagline">Every song you've played N times or more</p>
+<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Pick a number and get a Spotify playlist of every song you've played at least that many times, going back to your very first play. Spotify's apps only remember your last 50 plays, so Playlist walks you through asking Spotify for your complete listening history, then reads the file right in your browser and counts every play. Drag the slider to watch the list grow and shrink, see how many hours of your life those songs add up to, and make the playlist in one click. It never uploads your history: the only thing that leaves your device is the playlist itself, sent straight to your Spotify account. Making the playlist needs your own free Spotify developer Client ID, and you can try it first with sample data.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an in-browser ZIP reader (DecompressionStream), IndexedDB, Spotify sign-in with Authorization Code + PKCE and the Spotify Web API, an SVG chart, a canvas for the confetti, an installable offline web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
