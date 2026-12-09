@@ -20,6 +20,6 @@
 
 /* The menu item for the page you're on gets a faint band and a thin accent bar. */
 #sidebar ul.sidebar-buttons li.sidebar-button.sidebar-button-current {
-  background: rgba(255, 255, 255, 0.08);
-  box-shadow: inset 3px 0 0 rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow: inset 4px 0 0 rgba(255, 255, 255, 0.9);
 }
