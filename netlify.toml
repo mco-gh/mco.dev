@@ -75,6 +75,18 @@ status = 301
 force = true
 
 [[redirects]]
+from = "/reader/*"
+to = "/memex/:splat"
+status = 301
+force = true   # Reader became Memex
+
+[[redirects]]
+from = "/reader"
+to = "/memex/"
+status = 301
+force = true
+
+[[redirects]]
 from = "/amazoom/*"
 to = "/starweight/:splat"
 status = 301
