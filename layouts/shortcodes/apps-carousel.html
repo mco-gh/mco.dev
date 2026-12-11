@@ -231,6 +231,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "reader") }}
+    <li class="ac-app">
+      <a href="/reader/" target="_blank">
+        <img src="/img/apps/reader.jpg" alt="The Reader app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy">
+        <strong>Reader</strong>
+        <span>Save what you read, find more like it</span>
+      </a>
+    </li>
+    {{- end }}
   </ul>
   <button class="ac-arrow ac-next" type="button" aria-label="More apps">›</button>
 </div>

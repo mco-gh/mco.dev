@@ -76,3 +76,6 @@
 [submodule "static/playlist"]
 	path = static/playlist
 	url = https://github.com/mco-gh/playlist.git
+[submodule "static/reader"]
+	path = static/reader
+	url = https://github.com/mco-gh/reader

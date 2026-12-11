@@ -67,11 +67,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">23</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">8</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">9</span></button>
 </div>
 
 <div class="app-grid">
@@ -417,6 +417,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/reader/"><img class="app-shot" src="/img/apps/reader.jpg" alt="The Reader app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="reader"><a href="/reader/">Reader</a></h3>
+<p class="app-tagline">Save what you read, find more like it</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Save any article in one click with the Reader extension for Chrome and Firefox, add tags and a note, and find it again in seconds with a search that understands tags, sites and exact phrases. Tell Reader which sites you like and every night it reads what's new on them and suggests the articles closest in meaning to the ones you saved. Save a suggestion or wave one off and tomorrow's picks adjust: it learns what you like. There's no Reader server: your library lives in your own private GitHub repo, and discovery runs in your own GitHub account, with the language model running right there, so nothing you save is sent to an AI service. You can try it first with sample articles.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the GitHub REST API with fine-grained tokens, a Manifest V3 browser extension for Chrome and Firefox, a nightly GitHub Actions workflow in Node with RSS/Atom discovery, Readability and robots.txt, sentence embeddings (all-MiniLM-L6-v2 via Transformers.js) for semantic matching, IndexedDB, an installable offline web app with a share target</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/reader/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/reader" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
