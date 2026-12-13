@@ -1,0 +1,50 @@
+{{- /* The short links in data/links.yaml: a table for everyone, plus the editor
+       (static/js/links-editor.js), which only works with a GitHub token.
+       Styles live with the page (content/post/short.md). */ -}}
+<div id="links-view">
+<table class="lk-table">
+  <thead><tr><th>Link</th><th>Goes to</th></tr></thead>
+  <tbody>
+  {{- range sort .Site.Data.links "key" }}
+    <tr data-key="{{ .key }}" data-url="{{ .url }}" data-desc="{{ .desc }}">
+      <td><a href="/{{ .key }}">mco.dev/<b>{{ .key }}</b></a></td>
+      <td>{{ .desc }}</td>
+    </tr>
+  {{- end }}
+  </tbody>
+</table>
+</div>
+
+<div id="links-editor" class="lk-editor" hidden>
+  <div class="lk-toolbar">
+    <input id="links-filter" type="search" placeholder="Filter links" aria-label="Filter links" autocomplete="off">
+    <button id="links-add" type="button">+ Add link</button>
+    <span class="lk-spacer"></span>
+    <button id="links-cancel" type="button">Done</button>
+    <button id="links-save" type="button" class="lk-primary" disabled>Save</button>
+  </div>
+  <p id="links-status" class="lk-status" role="status"></p>
+  <table class="lk-table lk-edit-table">
+    <thead><tr><th>Name</th><th>Goes to (URL)</th><th>Description</th><th><span class="lk-sr">Actions</span></th></tr></thead>
+    <tbody id="links-rows"></tbody>
+  </table>
+  <p class="lk-foot"><button id="links-forget" type="button" class="lk-quiet">Forget my GitHub token</button></p>
+</div>
+
+<p class="lk-foot"><button id="links-edit" type="button" class="lk-quiet">Edit links</button></p>
+
+<dialog id="links-token" class="lk-dialog">
+  <form method="dialog">
+    <h3>Sign in to edit links</h3>
+    <p>Paste a GitHub <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a> for the <b>mco-gh/mco.dev</b> repository with <b>Contents: Read and write</b> access. It stays in this browser.</p>
+    <p id="links-token-error" class="lk-bad" hidden></p>
+    <input id="links-token-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub token">
+    <div class="lk-dialog-buttons">
+      <!-- Continue comes first so Enter picks it; CSS shows it on the right. -->
+      <button value="ok" class="lk-primary">Continue</button>
+      <button value="cancel" formnovalidate>Cancel</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/js/links-editor.js" defer></script>

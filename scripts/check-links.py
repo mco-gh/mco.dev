@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Checks the short links after Hugo has built the site.
 
-Run as: python3 scripts/check-shortlinks.py public
+Run as: python3 scripts/check-links.py public
 
 Reads the short link rules Hugo wrote to public/_redirects (from
-data/shortlinks.yaml) and fails the build if any of them is broken or
+data/links.yaml) and fails the build if any of them is broken or
 would never be used:
 
   - a key is listed twice, or has characters other than a-z, 0-9 and dashes
@@ -45,7 +45,7 @@ for rule in rules:
         problems.append(f"{key}: netlify.toml already redirects /{key}")
 
 if problems:
-    print("Short link problems (data/shortlinks.yaml):", file=sys.stderr)
+    print("Short link problems (data/links.yaml):", file=sys.stderr)
     for p in problems:
         print("  " + p, file=sys.stderr)
     sys.exit(1)

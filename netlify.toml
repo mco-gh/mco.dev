@@ -1,8 +1,8 @@
 [build]
 publish = "public"
-# check-shortlinks.py fails the deploy if a short link (data/shortlinks.yaml)
+# check-links.py fails the deploy if a short link (data/links.yaml)
 # clashes with a page or is malformed.
-command = "hugo && python3 scripts/check-shortlinks.py public"
+command = "hugo && python3 scripts/check-links.py public"
 
 [context.production.environment]
 HUGO_VERSION = "0.69.2"
@@ -11,13 +11,13 @@ HUGO_ENABLEGITINFO = "true"
 PYTHON_VERSION = "3.8"
 
 [context.deploy-preview]
-command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-shortlinks.py public"
+command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
 
 [context.deploy-preview.environment]
 HUGO_VERSION = "0.69.2"
 
 [context.branch-deploy]
-command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-shortlinks.py public"
+command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
 
 [context.branch-deploy.environment]
 HUGO_VERSION = "0.56.3"

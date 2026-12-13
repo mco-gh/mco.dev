@@ -6,9 +6,13 @@
 #   url  - where the link goes.
 #   desc - shown on the directory page, mco.dev/short.
 #
+# Edit here, or on mco.dev/short ("Edit links" at the bottom, needs a GitHub
+# token), which saves this file back as a commit. Keep this simple format:
+# the editor reads and rewrites it, keeping these comments.
+#
 # The build turns this file into public/_redirects (layouts/index.redirects).
 # A page of the site at the same address wins over a link, so
-# scripts/check-shortlinks.py fails the build if a key clashes with one.
+# scripts/check-links.py fails the build if a key clashes with one.
 
 - key: analytics
   url: "https://docs.google.com/presentation/d/e/2PACX-1vRCj0FlM39e5tW65esbBZmVeS4lkkIg-J8G6vTBQNngP9Lw6XOOcP9y1Q56fcwPjELeDqPotj0gqeOu/pub?start=false&loop=false&delayms=3000"
