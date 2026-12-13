@@ -1,6 +1,11 @@
 {{- /* The short links in data/links.yaml: a table for everyone, plus the editor
        (static/js/links-editor.js), which only works with a GitHub token.
-       Styles live with the page (content/post/short.md). */ -}}
+       Styles live with the page (content/post/links.md). */ -}}
+{{- $n := len .Site.Data.links }}
+<div id="links-bar" class="lk-bar">
+  <span id="links-count">{{ $n }} link{{ if ne $n 1 }}s{{ end }}</span>
+  <button id="links-edit" type="button" class="lk-edit-btn">Edit links</button>
+</div>
 <div id="links-view">
 <table class="lk-table">
   <thead><tr><th>Link</th><th>Goes to</th></tr></thead>
@@ -30,8 +35,6 @@
   </table>
   <p class="lk-foot"><button id="links-forget" type="button" class="lk-quiet">Forget my GitHub token</button></p>
 </div>
-
-<p class="lk-foot"><button id="links-edit" type="button" class="lk-quiet">Edit links</button></p>
 
 <dialog id="links-token" class="lk-dialog">
   <form method="dialog">

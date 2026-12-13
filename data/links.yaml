@@ -4,9 +4,9 @@
 # One entry per link:
 #   key  - the short name: mco.dev/<key>. Lowercase letters, digits and dashes.
 #   url  - where the link goes.
-#   desc - shown on the directory page, mco.dev/short.
+#   desc - shown on the directory page, mco.dev/links.
 #
-# Edit here, or on mco.dev/short ("Edit links" at the bottom, needs a GitHub
+# Edit here, or on mco.dev/links ("Edit links" above the table, needs a GitHub
 # token), which saves this file back as a commit. Keep this simple format:
 # the editor reads and rewrites it, keeping these comments.
 #
@@ -92,7 +92,7 @@
 - key: lab13feb
   url: "https://cloud.google.com/looker/docs/studio/quick-start-guide"
   desc: "Feb 13 lab"
-- key: links
+- key: links-talk
   url: "https://docs.google.com/presentation/d/e/2PACX-1vTfFInylu1jjFq8JiB3r7EVntCNJ1duIZJCbo_kSE2kt78Fs0dDzR4lsuIKlgF6O6QYDQ6N_Ti1tTQI/pub?start=false&loop=false&delayms=3000"
   desc: "Marc's short links talk"
 - key: meet

@@ -1,4 +1,4 @@
-// Editor for the short links on mco.dev/short.
+// Editor for the short links on mco.dev/links.
 //
 // The links live in data/links.yaml in the mco-gh/mco.dev repo. This page
 // reads that file through the GitHub API, lets you add, change and delete
@@ -8,7 +8,7 @@
 // Signing in takes a GitHub fine-grained token with Contents read and write
 // access to mco-gh/mco.dev, kept in this browser's localStorage.
 //
-// Markup: layouts/shortcodes/links.html. Styles: content/post/short.md.
+// Markup: layouts/shortcodes/links.html. Styles: content/post/links.md.
 
 (() => {
   const REPO = 'mco-gh/mco.dev';
@@ -23,6 +23,8 @@
   const $ = (id) => document.getElementById(id);
   let view = $('links-view'); // replaced by a fresh copy once a save is live
   const editor = $('links-editor');
+  const bar = $('links-bar'); // the link count and the Edit links button
+  const countLabel = $('links-count');
   const editButton = $('links-edit');
   const tokenDialog = $('links-token');
   const tokenInput = $('links-token-input');
@@ -141,7 +143,7 @@
         .sort((a, b) => a.key.localeCompare(b.key))
         .map((l) => ({ orig: { ...l }, ...structuredClone(l), deleted: false }));
       view.hidden = true;
-      editButton.hidden = true;
+      bar.hidden = true;
       editor.hidden = false;
       filterInput.value = '';
       render();
@@ -163,7 +165,7 @@
     rows = [];
     editor.hidden = true;
     view.hidden = false;
-    editButton.hidden = false;
+    bar.hidden = false;
   }
 
   function askForToken(message = '') {
@@ -305,7 +307,7 @@
     if (changed.length) parts.push(`change ${list(changed, (r) => r.orig.key)}`);
     if (deleted.length) parts.push(`delete ${list(deleted, (r) => r.orig.key)}`);
     const text = parts.join('; ');
-    return `Links: ${text}\n\nSaved from the editor on mco.dev/short.`;
+    return `Links: ${text}\n\nSaved from the editor on mco.dev/links.`;
   }
 
   async function save() {
@@ -369,6 +371,8 @@
           fresh.hidden = !editor.hidden;
           view.replaceWith(fresh);
           view = fresh;
+          const n = links.length;
+          countLabel.textContent = `${n} link${n === 1 ? '' : 's'}`;
           setStatus('Live: your changes are on mco.dev.', 'lk-good');
           return;
         }
@@ -392,7 +396,7 @@
     rows = [];
     editor.hidden = true;
     view.hidden = false;
-    editButton.hidden = false;
+    bar.hidden = false;
   });
   tokenDialog.addEventListener('close', () => {
     if (tokenDialog.returnValue !== 'ok') return;
@@ -404,6 +408,6 @@
   window.addEventListener('beforeunload', (e) => {
     if (!editor.hidden && changes().count) e.preventDefault();
   });
-  // mco.dev/short#edit opens the editor straight away.
+  // mco.dev/links#edit opens the editor straight away.
   if (location.hash === '#edit') openEditor();
 })();

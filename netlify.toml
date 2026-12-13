@@ -76,6 +76,19 @@ to = "/code/"
 status = 301
 force = true
 
+# The short links page moved from /short to /links.
+[[redirects]]
+from = "/short/*"
+to = "/links/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/short"
+to = "/links/"
+status = 301
+force = true
+
 [[redirects]]
 from = "/reader/*"
 to = "/memex/:splat"
