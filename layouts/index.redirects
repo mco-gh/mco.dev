@@ -1,0 +1,8 @@
+{{- /* Netlify redirect rules, published as public/_redirects. Netlify reads these
+       before the [[redirects]] in netlify.toml, and the first matching rule wins. */ -}}
+# Generated from data/shortlinks.yaml by layouts/index.redirects: edit those, not this file.
+
+# Short links. Not forced: a real page at the same address wins.
+{{- range sort .Site.Data.shortlinks "key" }}
+/{{ .key }}  {{ .url }}  301
+{{- end }}

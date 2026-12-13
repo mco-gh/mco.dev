@@ -1,0 +1,186 @@
+# Short links, served at mco.dev/<key>. Moved here from the mco.fyi
+# Cloud Run + Firestore app in December 2026.
+#
+# One entry per link:
+#   key  - the short name: mco.dev/<key>. Lowercase letters, digits and dashes.
+#   url  - where the link goes.
+#   desc - shown on the directory page, mco.dev/short.
+#
+# The build turns this file into public/_redirects (layouts/index.redirects).
+# A page of the site at the same address wins over a link, so
+# scripts/check-shortlinks.py fails the build if a key clashes with one.
+
+- key: analytics
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vRCj0FlM39e5tW65esbBZmVeS4lkkIg-J8G6vTBQNngP9Lw6XOOcP9y1Q56fcwPjELeDqPotj0gqeOu/pub?start=false&loop=false&delayms=3000"
+  desc: "Google Cloud Analytics Talk"
+- key: app
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vR4BK1UEBOu2psfjkYcHW8CVDBnMvw2U24rWUPURZcYNyMpR2xMvYybMynTyq6xRHCqMS604t3vA0ci/pub?start=false&loop=false&delayms=3000"
+  desc: "Build an App with Python and AI"
+- key: bands
+  url: "https://datastudio.google.com/u/0/reporting/ca35a15e-868b-4529-9c6c-0a5610e23a3e/page/Viq6"
+  desc: "Battle of the Bands dashboard"
+- key: bio
+  url: "https://mco.dev/about-marc"
+  desc: "Marc's photo and bio"
+- key: biz
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vTdiPH4SuNYDFnOlaOggQIqYXX3DgP7wys8zt9CwQwYnnp7Er2QKFOVjh7dhZq9YsWF7DJQ4TRzBjZl/pub?start=false&loop=false&delayms=3000"
+  desc: "Slides - Solving a Business Problem  with Google Vertex AI"
+- key: career
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vR5q-diyTybLhesfXJ9CgqVqWM_KyFnihSQ2JLAS_IEXmCB3LxKe6SQ5aR4v5an4FHP1odN-PMWgtzq/pub?start=false&loop=false&delayms=3000"
+  desc: "Career Guidance Talk"
+- key: chatbot
+  url: "https://colab.research.google.com/drive/1Zp0VYv0J19n_f2H917GVt-LsiaprqTc0?usp=sharing"
+  desc: "Chatbot Notebook"
+- key: classifier
+  url: "https://colab.research.google.com/drive/1lIIoG4CliO9175NDlDm2vdwGXgqkSMPo?usp=sharing"
+  desc: "classifier notebook"
+- key: codelabs
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vSrE9_Wgw8FeISOUsRorMGsMPt2KfMQx9S_Kps8MW7s486Mn37i5aB4TferfDswhmAPWn0hE-q-xObq/pub?start=false&loop=false&delayms=3000"
+  desc: "Slides - Building Codelabs the Google Way"
+- key: coupon
+  url: "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgcp.secure.force.com%2FGCPEDU%3Fcid%3DY5QpI9Wf11E8CRESgqbtHn8L0uXNtjuBf4GwRhwu1kzvBrm3oxFE2TKQvj99wh2c%2F%26data%3D05%257C02%257Cm.cohen%40surrey.ac.uk%257Cee62d041fd504e0526f208dd443bc28a%257C6b902693107440aa9e21d89446a2ebb5%257C0%257C0%257C638741745626652425%257CUnknown%257CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%257C0%257C%257C%257C%26sdata%3DbS4ieeWwPzz4Xh%2BQcR5DzWwkH71j7T8TmfLoKhBMl5U%3D%26reserved%3D0&data=05%7C02%7Cm.cohen%40surrey.ac.uk%7C7f93d1e22a9344ed3fd408dd4619f86b%7C6b902693107440aa9e21d89446a2ebb5%7C0%7C0%7C638743799623179684%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=OBj50lOFebSQF7U05NRFv5dhikWL6ZYFa0wGAK7gxx8%3D&reserved=0"
+  desc: "Google Cloud Coupon Credits"
+- key: coursework
+  url: "https://docs.google.com/document/d/1V4yD1M6Nl0nHd0w1Dioyoh_5m0OSs_9yaBFvFnZOvKw/edit?usp=sharing"
+  desc: "COMM0034 Coursework"
+- key: crypto
+  url: "https://colab.research.google.com/drive/1yl0WSfhuWrWi1k_fptbNOFkt8GV-JlMh?usp=sharing"
+  desc: "Modern Cryptography Notebook"
+- key: digmin
+  url: "https://docs.google.com/document/d/1Z9LAjR52IXQ0hKLi5A01SpvGzCN5tsslF_aflqafDtE/edit"
+  desc: "Notes on Digital Minimalism by Cal Newport"
+- key: ds
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vTApXcEUJKfwalP6OhpjimeElATkYLHTZjbVeI94ubp4k8dg3Vq7D5kFg7d9Sx-bmfeib6QiZYVjdbT/pub?start=false&loop=false&delayms=3000"
+  desc: "Data Science in the Google Cloud - A Guided Tour"
+- key: embeddings
+  url: "https://colab.research.google.com/drive/1MyuLlisceQ2U48nx3qOxKnnbD2rY5iuV?usp=sharing"
+  desc: "embeddings exercise notebook"
+- key: eval
+  url: "https://docs.google.com/forms/d/e/1FAIpQLSfAUu1jyHr5xYfADFGSSKKLH4RKcmDR-O_DjrKLeZnN1pzE1Q/viewform?usp=sharing"
+  desc: "course eval form"
+- key: forecast
+  url: "https://codelabs.developers.google.com/codelabs/automl-forecasting-with-vertex-ai"
+  desc: "Vertex AI Forecasting Codelab"
+- key: genai
+  url: "https://docs.google.com/presentation/d/1dEdWSH6G_ppe9OWCdML66B3krrEK0HK52RsD49hoj8o/edit?usp=sharing&resourcekey=0-BxW1zFx1ObGtoIBWgk6-Xw"
+  desc: "Lessons Learned Building  a GenAI Powered App"
+- key: human
+  url: "https://turing-329575118384.europe-west2.run.app/human"
+  desc: "Turing test human"
+- key: internet
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQ4bAJyj_reujvV9Wu1oe_5lfbCXEbO7nlklXgl1qMC_LKVZvd7ejpyuTXO93aMaM21VIzFUN_-AaeU/pub?start=false&loop=false&delayms=3000"
+  desc: "Slides - How the Internet Works"
+- key: interview
+  url: "https://docs.google.com/presentation/d/1gSsuA1Qyr0E07zzZaeOPGKNa6XByomo4km-QJlPjv4A/"
+  desc: "Interviewing Tips and Strategies"
+- key: irl1
+  url: "https://forms.gle/hsJ7SrtTBSftgUG18"
+  desc: "Starting IRL Form"
+- key: irl2
+  url: "https://forms.gle/vGges79iKeUPQmMW7"
+  desc: "Ending IRL Form"
+- key: journey
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vS9Q26s10BUQSqxpAwoFNegS3fEx8aKe6uaRIGltWhIt9G67biwy1QlVoBQ1aIBL4iSqZDcvd_k3-3V/pub?start=false&loop=false&delayms=3000"
+  desc: "slides - My Journey"
+- key: lab
+  url: "https://codelabs.developers.google.com/codelabs/cloud-bigquery-wikipedia?hl=en"
+  desc: "Lecture 1 Lab"
+- key: lab13feb
+  url: "https://cloud.google.com/looker/docs/studio/quick-start-guide"
+  desc: "Feb 13 lab"
+- key: links
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vTfFInylu1jjFq8JiB3r7EVntCNJ1duIZJCbo_kSE2kt78Fs0dDzR4lsuIKlgF6O6QYDQ6N_Ti1tTQI/pub?start=false&loop=false&delayms=3000"
+  desc: "Marc's short links talk"
+- key: meet
+  url: "https://meet.google.com/nre-eknc-bvw"
+  desc: "Marc's Google Meet"
+- key: mllab
+  url: "https://colab.research.google.com/github/mco-gh/DL-Workshop/blob/master/mco_mnist_lab.ipynb"
+  desc: "Build a Digit Classification model on a Google TPU Using Keras and TensorFlow"
+- key: mltalk
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vSOe1j_InIywvubsHaFwCGC9UanaSDu7eSuz7LFocsM3Q5GZUXgzvmxIZvzQiQ7VMf1udHJljuDQSK0/pub?start=false&loop=false&delayms=3000&slide=id.g652175cb9f_0_0"
+  desc: "Slides: Machine Learning and the Google Cloud"
+- key: mmnb
+  url: "https://colab.research.google.com/drive/1Gx299mqmFq50RKGiZLdIAmTT-1kdfEkM"
+  desc: "Model Monitoring Notebook"
+- key: nb
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vRV3DeHhWr7z8NPsl6JaAJPF-nB9ctAsEicfG-x1qCWXsw6KTPGJwuD6z0uS_7Fef-nRLy4MAprNkWl/pub?start=false&loop=false&delayms=3000"
+  desc: "Notebooks talk"
+- key: nerdle
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQDcVg1x3TiMljcJDWZogJFOmSHgs6oicEYAaygujQr8h9ScZMPPlYGggxh8CStR_WcfCYB6tW6mR0N/pub?start=false&loop=false&delayms=3000"
+  desc: "Nerdle Talk"
+- key: normal
+  url: "https://docs.google.com/spreadsheets/d/1B15PexPnJNCv-Fwa7FyqOeWQWYOHb1RCGhHoL3Uow78/edit#gid=338040405"
+  desc: "Normal Distribution"
+- key: pycloud
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vSWwKWYtt78Yxyrlzl3-NdQ9-kJDa2Ew3CNyfRBi5oHkieerM1WRoGfrFjRqPloP2XPrXqByZynEdGw/pub?start=false&loop=false&delayms=3000"
+  desc: "Deploying Python Apps in the Cloud the Easy Way"
+- key: pytour
+  url: "https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf"
+  desc: "Jake's Whirlwind Tour of Python"
+- key: question
+  url: "https://docs.google.com/presentation/d/e/2QANgcCBFnaGJh9MnFUWRoAM56bUMxMoXyvhEcNIWD6MSY8gO2L4oehC-2YNzVI1ot0qrgQvWJmUKHCaTVOw/askquestion?seriesId=f7f7fea5-f2d1-4c5f-9ab1-9aa79ecbb84f"
+  desc: "For asking live questions during presentation"
+- key: questions
+  url: "https://docs.google.com/presentation/d/e/2QANgcCBFnaGJh9MnFUWRoAM56bUMxMoXyvhEcNIWD6MSY8gO2L4oehC-2YNzVI1ot0qrgQvWJmUKHCaTVOw/askquestion?seriesId=f7f7fea5-f2d1-4c5f-9ab1-9aa79ecbb84f"
+  desc: "For asking live questions during presentation"
+- key: run
+  url: "https://codelabs.developers.google.com/codelabs/cloud-run-dev2prod#0"
+  desc: "Cloud Run Lab"
+- key: run-demo
+  url: "https://www.youtube.com/watch?v=CN_RyMxAQxg"
+  desc: "Dev to Prod in Three Easy Steps with Cloud Run"
+- key: sdiff
+  url: "https://colab.research.google.com/drive/1TPoEqhXVXGXvqB1iOCwehCYx36TF8liP?usp=sharing"
+  desc: "Stable Diffusion Notebook"
+- key: solving
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vT3G-hiN26c8eOUFml2tecMBEh2VNkxjdkzKvUV2UFoQpMYKh4kKDN08dkVJHpKikuFqrrEjnzeKc9w/pub?start=false&loop=false&delayms=3000"
+  desc: "Slides - Solving by Software"
+- key: survey
+  url: "https://itempool.com/mco/live"
+  desc: "interactive surveys"
+- key: tour
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vRjG7gaJSKzNutGNx74lgNXN19oeq0gZynOZ7vBiDGCTzhJIge8opfyjl_jRbJMgOieOUVIZWZsu6qb/pub?start=false&loop=false&delayms=3000"
+  desc: "Google Cloud - A Guided Tour"
+- key: turing
+  url: "https://turing-329575118384.europe-west2.run.app/"
+  desc: "turing tester"
+- key: vibe
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vR4BK1UEBOu2psfjkYcHW8CVDBnMvw2U24rWUPURZcYNyMpR2xMvYybMynTyq6xRHCqMS604t3vA0ci/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibe coding course"
+- key: vml
+  url: "https://observablehq.com/@marcacohen/visualizing-gradient-descent"
+  desc: "Visualizing Machine Learning Observable Notebook"
+- key: voice
+  url: "https://www.leancoffeetable.com/TaskBoard/View/2894d72d-3d9a-4522-8e0c-83a400b7968d?guest=true"
+  desc: "Voice of the Partner Event"
+- key: week1
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQ4bAJyj_reujvV9Wu1oe_5lfbCXEbO7nlklXgl1qMC_LKVZvd7ejpyuTXO93aMaM21VIzFUN_-AaeU/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibecode Week 1"
+- key: week2
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vR7XRr_T-i-jHFz2dPbzbfYvgsU_L0D4mVyuiFu1ZTzvY99fw1GcJ8Gd3QZ9UZqpEkjNDJXSxMJPVRU/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibecode Week 2"
+- key: week3
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQ-s6BA-NxBVyMl2_bwmqQQAUPOq0yyaTBCokfLx4PKgU63oyef8p04m1_4yDQtp__Nij0Md1CZa5DB/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibecode Week 3"
+- key: week4
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQtTe5T_1XeDD6yZncKEpv--4lRhpzZA8f-CYoWzhKz8P5hipsJ1PVvKdEjOK39HqBbrKj5IPtQPzzU/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibe Code Week 4"
+- key: week5
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQKt-xrmrgJN8Ka8qPOkXBTJ_1vEk7W1lnpL7da_3sgFDaNRlZAREs4-HClwacxmR4rvmt6wTL0S_RM/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibecode Week 5"
+- key: week6
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vQZ-lD5nwsniyP5AlvieSc1iVCVKuUbnouK7S4G-xfrKGGcdxqzIbpHHgNLOrb08gEFza8f2hFbgMpX/pub?start=false&loop=false&delayms=3000"
+  desc: "Vibecode Week 6"
+- key: wiki
+  url: "https://docs.google.com/presentation/d/1PB9oz0UCWf47qWRvLpd3OT4vvUPoV_XBeGeRvSxpf_o/"
+  desc: "Processing 10TB of Wikipedia Page Views Slide Deck"
+- key: wiki1
+  url: "https://mco.dev/processing-10tb-of-wikipedia-page-views-part-1/"
+  desc: "Processing 10TB of Wikipedia Page Views - Part 1"
+- key: wiki2
+  url: "https://mco.dev/processing-10tb-of-wikipedia-page-views-part-2/"
+  desc: "Processing 10TB of Wikipedia Page Views - Part 2"
+- key: zoom
+  url: "https://citylit.zoom.us/j/95159519226"
+  desc: "final meeting - Build an App with Python and AI"

@@ -20,6 +20,21 @@ disqusShortname = "mco-dev.disqus.com"
 paginate = 30
 canonifyurls = true
 
+# Short links (data/shortlinks.yaml) become public/_redirects, made from
+# layouts/index.redirects alongside the home page. This recipe also works in
+# Hugo 0.69, which Netlify builds the site with.
+[mediaTypes."text/netlify"]
+  delimiter = ""
+
+[outputFormats.REDIRECTS]
+  mediaType = "text/netlify"
+  baseName = "_redirects"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "REDIRECTS"]
+
 [permalinks]
   post = "/:title/"
 
