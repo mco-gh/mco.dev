@@ -74,15 +74,6 @@
 - key: journey
   url: "https://docs.google.com/presentation/d/e/2PACX-1vS9Q26s10BUQSqxpAwoFNegS3fEx8aKe6uaRIGltWhIt9G67biwy1QlVoBQ1aIBL4iSqZDcvd_k3-3V/pub?start=false&loop=false&delayms=3000"
   desc: "slides - My Journey"
-- key: lab
-  url: "https://codelabs.developers.google.com/codelabs/cloud-bigquery-wikipedia?hl=en"
-  desc: "Lecture 1 Lab"
-- key: lab13feb
-  url: "https://cloud.google.com/looker/docs/studio/quick-start-guide"
-  desc: "Feb 13 lab"
-- key: links-talk
-  url: "https://docs.google.com/presentation/d/e/2PACX-1vTfFInylu1jjFq8JiB3r7EVntCNJ1duIZJCbo_kSE2kt78Fs0dDzR4lsuIKlgF6O6QYDQ6N_Ti1tTQI/pub?start=false&loop=false&delayms=3000"
-  desc: "Marc's short links talk"
 - key: meet
   url: "https://meet.google.com/nre-eknc-bvw"
   desc: "Marc's Google Meet"
@@ -92,9 +83,6 @@
 - key: mltalk
   url: "https://docs.google.com/presentation/d/e/2PACX-1vSOe1j_InIywvubsHaFwCGC9UanaSDu7eSuz7LFocsM3Q5GZUXgzvmxIZvzQiQ7VMf1udHJljuDQSK0/pub?start=false&loop=false&delayms=3000&slide=id.g652175cb9f_0_0"
   desc: "Slides: Machine Learning and the Google Cloud"
-- key: mmnb
-  url: "https://colab.research.google.com/drive/1Gx299mqmFq50RKGiZLdIAmTT-1kdfEkM"
-  desc: "Model Monitoring Notebook"
 - key: nb
   url: "https://docs.google.com/presentation/d/e/2PACX-1vRV3DeHhWr7z8NPsl6JaAJPF-nB9ctAsEicfG-x1qCWXsw6KTPGJwuD6z0uS_7Fef-nRLy4MAprNkWl/pub?start=false&loop=false&delayms=3000"
   desc: "Notebooks talk"
@@ -119,6 +107,9 @@
 - key: sdiff
   url: "https://colab.research.google.com/drive/1TPoEqhXVXGXvqB1iOCwehCYx36TF8liP?usp=sharing"
   desc: "Stable Diffusion Notebook"
+- key: shortlinks
+  url: "https://docs.google.com/presentation/d/e/2PACX-1vTfFInylu1jjFq8JiB3r7EVntCNJ1duIZJCbo_kSE2kt78Fs0dDzR4lsuIKlgF6O6QYDQ6N_Ti1tTQI/pub?start=false&loop=false&delayms=3000"
+  desc: "Marc's short links talk"
 - key: solving
   url: "https://docs.google.com/presentation/d/e/2PACX-1vT3G-hiN26c8eOUFml2tecMBEh2VNkxjdkzKvUV2UFoQpMYKh4kKDN08dkVJHpKikuFqrrEjnzeKc9w/pub?start=false&loop=false&delayms=3000"
   desc: "Slides - Solving by Software"
