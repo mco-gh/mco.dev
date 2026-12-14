@@ -77,12 +77,6 @@
 - key: interview
   url: "https://docs.google.com/presentation/d/1gSsuA1Qyr0E07zzZaeOPGKNa6XByomo4km-QJlPjv4A/"
   desc: "Interviewing Tips and Strategies"
-- key: irl1
-  url: "https://forms.gle/hsJ7SrtTBSftgUG18"
-  desc: "Starting IRL Form"
-- key: irl2
-  url: "https://forms.gle/vGges79iKeUPQmMW7"
-  desc: "Ending IRL Form"
 - key: journey
   url: "https://docs.google.com/presentation/d/e/2PACX-1vS9Q26s10BUQSqxpAwoFNegS3fEx8aKe6uaRIGltWhIt9G67biwy1QlVoBQ1aIBL4iSqZDcvd_k3-3V/pub?start=false&loop=false&delayms=3000"
   desc: "slides - My Journey"
