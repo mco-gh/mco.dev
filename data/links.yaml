@@ -116,12 +116,6 @@
 - key: pytour
   url: "https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf"
   desc: "Jake's Whirlwind Tour of Python"
-- key: question
-  url: "https://docs.google.com/presentation/d/e/2QANgcCBFnaGJh9MnFUWRoAM56bUMxMoXyvhEcNIWD6MSY8gO2L4oehC-2YNzVI1ot0qrgQvWJmUKHCaTVOw/askquestion?seriesId=f7f7fea5-f2d1-4c5f-9ab1-9aa79ecbb84f"
-  desc: "For asking live questions during presentation"
-- key: questions
-  url: "https://docs.google.com/presentation/d/e/2QANgcCBFnaGJh9MnFUWRoAM56bUMxMoXyvhEcNIWD6MSY8gO2L4oehC-2YNzVI1ot0qrgQvWJmUKHCaTVOw/askquestion?seriesId=f7f7fea5-f2d1-4c5f-9ab1-9aa79ecbb84f"
-  desc: "For asking live questions during presentation"
 - key: run
   url: "https://codelabs.developers.google.com/codelabs/cloud-run-dev2prod#0"
   desc: "Cloud Run Lab"
@@ -149,9 +143,6 @@
 - key: vml
   url: "https://observablehq.com/@marcacohen/visualizing-gradient-descent"
   desc: "Visualizing Machine Learning Observable Notebook"
-- key: voice
-  url: "https://www.leancoffeetable.com/TaskBoard/View/2894d72d-3d9a-4522-8e0c-83a400b7968d?guest=true"
-  desc: "Voice of the Partner Event"
 - key: week1
   url: "https://docs.google.com/presentation/d/e/2PACX-1vQ4bAJyj_reujvV9Wu1oe_5lfbCXEbO7nlklXgl1qMC_LKVZvd7ejpyuTXO93aMaM21VIzFUN_-AaeU/pub?start=false&loop=false&delayms=3000"
   desc: "Vibecode Week 1"
