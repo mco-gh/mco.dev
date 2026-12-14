@@ -5,6 +5,12 @@
 <meta name="author" content="{{ .Site.Author.name }}">
 <meta name="keywords" content="{{ with .Keywords }}{{ delimit . ", " }}{{ end }}{{ if .Site.Params.keywords }}, {{ delimit .Site.Params.keywords ", " }}{{ end }}">
 <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else if .IsPage }}{{ .Summary }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+{{- /* Tag, category and archive pages only list posts: keep them out of
+  Google's index (it skipped most of them anyway) but let it follow their
+  links. The Kind names differ between Hugo 0.69 (Netlify) and newer Hugo. */}}
+{{ if in (slice "taxonomy" "taxonomyTerm" "term") .Kind }}
+<meta name="robots" content="noindex, follow">
+{{ end }}
 
 <!-- Meta Social -->
 <meta property="og:description" content="{{ if .Description }}{{ .Description }}{{ else if .IsPage }}{{ .Summary }}{{ else }}{{ .Site.Params.description }}{{ end }}">
