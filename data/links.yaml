@@ -101,9 +101,6 @@
 - key: turing
   url: "https://turing-329575118384.europe-west2.run.app/"
   desc: "turing tester"
-- key: vibe
-  url: "https://docs.google.com/presentation/d/e/2PACX-1vR4BK1UEBOu2psfjkYcHW8CVDBnMvw2U24rWUPURZcYNyMpR2xMvYybMynTyq6xRHCqMS604t3vA0ci/pub?start=false&loop=false&delayms=3000"
-  desc: "Vibe coding course"
 - key: vml
   url: "https://observablehq.com/@marcacohen/visualizing-gradient-descent"
   desc: "Visualizing Machine Learning Observable Notebook"
