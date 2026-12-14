@@ -56,9 +56,6 @@
 - key: embeddings
   url: "https://colab.research.google.com/drive/1MyuLlisceQ2U48nx3qOxKnnbD2rY5iuV?usp=sharing"
   desc: "embeddings exercise notebook"
-- key: eval
-  url: "https://docs.google.com/forms/d/e/1FAIpQLSfAUu1jyHr5xYfADFGSSKKLH4RKcmDR-O_DjrKLeZnN1pzE1Q/viewform?usp=sharing"
-  desc: "course eval form"
 - key: forecast
   url: "https://codelabs.developers.google.com/codelabs/automl-forecasting-with-vertex-ai"
   desc: "Vertex AI Forecasting Codelab"
