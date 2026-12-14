@@ -20,33 +20,18 @@
 - key: app
   url: "https://docs.google.com/presentation/d/e/2PACX-1vR4BK1UEBOu2psfjkYcHW8CVDBnMvw2U24rWUPURZcYNyMpR2xMvYybMynTyq6xRHCqMS604t3vA0ci/pub?start=false&loop=false&delayms=3000"
   desc: "Build an App with Python and AI"
-- key: bands
-  url: "https://datastudio.google.com/u/0/reporting/ca35a15e-868b-4529-9c6c-0a5610e23a3e/page/Viq6"
-  desc: "Battle of the Bands dashboard"
 - key: bio
   url: "https://docs.google.com/presentation/d/1oblevhNeKkOisQospClVXrMQPqocRg_0/"
   desc: "Marc's photo and bio"
-- key: biz
-  url: "https://docs.google.com/presentation/d/e/2PACX-1vTdiPH4SuNYDFnOlaOggQIqYXX3DgP7wys8zt9CwQwYnnp7Er2QKFOVjh7dhZq9YsWF7DJQ4TRzBjZl/pub?start=false&loop=false&delayms=3000"
-  desc: "Slides - Solving a Business Problem  with Google Vertex AI"
 - key: career
   url: "https://docs.google.com/presentation/d/e/2PACX-1vR5q-diyTybLhesfXJ9CgqVqWM_KyFnihSQ2JLAS_IEXmCB3LxKe6SQ5aR4v5an4FHP1odN-PMWgtzq/pub?start=false&loop=false&delayms=3000"
   desc: "Career Guidance Talk"
-- key: chatbot
-  url: "https://colab.research.google.com/drive/1Zp0VYv0J19n_f2H917GVt-LsiaprqTc0?usp=sharing"
-  desc: "Chatbot Notebook"
 - key: classifier
   url: "https://colab.research.google.com/drive/1lIIoG4CliO9175NDlDm2vdwGXgqkSMPo?usp=sharing"
   desc: "classifier notebook"
 - key: codelabs
   url: "https://docs.google.com/presentation/d/e/2PACX-1vSrE9_Wgw8FeISOUsRorMGsMPt2KfMQx9S_Kps8MW7s486Mn37i5aB4TferfDswhmAPWn0hE-q-xObq/pub?start=false&loop=false&delayms=3000"
   desc: "Slides - Building Codelabs the Google Way"
-- key: coursework
-  url: "https://docs.google.com/document/d/1V4yD1M6Nl0nHd0w1Dioyoh_5m0OSs_9yaBFvFnZOvKw/edit?usp=sharing"
-  desc: "COMM0034 Coursework"
-- key: crypto
-  url: "https://colab.research.google.com/drive/1yl0WSfhuWrWi1k_fptbNOFkt8GV-JlMh?usp=sharing"
-  desc: "Modern Cryptography Notebook"
 - key: digmin
   url: "https://docs.google.com/document/d/1Z9LAjR52IXQ0hKLi5A01SpvGzCN5tsslF_aflqafDtE/edit"
   desc: "Notes on Digital Minimalism by Cal Newport"
@@ -56,9 +41,6 @@
 - key: embeddings
   url: "https://colab.research.google.com/drive/1MyuLlisceQ2U48nx3qOxKnnbD2rY5iuV?usp=sharing"
   desc: "embeddings exercise notebook"
-- key: forecast
-  url: "https://codelabs.developers.google.com/codelabs/automl-forecasting-with-vertex-ai"
-  desc: "Vertex AI Forecasting Codelab"
 - key: genai
   url: "https://docs.google.com/presentation/d/1dEdWSH6G_ppe9OWCdML66B3krrEK0HK52RsD49hoj8o/edit?usp=sharing&resourcekey=0-BxW1zFx1ObGtoIBWgk6-Xw"
   desc: "Lessons Learned Building  a GenAI Powered App"
@@ -113,9 +95,6 @@
 - key: solving
   url: "https://docs.google.com/presentation/d/e/2PACX-1vT3G-hiN26c8eOUFml2tecMBEh2VNkxjdkzKvUV2UFoQpMYKh4kKDN08dkVJHpKikuFqrrEjnzeKc9w/pub?start=false&loop=false&delayms=3000"
   desc: "Slides - Solving by Software"
-- key: survey
-  url: "https://itempool.com/mco/live"
-  desc: "interactive surveys"
 - key: tour
   url: "https://docs.google.com/presentation/d/e/2PACX-1vRjG7gaJSKzNutGNx74lgNXN19oeq0gZynOZ7vBiDGCTzhJIge8opfyjl_jRbJMgOieOUVIZWZsu6qb/pub?start=false&loop=false&delayms=3000"
   desc: "Google Cloud - A Guided Tour"
