@@ -26,7 +26,14 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
   headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
 });
 
+// Switched off for now: relayed traffic is billed with no spending cap, and the limits
+// above don't stop a determined abuser. While this is false nobody gets credentials and
+// the apps only connect directly. Set it to true to switch the relay back on.
+const ENABLED = false;
+
 export default async (req) => {
+  if (!ENABLED) return json({ error: 'TURN is switched off' }, 503);
+
   // Only hand credentials to pages on this site, or to someone opening this URL
   // directly ('none'). Every current browser sends this header, so a request
   // without it is a script, and other sites can't quietly borrow the relay.
