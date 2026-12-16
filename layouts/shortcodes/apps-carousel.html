@@ -159,7 +159,8 @@
       </a>
     </li>
     {{- end }}
-    {{- if not (in $skip "talk") }}
+    {{- /* Talk is switched off for now (see netlify.toml). To bring it back: if not (in $skip "talk") */}}
+    {{- if false }}
     <li class="ac-app">
       <a href="/talk/" target="_blank">
         <img src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy">

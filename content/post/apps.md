@@ -303,6 +303,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
+<!-- Talk is switched off for now (see netlify.toml).
 <div class="app-card" data-tags="tools">
 <a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
@@ -317,6 +318,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 </div>
+-->
 
 <div class="app-card" data-tags="tools">
 <a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
