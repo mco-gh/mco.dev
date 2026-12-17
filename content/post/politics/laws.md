@@ -10,7 +10,7 @@ Two men in the West Bank each commit murder in a terror attack. One is Palestini
 
 <!--more-->
 
-The other is an Israeli settler. He's tried in a civilian court, where the death penalty applies only if he meant to negate the existence of the State of Israel. That's Israel's Death Penalty for Terrorists Law, passed in March 2026. It's one of 49 Israeli laws and military orders I've collected on a new site, Unequal by Law.
+The other is an Israeli settler. He's tried in a civilian court, where the death penalty applies only if he meant to negate the existence of the State of Israel. That's Israel's Death Penalty for Terrorists Law, passed in March 2026. It's one of 49 Israeli laws and military orders I've collected on a new site, <a target="_blank" href="https://mco.dev/laws/">Unequal by Law</a>.
 
 I sorted them by how they treat Palestinians differently:
 
