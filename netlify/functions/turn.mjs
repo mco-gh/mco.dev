@@ -1,34 +1,31 @@
-// GET /api/turn: short-lived TURN relay credentials for the peer-to-peer apps
-// (BG, Chess, Talk). When two browsers can't connect directly (mobile data,
-// strict routers, browsers that block local connections), Cloudflare's TURN
-// service relays the traffic between them.
+// GET /api/turn: TURN relay credentials for the peer-to-peer apps (Quiz, BG, Chess,
+// Bridge and others). When two browsers can't connect directly (mobile data, strict
+// routers, browsers that block local connections), Metered's TURN service relays the
+// traffic between them.
 //
-// The Cloudflare TURN key stays here on the server; browsers only ever see
-// credentials that expire. Set two environment variables in Netlify
-// (Site configuration > Environment variables):
-//   CLOUDFLARE_TURN_KEY_ID     the TURN key's ID
-//   CLOUDFLARE_TURN_API_TOKEN  the TURN key's API token
+// It's a free Metered plan with no payment card: 500 MB a month, then the relay stops
+// and the apps only connect directly. That's plenty for games, but not for video calls.
+// Keep it that way: don't add funds, a card or auto-reload at dashboard.metered.ca.
+//
+// Set two environment variables in Netlify (Site configuration > Environment variables),
+// from a credential made in Metered's dashboard:
+//   METERED_TURN_USERNAME
+//   METERED_TURN_PASSWORD
 // Without them this returns 503 and the apps fall back to direct connections.
 //
-// Abuse limits, since relayed traffic beyond Cloudflare's free allowance is billed:
+// These credentials don't expire, and browsers need them to connect, so a determined
+// abuser could use up the month's allowance (but not run up a bill). If that happens,
+// make a new credential, delete the old one and update the variables. To make it harder:
 // - only browsers on this site (or someone opening the URL directly) get credentials;
-// - credentials expire after 4 hours;
 // - each IP address gets at most 20 requests every 3 minutes (Netlify answers 429 beyond that).
-// None of this stops a determined abuser, so watch usage in Cloudflare's dashboard;
-// deleting either variable and redeploying switches the relay off.
-
-// Seconds. A relayed call breaks when its credentials expire, so this has to outlast
-// a long call; the apps fetch fresh credentials at most an hour before using them.
-const TTL = 4 * 60 * 60;
 
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status,
   headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
 });
 
-// The off switch. Relayed traffic is billed with no spending cap, and the limits above
-// don't stop a determined abuser. Set this to false to stop handing out credentials:
-// the apps then only connect directly.
+// The off switch. Set this to false to stop handing out credentials: the apps then
+// only connect directly.
 const ENABLED = true;
 
 export default async (req) => {
@@ -40,26 +37,25 @@ export default async (req) => {
   const site = req.headers.get('sec-fetch-site');
   if (site !== 'same-origin' && site !== 'none') return json({ error: 'forbidden' }, 403);
 
-  const keyId = process.env.CLOUDFLARE_TURN_KEY_ID;
-  const token = process.env.CLOUDFLARE_TURN_API_TOKEN;
-  if (!keyId || !token) return json({ error: 'TURN is not configured' }, 503);
+  const username = process.env.METERED_TURN_USERNAME?.trim();
+  const credential = process.env.METERED_TURN_PASSWORD?.trim();
+  if (!username || !credential) return json({ error: 'TURN is not configured' }, 503);
 
-  const res = await fetch(`https://rtc.live.cloudflare.com/v1/turn/keys/${keyId}/credentials/generate-ice-servers`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ttl: TTL }),
+  return json({
+    iceServers: [
+      { urls: ['stun:stun.relay.metered.ca:80'] },
+      {
+        urls: [
+          'turn:global.relay.metered.ca:80',
+          'turn:global.relay.metered.ca:80?transport=tcp',
+          'turn:global.relay.metered.ca:443',
+          'turns:global.relay.metered.ca:443?transport=tcp',
+        ],
+        username,
+        credential,
+      },
+    ],
   });
-  if (!res.ok) {
-    console.error('Cloudflare TURN:', res.status, await res.text());
-    return json({ error: 'TURN credentials unavailable' }, 502);
-  }
-  const { iceServers } = await res.json();
-
-  // Browsers block port 53, so a URL on it would only make them wait for a timeout.
-  const servers = [].concat(iceServers ?? [])
-    .map((s) => ({ ...s, urls: [].concat(s.urls).filter((u) => !/:53(\?|$)/.test(u)) }))
-    .filter((s) => s.urls.length);
-  return json({ iceServers: servers });
 };
 
 export const config = {
