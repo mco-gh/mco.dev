@@ -214,6 +214,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "laws") }}
+    <li class="ac-app">
+      <a href="/laws/" target="_blank">
+        <img src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy">
+        <strong>Unequal by Law</strong>
+        <span>How Israeli law treats Palestinians differently</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "starweight") }}
     <li class="ac-app">
       <a href="/starweight/" target="_blank">

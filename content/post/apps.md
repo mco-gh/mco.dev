@@ -69,9 +69,9 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">25</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
-<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
+<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
 <button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">9</span></button>
 </div>
@@ -391,6 +391,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning">
+<a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="laws"><a href="/laws/"><img class="app-icon" src="/laws/icons/icon.svg" alt="" width="32" height="32">Unequal by Law</a></h3>
+<p class="app-tagline">How Israeli law treats Palestinians differently</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
+<p>A close look at 49 Israeli laws and military orders that affect Palestinians' citizenship, land, votes, speech, courts and jobs. Each entry says what the law does and to whom, how Israel justifies it and what the courts have said, with links to its sources. Search the laws or filter them by subject and by who they affect. Around them is the bigger picture: seven techniques that keep coming back, four examples of how the laws combine in one person's life, and the legal definition of apartheid taken element by element, with the arguments on both sides.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and a little JavaScript, a Node build script that turns one data file into a page that works without JavaScript, native details elements for the entries, an installable offline web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/laws/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/laws" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

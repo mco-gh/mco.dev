@@ -79,3 +79,6 @@
 [submodule "static/memex"]
 	path = static/memex
 	url = https://github.com/mco-gh/memex
+[submodule "static/laws"]
+	path = static/laws
+	url = https://github.com/mco-gh/laws.git
