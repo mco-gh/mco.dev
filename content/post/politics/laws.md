@@ -3,7 +3,7 @@ categories = ["Politics"]
 tags= ["Israel", "Palestine", "Law"]
 title= "Unequal by Law"
 date = "2026-12-17"
-coverImage = "/img/laws-cover.jpg"
+coverImage = "/img/laws.jpg"
 +++
 
 Two men in the West Bank each commit murder in a terror attack. One is Palestinian. He's tried in a military court, where the default sentence is death.
