@@ -8,7 +8,7 @@ showMeta = false
 showActions = false
 +++
 
-These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server. More apps are on the way.
+These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server. If you'd like to learn how to build your own app, check out [my course](https://mco.dev/build).
 
 <style>
 /* The theme sets 1rem = 10px. */
@@ -69,15 +69,258 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">25</span></button>
-<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
+<button type="button" data-filter="politics" aria-pressed="false"><span aria-hidden="true">🏛️</span>Politics <span class="app-cat-count">2</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">8</span></button>
-<button type="button" data-filter="politics" aria-pressed="false"><span aria-hidden="true">🏛️</span>Politics <span class="app-cat-count">2</span></button>
+<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 </div>
 
 <div class="app-grid">
+
+<div class="app-card" data-tags="politics">
+<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="aipac"><a href="/aipac/"><img class="app-icon" src="/aipac/icons/icon.svg" alt="" width="32" height="32">AIPAC Money in Congress</a></h3>
+<p class="app-tagline">What AIPAC spent on each member of Congress</p>
+<p class="app-tags"><button type="button" data-filter="politics"><span aria-hidden="true">🏛️</span>Politics</button></p>
+<p>"Funded by AIPAC" can mean four very different things, so this site keeps them apart: contributions from AIPAC's own PAC, donors' gifts that AIPAC collects and passes on to candidates, and what its super PAC spent to help or to defeat them, including money it routed through other PACs. Look up any member of Congress or candidate by name or zip code, sort by any column, and share anyone's page. Every number comes from Federal Election Commission filings and links to the report it came from, and the site checks for new filings every night.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Node build script that reads FEC bulk files and committees' raw electronic filings (.fec), the OpenFEC API, Census zip-to-district data, a nightly GitHub Actions rebuild, share pages with link previews, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="politics">
+<a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="laws"><a href="/laws/"><img class="app-icon" src="/laws/icons/icon.svg" alt="" width="32" height="32">Unequal by Law</a></h3>
+<p class="app-tagline">How Israeli law treats Palestinians differently</p>
+<p class="app-tags"><button type="button" data-filter="politics"><span aria-hidden="true">🏛️</span>Politics</button></p>
+<p>A close look at 49 Israeli laws and military orders that affect Palestinians' citizenship, land, votes, speech, courts and jobs. Each entry says what the law does and to whom, how Israel justifies it and what the courts have said, with links to its sources. Search the laws or filter them by subject and by who they affect. Around them is the bigger picture: seven techniques that keep coming back, four examples of how the laws combine in one person's life, and the legal definition of apartheid taken element by element, with the arguments on both sides.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and a little JavaScript, a Node build script that turns one data file into a page that works without JavaScript, native details elements for the entries, an installable offline web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/laws/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/laws" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<!-- Talk is switched off for now (see netlify.toml).
+<div class="app-card" data-tags="tools">
+<a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="talk"><a href="/talk/"><img class="app-icon" src="/talk/icon.svg" alt="" width="32" height="32">Talk</a></h3>
+<p class="app-tagline">Video calls that translate your voice as you speak</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Video call a friend who speaks another language. Talk translates what each of you says as you speak, in a voice that sounds like yours, with captions on screen. It works in English, French, German and Spanish. Send your friend a link to start: the call runs directly between your two browsers. Translation uses Google's Gemini with your own API key, and only one of you needs one.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS), Google's Gemini 3.5 Live Translate over a WebSocket, Web Audio (AudioWorklet), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/talk/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/talk" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+-->
+
+<div class="app-card" data-tags="tools">
+<a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="bookshelf"><a href="/bookshelf/"><img class="app-icon" src="/bookshelf/icons/icon.svg" alt="" width="32" height="32">Bookshelf</a></h3>
+<p class="app-tagline">Turn a photo of your shelf into a clickable catalogue</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Turn a photo of a bookshelf into an interactive catalogue. Upload a picture and every spine becomes a hotspot: hover over it to see the title, or click for details and places to find the book. Scanning uses Anthropic's Claude with your own API key, and you can try it first on an example shelf without one.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Anthropic's Claude API (Claude Opus 5.5 vision) called from the browser with your key, IndexedDB</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/bookshelf/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/bookshelf" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/modelage/"><img class="app-shot" src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="modelage"><a href="/modelage/"><img class="app-icon" src="/modelage/icons/icon.svg" alt="" width="32" height="32">Modelage</a></h3>
+<p class="app-tagline">From lump of clay to finished sculpture</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>A studio aid for sculpture students. Describe a sculpture, or show a reference image, and Modelage imagines the finished piece in clay, then works backwards to the stages of its making: the first rough mass, the blocked-in structure, the details emerging, and the finished work. Play the stages as a slideshow or export them as a PDF. It's in French by default, with English one tap away. Images are made by OpenAI's GPT Image (or Google's Gemini) with your own API key.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, OpenAI's GPT Image 2.6 Sunburst image generation and editing API (or Gemini 3 Pro Image) called from the browser with your key, jsPDF, IndexedDB</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/modelage/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/modelage" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="pomo"><a href="/pomo/"><img class="app-icon" src="/pomo/icons/icon.svg" alt="" width="32" height="32">Pomo</a></h3>
+<p class="app-tagline">A cheerful Pomodoro timer</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Focus for 25 minutes, take a short break, and after four rounds take a long one. Every focus session you finish drops a tomato into today's harvest, with a burst of confetti and a little tomato who cheers you on and naps through your long breaks. Each timer has its own colors, and the whole page glides from one to the next. Set your own timers and daily goal, start breaks automatically, pick a chime, marimba or bell, get a notification when time's up, and see your streak and the last week in your stats. It keeps time in a background tab, works offline and can be installed like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), Web Audio for the alerts, the Notifications and Screen Wake Lock APIs, a canvas for the confetti, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/pomo/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pomo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/fb/"><img class="app-shot" src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="fb"><a href="/fb/"><img class="app-icon" src="/fb/icons/icon.svg" alt="" width="32" height="32">Fringe Benefits</a></h3>
+<p class="app-tagline">The Fringe shows everyone's booking</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Find the Edinburgh Festival Fringe shows that are selling out fastest. Pick the genres you like and the days you're there, and Fringe Benefits gives every show a heat score from how much of its run has sold out, how far ahead, how recently, whether it has added dates and whether the act has moved to a bigger room. It tells you which shows to book now, while there are still seats on your dates. This is a prototype: it runs on a made-up Fringe with simulated sales, and a slider lets you watch it sell out from June to the last night.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a demand simulation in Node for the demo data, the Edinburgh Festivals Listings API (signed with HMAC-SHA1) for real listings, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="starweight"><a href="/starweight/"><img class="app-icon" src="/starweight/site/icon.svg" alt="" width="32" height="32">Starweight</a></h3>
+<p class="app-tagline">The best-reviewed product in any Amazon search</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then add it to Chrome or Firefox in one click (it works in Edge and Brave too).</p>
+<div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools music">
+<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="playlist"><a href="/playlist/"><img class="app-icon" src="/playlist/icons/icon.svg" alt="" width="32" height="32">Playlist</a></h3>
+<p class="app-tagline">Every song you've played N times or more</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>Pick a number and get a Spotify playlist of every song you've played at least that many times, going back to your very first play. Spotify's apps only remember your last 50 plays, so Playlist walks you through asking Spotify for your complete listening history, then reads the file right in your browser and counts every play. Drag the slider to watch the list grow and shrink, see how many hours of your life those songs add up to, and make the playlist in one click. It never uploads your history: the only thing that leaves your device is the playlist itself, sent straight to your Spotify account. Making the playlist needs your own free Spotify developer Client ID, and you can try it first with sample data.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an in-browser ZIP reader (DecompressionStream), IndexedDB, Spotify sign-in with Authorization Code + PKCE and the Spotify Web API, an SVG chart, a canvas for the confetti, an installable offline web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="memex"><a href="/memex/"><img class="app-icon" src="/memex/icons/icon.svg" alt="" width="32" height="32">Memex</a></h3>
+<p class="app-tagline">Save what you read, find more like it</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Save any article in one click with the Memex extension for Chrome and Firefox, add tags and a note, and find it again in seconds with a search that understands tags, sites and exact phrases. Tell Memex which sites you like and every night it reads what's new on them and suggests the articles closest in meaning to the ones you saved. Save a suggestion or wave one off and tomorrow's picks adjust: it learns what you like. There's no Memex server: your library lives in your own private GitHub repo, and discovery runs in your own GitHub account, with the language model running right there, so nothing you save is sent to an AI service. You can try it first with sample articles.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the GitHub REST API with fine-grained tokens, a Manifest V3 browser extension for Chrome and Firefox, a nightly GitHub Actions workflow in Node with RSS/Atom discovery, Readability and robots.txt, sentence embeddings (all-MiniLM-L6-v2 via Transformers.js) for semantic matching, IndexedDB, an installable offline web app with a share target</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/memex/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/memex" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning">
+<a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="words"><a href="/words/"><img class="app-icon" src="/words/icons/icon.svg" alt="" width="32" height="32">Words</a></h3>
+<p class="app-tagline">Daily flashcards for the words you'll use most</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
+<p>Learn the most common words in English, French, Spanish, German or Japanese in just a few minutes a day. Words is a flashcard app with spaced repetition: each day it mixes a few new words with the ones you're due to review, and it explains them in the language of your choice. It works offline and can be installed on your phone like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), the browser's speech synthesis for pronunciation, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/words/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/words" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning">
+<a href="/geo/"><img class="app-shot" src="/img/apps/geo.jpg" alt="The Geo landing page, showing a map flashcard with France highlighted and the prompt Name this country" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="geo"><a href="/geo/"><img class="app-icon" src="/geo/icons/icon.svg" alt="" width="32" height="32">Geo</a></h3>
+<p class="app-tagline">Know your way around the world</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
+<p>Learn the world's countries and capitals, oceans, seas and lakes, islands, mountain ranges, deserts and regions in a few minutes a day. Each card shows a small globe with one place highlighted; name it, then flip the card to check, with the capital marked on the map. Geo is a sibling of Words, with the same spaced repetition: each day it mixes a few new places with the ones you're due to review, starting with the famous ones. Choose which topics to study, browse all 580 places on the map, and use it offline or install it on your phone like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, maps drawn as inline SVG with d3-geo (an orthographic globe turned and zoomed to each place), public-domain Natural Earth map data, an installable offline web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/geo/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/geo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning music">
+<a href="/frets/"><img class="app-shot" src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="frets"><a href="/frets/"><img class="app-icon" src="/frets/icons/icon.svg" alt="" width="32" height="32">Frets</a></h3>
+<p class="app-tagline">Know your way around the neck</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>Learn the name of every note on the guitar fretboard in a few minutes a day. Each card shows an electric guitar neck with one spot highlighted; tap the note you think it is, then flip the card to check it and see every other place on the neck with the same note. Frets is a sibling of Words and Geo, with the same spaced repetition: each day it mixes a few new notes from anywhere on the neck with the ones you're due to review. Choose how many frets your guitar has, whether to include sharps and flats, which strings to study, and a rosewood, ebony or maple fretboard. See the whole neck at once, colored by how well you know each note, and use it offline or install it on your phone like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, fretboards drawn as inline SVG (with a wood-grain filter), an installable offline web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/frets/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/frets" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="music">
+<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="turntable"><a href="/turntable/"><img class="app-icon" src="/turntable/icons/icon.svg" alt="" width="32" height="32">Turntable</a></h3>
+<p class="app-tagline">Any album on Spotify, played the old way</p>
+<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>A retro record player for Spotify. Search for any album and click it: the sleeve flies over, the record slides out and drops onto the platter, the tone arm swings across and the needle comes down, and the music streams while the record turns and the arm creeps toward the middle, track by track. Show synced lyrics that follow along line by line, skip tracks and watch the arm move to the right groove, and pick a walnut, teak, white or black turntable, colored or splatter vinyl, 33⅓ or 45, and a little vinyl crackle. Play through your browser or any Spotify Connect speaker. It needs Spotify Premium and your own free Spotify developer Client ID, and you can try the demo records without either.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the Spotify Web API (PKCE sign-in) and Web Playback SDK, LRCLIB synced lyrics, Web Animations, Web Audio for the crackle, SVG</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/turntable/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/turntable" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="music">
+<a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="drum"><a href="/drum/"><img class="app-icon" src="/drum/icons/icon.svg" alt="" width="32" height="32">Drum</a></h3>
+<p class="app-tagline">A drummer for your songs</p>
+<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>A colorful drum machine for guitarists and songwriters. Pick one of 18 styles, from rock, funk and blues shuffle to bossa nova, jazz swing and a 6/8 ballad, set the tempo (or tap it), and lay out your song: intro, verses, choruses, a bridge, an outro. Drum plays it the way a drummer would, with a bigger beat in the chorus, fills at the end of each section and a crash on the one. Turn up the energy or complexity, add swing, make it more human, and choose an acoustic, rock, brushes, 808 or lo-fi kit. Want something exact? Fine-tune any section's beat or fill on the grid, with accents and ghost notes. Loop a section to practice, play along on the pads, then export the track as MP3, WAV or a MIDI drum part for your DAW. Every sound is synthesized in your browser, and it works offline.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio (synthesized drum kits, a look-ahead scheduler and OfflineAudioContext rendering), a hand-written MIDI file writer, lamejs for MP3, an installable offline web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/drum/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/drum" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="music">
+<a href="/sheet/"><img class="app-shot" src="/img/apps/sheet.jpg" alt="The Sheet landing page, with a row of colorful instrument buttons, a song search box and suggested pieces to try" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="sheet"><a href="/sheet/"><img class="app-icon" src="/sheet/icons/icon.svg" alt="" width="32" height="32">Sheet</a></h3>
+<p class="app-tagline">Free sheet music for the instrument you play</p>
+<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>Pick your instrument, type the name of a song or piece, and Sheet searches IMSLP, the Mutopia Project and the Internet Archive's sheet music scans all at once. Scores written for your instrument come first, then pieces where it plays with others and pages with an arrangement for it, with every other version a click away. Mutopia's typeset editions open straight to a PDF or MIDI file, and for recent songs that are still under copyright Sheet points you to MuseScore and 8notes, where players share their own arrangements. Links are shareable, and it installs on your phone like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Netlify function that searches IMSLP's MediaWiki API and Mutopia's catalog and is cached at the CDN, the Internet Archive's search API called from the browser, oklch() colors derived from each instrument's hue, the URL as app state, an installable web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/sheet/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/sheet" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
 
 <div class="app-card" data-tags="games">
 <a href="/quiz/"><img class="app-shot" src="/img/apps/quiz.jpg" alt="The Quiz landing page, with boxes to join a game with a code or to host a quiz" width="1280" height="860" loading="lazy"></a>
@@ -210,248 +453,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/riffle/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/riffle" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="learning">
-<a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="words"><a href="/words/"><img class="app-icon" src="/words/icons/icon.svg" alt="" width="32" height="32">Words</a></h3>
-<p class="app-tagline">Daily flashcards for the words you'll use most</p>
-<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Learn the most common words in English, French, Spanish, German or Japanese in just a few minutes a day. Words is a flashcard app with spaced repetition: each day it mixes a few new words with the ones you're due to review, and it explains them in the language of your choice. It works offline and can be installed on your phone like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), the browser's speech synthesis for pronunciation, localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/words/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/words" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="learning">
-<a href="/geo/"><img class="app-shot" src="/img/apps/geo.jpg" alt="The Geo landing page, showing a map flashcard with France highlighted and the prompt Name this country" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="geo"><a href="/geo/"><img class="app-icon" src="/geo/icons/icon.svg" alt="" width="32" height="32">Geo</a></h3>
-<p class="app-tagline">Know your way around the world</p>
-<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Learn the world's countries and capitals, oceans, seas and lakes, islands, mountain ranges, deserts and regions in a few minutes a day. Each card shows a small globe with one place highlighted; name it, then flip the card to check, with the capital marked on the map. Geo is a sibling of Words, with the same spaced repetition: each day it mixes a few new places with the ones you're due to review, starting with the famous ones. Choose which topics to study, browse all 580 places on the map, and use it offline or install it on your phone like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, maps drawn as inline SVG with d3-geo (an orthographic globe turned and zoomed to each place), public-domain Natural Earth map data, an installable offline web app (service worker), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/geo/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/geo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="learning music">
-<a href="/frets/"><img class="app-shot" src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="frets"><a href="/frets/"><img class="app-icon" src="/frets/icons/icon.svg" alt="" width="32" height="32">Frets</a></h3>
-<p class="app-tagline">Know your way around the neck</p>
-<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>Learn the name of every note on the guitar fretboard in a few minutes a day. Each card shows an electric guitar neck with one spot highlighted; tap the note you think it is, then flip the card to check it and see every other place on the neck with the same note. Frets is a sibling of Words and Geo, with the same spaced repetition: each day it mixes a few new notes from anywhere on the neck with the ones you're due to review. Choose how many frets your guitar has, whether to include sharps and flats, which strings to study, and a rosewood, ebony or maple fretboard. See the whole neck at once, colored by how well you know each note, and use it offline or install it on your phone like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, fretboards drawn as inline SVG (with a wood-grain filter), an installable offline web app (service worker), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/frets/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/frets" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="music">
-<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="turntable"><a href="/turntable/"><img class="app-icon" src="/turntable/icons/icon.svg" alt="" width="32" height="32">Turntable</a></h3>
-<p class="app-tagline">Any album on Spotify, played the old way</p>
-<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>A retro record player for Spotify. Search for any album and click it: the sleeve flies over, the record slides out and drops onto the platter, the tone arm swings across and the needle comes down, and the music streams while the record turns and the arm creeps toward the middle, track by track. Show synced lyrics that follow along line by line, skip tracks and watch the arm move to the right groove, and pick a walnut, teak, white or black turntable, colored or splatter vinyl, 33⅓ or 45, and a little vinyl crackle. Play through your browser or any Spotify Connect speaker. It needs Spotify Premium and your own free Spotify developer Client ID, and you can try the demo records without either.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the Spotify Web API (PKCE sign-in) and Web Playback SDK, LRCLIB synced lyrics, Web Animations, Web Audio for the crackle, SVG</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/turntable/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/turntable" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="music">
-<a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="drum"><a href="/drum/"><img class="app-icon" src="/drum/icons/icon.svg" alt="" width="32" height="32">Drum</a></h3>
-<p class="app-tagline">A drummer for your songs</p>
-<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>A colorful drum machine for guitarists and songwriters. Pick one of 18 styles, from rock, funk and blues shuffle to bossa nova, jazz swing and a 6/8 ballad, set the tempo (or tap it), and lay out your song: intro, verses, choruses, a bridge, an outro. Drum plays it the way a drummer would, with a bigger beat in the chorus, fills at the end of each section and a crash on the one. Turn up the energy or complexity, add swing, make it more human, and choose an acoustic, rock, brushes, 808 or lo-fi kit. Want something exact? Fine-tune any section's beat or fill on the grid, with accents and ghost notes. Loop a section to practice, play along on the pads, then export the track as MP3, WAV or a MIDI drum part for your DAW. Every sound is synthesized in your browser, and it works offline.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio (synthesized drum kits, a look-ahead scheduler and OfflineAudioContext rendering), a hand-written MIDI file writer, lamejs for MP3, an installable offline web app (service worker), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/drum/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/drum" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="music">
-<a href="/sheet/"><img class="app-shot" src="/img/apps/sheet.jpg" alt="The Sheet landing page, with a row of colorful instrument buttons, a song search box and suggested pieces to try" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="sheet"><a href="/sheet/"><img class="app-icon" src="/sheet/icons/icon.svg" alt="" width="32" height="32">Sheet</a></h3>
-<p class="app-tagline">Free sheet music for the instrument you play</p>
-<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>Pick your instrument, type the name of a song or piece, and Sheet searches IMSLP, the Mutopia Project and the Internet Archive's sheet music scans all at once. Scores written for your instrument come first, then pieces where it plays with others and pages with an arrangement for it, with every other version a click away. Mutopia's typeset editions open straight to a PDF or MIDI file, and for recent songs that are still under copyright Sheet points you to MuseScore and 8notes, where players share their own arrangements. Links are shareable, and it installs on your phone like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Netlify function that searches IMSLP's MediaWiki API and Mutopia's catalog and is cached at the CDN, the Internet Archive's search API called from the browser, oklch() colors derived from each instrument's hue, the URL as app state, an installable web app (service worker), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/sheet/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/sheet" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<!-- Talk is switched off for now (see netlify.toml).
-<div class="app-card" data-tags="tools">
-<a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="talk"><a href="/talk/"><img class="app-icon" src="/talk/icon.svg" alt="" width="32" height="32">Talk</a></h3>
-<p class="app-tagline">Video calls that translate your voice as you speak</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Video call a friend who speaks another language. Talk translates what each of you says as you speak, in a voice that sounds like yours, with captions on screen. It works in English, French, German and Spanish. Send your friend a link to start: the call runs directly between your two browsers. Translation uses Google's Gemini with your own API key, and only one of you needs one.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS), Google's Gemini 3.5 Live Translate over a WebSocket, Web Audio (AudioWorklet), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/talk/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/talk" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
--->
-
-<div class="app-card" data-tags="tools">
-<a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="bookshelf"><a href="/bookshelf/"><img class="app-icon" src="/bookshelf/icons/icon.svg" alt="" width="32" height="32">Bookshelf</a></h3>
-<p class="app-tagline">Turn a photo of your shelf into a clickable catalogue</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Turn a photo of a bookshelf into an interactive catalogue. Upload a picture and every spine becomes a hotspot: hover over it to see the title, or click for details and places to find the book. Scanning uses Anthropic's Claude with your own API key, and you can try it first on an example shelf without one.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Anthropic's Claude API (Claude Opus 5.5 vision) called from the browser with your key, IndexedDB</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/bookshelf/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/bookshelf" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/modelage/"><img class="app-shot" src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="modelage"><a href="/modelage/"><img class="app-icon" src="/modelage/icons/icon.svg" alt="" width="32" height="32">Modelage</a></h3>
-<p class="app-tagline">From lump of clay to finished sculpture</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A studio aid for sculpture students. Describe a sculpture, or show a reference image, and Modelage imagines the finished piece in clay, then works backwards to the stages of its making: the first rough mass, the blocked-in structure, the details emerging, and the finished work. Play the stages as a slideshow or export them as a PDF. It's in French by default, with English one tap away. Images are made by OpenAI's GPT Image (or Google's Gemini) with your own API key.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, OpenAI's GPT Image 2.6 Sunburst image generation and editing API (or Gemini 3 Pro Image) called from the browser with your key, jsPDF, IndexedDB</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/modelage/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/modelage" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="pomo"><a href="/pomo/"><img class="app-icon" src="/pomo/icons/icon.svg" alt="" width="32" height="32">Pomo</a></h3>
-<p class="app-tagline">A cheerful Pomodoro timer</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Focus for 25 minutes, take a short break, and after four rounds take a long one. Every focus session you finish drops a tomato into today's harvest, with a burst of confetti and a little tomato who cheers you on and naps through your long breaks. Each timer has its own colors, and the whole page glides from one to the next. Set your own timers and daily goal, start breaks automatically, pick a chime, marimba or bell, get a notification when time's up, and see your streak and the last week in your stats. It keeps time in a background tab, works offline and can be installed like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), Web Audio for the alerts, the Notifications and Screen Wake Lock APIs, a canvas for the confetti, localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/pomo/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pomo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/fb/"><img class="app-shot" src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="fb"><a href="/fb/"><img class="app-icon" src="/fb/icons/icon.svg" alt="" width="32" height="32">Fringe Benefits</a></h3>
-<p class="app-tagline">The Fringe shows everyone's booking</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Find the Edinburgh Festival Fringe shows that are selling out fastest. Pick the genres you like and the days you're there, and Fringe Benefits gives every show a heat score from how much of its run has sold out, how far ahead, how recently, whether it has added dates and whether the act has moved to a bigger room. It tells you which shows to book now, while there are still seats on your dates. This is a prototype: it runs on a made-up Fringe with simulated sales, and a slider lets you watch it sell out from June to the last night.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a demand simulation in Node for the demo data, the Edinburgh Festivals Listings API (signed with HMAC-SHA1) for real listings, localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="politics">
-<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="aipac"><a href="/aipac/"><img class="app-icon" src="/aipac/icons/icon.svg" alt="" width="32" height="32">AIPAC Money in Congress</a></h3>
-<p class="app-tagline">What AIPAC spent on each member of Congress</p>
-<p class="app-tags"><button type="button" data-filter="politics"><span aria-hidden="true">🏛️</span>Politics</button></p>
-<p>"Funded by AIPAC" can mean four very different things, so this site keeps them apart: contributions from AIPAC's own PAC, donors' gifts that AIPAC collects and passes on to candidates, and what its super PAC spent to help or to defeat them, including money it routed through other PACs. Look up any member of Congress or candidate by name or zip code, sort by any column, and share anyone's page. Every number comes from Federal Election Commission filings and links to the report it came from, and the site checks for new filings every night.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Node build script that reads FEC bulk files and committees' raw electronic filings (.fec), the OpenFEC API, Census zip-to-district data, a nightly GitHub Actions rebuild, share pages with link previews, an installable web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="politics">
-<a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="laws"><a href="/laws/"><img class="app-icon" src="/laws/icons/icon.svg" alt="" width="32" height="32">Unequal by Law</a></h3>
-<p class="app-tagline">How Israeli law treats Palestinians differently</p>
-<p class="app-tags"><button type="button" data-filter="politics"><span aria-hidden="true">🏛️</span>Politics</button></p>
-<p>A close look at 49 Israeli laws and military orders that affect Palestinians' citizenship, land, votes, speech, courts and jobs. Each entry says what the law does and to whom, how Israel justifies it and what the courts have said, with links to its sources. Search the laws or filter them by subject and by who they affect. Around them is the bigger picture: seven techniques that keep coming back, four examples of how the laws combine in one person's life, and the legal definition of apartheid taken element by element, with the arguments on both sides.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and a little JavaScript, a Node build script that turns one data file into a page that works without JavaScript, native details elements for the entries, an installable offline web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/laws/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/laws" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="starweight"><a href="/starweight/"><img class="app-icon" src="/starweight/site/icon.svg" alt="" width="32" height="32">Starweight</a></h3>
-<p class="app-tagline">The best-reviewed product in any Amazon search</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then add it to Chrome or Firefox in one click (it works in Edge and Brave too).</p>
-<div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="music tools">
-<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="playlist"><a href="/playlist/"><img class="app-icon" src="/playlist/icons/icon.svg" alt="" width="32" height="32">Playlist</a></h3>
-<p class="app-tagline">Every song you've played N times or more</p>
-<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Pick a number and get a Spotify playlist of every song you've played at least that many times, going back to your very first play. Spotify's apps only remember your last 50 plays, so Playlist walks you through asking Spotify for your complete listening history, then reads the file right in your browser and counts every play. Drag the slider to watch the list grow and shrink, see how many hours of your life those songs add up to, and make the playlist in one click. It never uploads your history: the only thing that leaves your device is the playlist itself, sent straight to your Spotify account. Making the playlist needs your own free Spotify developer Client ID, and you can try it first with sample data.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an in-browser ZIP reader (DecompressionStream), IndexedDB, Spotify sign-in with Authorization Code + PKCE and the Spotify Web API, an SVG chart, a canvas for the confetti, an installable offline web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="memex"><a href="/memex/"><img class="app-icon" src="/memex/icons/icon.svg" alt="" width="32" height="32">Memex</a></h3>
-<p class="app-tagline">Save what you read, find more like it</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Save any article in one click with the Memex extension for Chrome and Firefox, add tags and a note, and find it again in seconds with a search that understands tags, sites and exact phrases. Tell Memex which sites you like and every night it reads what's new on them and suggests the articles closest in meaning to the ones you saved. Save a suggestion or wave one off and tomorrow's picks adjust: it learns what you like. There's no Memex server: your library lives in your own private GitHub repo, and discovery runs in your own GitHub account, with the language model running right there, so nothing you save is sent to an AI service. You can try it first with sample articles.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the GitHub REST API with fine-grained tokens, a Manifest V3 browser extension for Chrome and Firefox, a nightly GitHub Actions workflow in Node with RSS/Atom discovery, Readability and robots.txt, sentence embeddings (all-MiniLM-L6-v2 via Transformers.js) for semantic matching, IndexedDB, an installable offline web app with a share target</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/memex/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/memex" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
