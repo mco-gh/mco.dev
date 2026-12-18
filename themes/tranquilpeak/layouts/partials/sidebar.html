@@ -16,7 +16,7 @@
 -->
       </div>
     {{ end }}
-    <ul class="sidebar-buttons">
+    <ul class="sidebar-buttons sidebar-main-menu">
       {{ partial "menu.html" (dict "menu" .Site.Menus.main "root" $) }}
     </ul>
     <ul class="sidebar-buttons">
@@ -25,7 +25,7 @@
     <ul class="sidebar-buttons">
       {{ partial "menu.html" (dict "menu" .Site.Menus.misc "root" $) }}
     </ul>
-    <ul class="sidebar-buttons">
+    <ul class="sidebar-buttons sidebar-banner">
       <a href="https://palestinelegal.org/" target="_blank" rel="noopener" title="Palestine Legal">
         <img style="width: 50%; margin: auto; display: block" src="{{ "img/FreePalestine.png" | absURL }}" alt="Free Palestine – Palestine Legal">
       </a>
