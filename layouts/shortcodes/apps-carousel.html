@@ -42,6 +42,33 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "memex") }}
+    <li class="ac-app">
+      <a href="/memex/" target="_blank">
+        <img src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy">
+        <strong>Memex</strong>
+        <span>Save what you read, find more like it</span>
+      </a>
+    </li>
+    {{- end }}
+    {{- if not (in $skip "starweight") }}
+    <li class="ac-app">
+      <a href="/starweight/" target="_blank">
+        <img src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy">
+        <strong>Starweight</strong>
+        <span>The best-reviewed product in any Amazon search</span>
+      </a>
+    </li>
+    {{- end }}
+    {{- if not (in $skip "pomo") }}
+    <li class="ac-app">
+      <a href="/pomo/" target="_blank">
+        <img src="/img/apps/pomo.jpg" alt="The Pomo timer: a smiling tomato inside a coral and gold progress ring, mid-way through a focus session" width="1280" height="860" loading="lazy">
+        <strong>Pomo</strong>
+        <span>A cheerful Pomodoro timer</span>
+      </a>
+    </li>
+    {{- end }}
     {{- /* Talk is switched off for now (see netlify.toml). To bring it back: if not (in $skip "talk") */}}
     {{- if false }}
     <li class="ac-app">
@@ -70,15 +97,6 @@
       </a>
     </li>
     {{- end }}
-    {{- if not (in $skip "pomo") }}
-    <li class="ac-app">
-      <a href="/pomo/" target="_blank">
-        <img src="/img/apps/pomo.jpg" alt="The Pomo timer: a smiling tomato inside a coral and gold progress ring, mid-way through a focus session" width="1280" height="860" loading="lazy">
-        <strong>Pomo</strong>
-        <span>A cheerful Pomodoro timer</span>
-      </a>
-    </li>
-    {{- end }}
     {{- if not (in $skip "fb") }}
     <li class="ac-app">
       <a href="/fb/" target="_blank">
@@ -88,30 +106,12 @@
       </a>
     </li>
     {{- end }}
-    {{- if not (in $skip "starweight") }}
-    <li class="ac-app">
-      <a href="/starweight/" target="_blank">
-        <img src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy">
-        <strong>Starweight</strong>
-        <span>The best-reviewed product in any Amazon search</span>
-      </a>
-    </li>
-    {{- end }}
     {{- if not (in $skip "playlist") }}
     <li class="ac-app">
       <a href="/playlist/" target="_blank">
         <img src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy">
         <strong>Playlist</strong>
         <span>Every song you've played N times or more</span>
-      </a>
-    </li>
-    {{- end }}
-    {{- if not (in $skip "memex") }}
-    <li class="ac-app">
-      <a href="/memex/" target="_blank">
-        <img src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy">
-        <strong>Memex</strong>
-        <span>Save what you read, find more like it</span>
       </a>
     </li>
     {{- end }}

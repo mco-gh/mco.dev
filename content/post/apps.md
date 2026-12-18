@@ -109,6 +109,51 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
+<div class="app-card" data-tags="tools">
+<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="memex"><a href="/memex/"><img class="app-icon" src="/memex/icons/icon.svg" alt="" width="32" height="32">Memex</a></h3>
+<p class="app-tagline">Save what you read, find more like it</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Save any article in one click with the Memex extension for Chrome and Firefox, add tags and a note, and find it again in seconds with a search that understands tags, sites and exact phrases. Tell Memex which sites you like and every night it reads what's new on them and suggests the articles closest in meaning to the ones you saved. Save a suggestion or wave one off and tomorrow's picks adjust: it learns what you like. There's no Memex server: your library lives in your own private GitHub repo, and discovery runs in your own GitHub account, with the language model running right there, so nothing you save is sent to an AI service. You can try it first with sample articles.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the GitHub REST API with fine-grained tokens, a Manifest V3 browser extension for Chrome and Firefox, a nightly GitHub Actions workflow in Node with RSS/Atom discovery, Readability and robots.txt, sentence embeddings (all-MiniLM-L6-v2 via Transformers.js) for semantic matching, IndexedDB, an installable offline web app with a share target</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/memex/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/memex" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="starweight"><a href="/starweight/"><img class="app-icon" src="/starweight/site/icon.svg" alt="" width="32" height="32">Starweight</a></h3>
+<p class="app-tagline">The best-reviewed product in any Amazon search</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then add it to Chrome or Firefox in one click (it works in Edge and Brave too).</p>
+<div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="pomo"><a href="/pomo/"><img class="app-icon" src="/pomo/icons/icon.svg" alt="" width="32" height="32">Pomo</a></h3>
+<p class="app-tagline">A cheerful Pomodoro timer</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Focus for 25 minutes, take a short break, and after four rounds take a long one. Every focus session you finish drops a tomato into today's harvest, with a burst of confetti and a little tomato who cheers you on and naps through your long breaks. Each timer has its own colors, and the whole page glides from one to the next. Set your own timers and daily goal, start breaks automatically, pick a chime, marimba or bell, get a notification when time's up, and see your streak and the last week in your stats. It keeps time in a background tab, works offline and can be installed like a native app.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), Web Audio for the alerts, the Notifications and Screen Wake Lock APIs, a canvas for the confetti, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/pomo/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pomo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
 <!-- Talk is switched off for now (see netlify.toml).
 <div class="app-card" data-tags="tools">
 <a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
@@ -158,21 +203,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="pomo"><a href="/pomo/"><img class="app-icon" src="/pomo/icons/icon.svg" alt="" width="32" height="32">Pomo</a></h3>
-<p class="app-tagline">A cheerful Pomodoro timer</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Focus for 25 minutes, take a short break, and after four rounds take a long one. Every focus session you finish drops a tomato into today's harvest, with a burst of confetti and a little tomato who cheers you on and naps through your long breaks. Each timer has its own colors, and the whole page glides from one to the next. Set your own timers and daily goal, start breaks automatically, pick a chime, marimba or bell, get a notification when time's up, and see your streak and the last week in your stats. It keeps time in a background tab, works offline and can be installed like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an installable offline web app (service worker), Web Audio for the alerts, the Notifications and Screen Wake Lock APIs, a canvas for the confetti, localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/pomo/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pomo" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
 <a href="/fb/"><img class="app-shot" src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="fb"><a href="/fb/"><img class="app-icon" src="/fb/icons/icon.svg" alt="" width="32" height="32">Fringe Benefits</a></h3>
@@ -183,21 +213,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="starweight"><a href="/starweight/"><img class="app-icon" src="/starweight/site/icon.svg" alt="" width="32" height="32">Starweight</a></h3>
-<p class="app-tagline">The best-reviewed product in any Amazon search</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is. Amazon's star sort puts three perfect ratings above three thousand 4.7s; Starweight weighs every product's stars by how many people gave them, so the one buyers really like rises to the top, even from page 5. Every product gets a badge showing how far it moved from Amazon's order, and one switch hides the sponsored listings. It's a revival of a search engine I built in 2010. Try the live demo on its page, then add it to Chrome or Firefox in one click (it works in Edge and Brave too).</p>
-<div class="app-tech"><strong>Tech stack:</strong> A Manifest V3 browser extension in plain JavaScript with no build step, a Bayesian-average score, unit tests with node:test, and a landing page whose live demo runs the real extension code on made-up results</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/starweight/"><span aria-hidden="true">🧩</span>Get the extension</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/starweight" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
@@ -213,21 +228,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="memex"><a href="/memex/"><img class="app-icon" src="/memex/icons/icon.svg" alt="" width="32" height="32">Memex</a></h3>
-<p class="app-tagline">Save what you read, find more like it</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Save any article in one click with the Memex extension for Chrome and Firefox, add tags and a note, and find it again in seconds with a search that understands tags, sites and exact phrases. Tell Memex which sites you like and every night it reads what's new on them and suggests the articles closest in meaning to the ones you saved. Save a suggestion or wave one off and tomorrow's picks adjust: it learns what you like. There's no Memex server: your library lives in your own private GitHub repo, and discovery runs in your own GitHub account, with the language model running right there, so nothing you save is sent to an AI service. You can try it first with sample articles.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the GitHub REST API with fine-grained tokens, a Manifest V3 browser extension for Chrome and Firefox, a nightly GitHub Actions workflow in Node with RSS/Atom discovery, Readability and robots.txt, sentence embeddings (all-MiniLM-L6-v2 via Transformers.js) for semantic matching, IndexedDB, an installable offline web app with a share target</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/memex/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/memex" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
