@@ -12,11 +12,11 @@
   .share-options-bar[data-behavior="2"] { width: calc(100% - 180px); left: 180px; }
 }
 
-/* Pull the menu up to about 20px under the logo wherever the full-size logo shows: the full
+/* Pull the menu up to about 40px under the logo wherever the full-size logo shows: the full
    sidebar (1024px and wider) and the phone slide-out menu. Not in the 75px icon strip
    (768–1023px), where the logo is small and the menu would overlap it. */
 @media only screen and (min-width: 1024px), only screen and (max-width: 767px) {
-  #sidebar[data-behavior="2"] .sidebar-profile { margin-bottom: -57px; }
+  #sidebar[data-behavior="2"] .sidebar-profile { margin-bottom: -39px; }
 }
 
 /* The menu item for the page you're on gets a faint band and a thin accent bar. */
