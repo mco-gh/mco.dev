@@ -29,7 +29,6 @@
 	</h1>
 	<div id="countdown"></div>
 -->
-        <br>
         <section class="postShorten-group main-content-wrap">
           {{ $paginator := .Paginate (where .Site.RegularPages "Type" "post") }}
           {{ range $paginator.Pages }}
