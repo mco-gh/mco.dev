@@ -23,3 +23,12 @@
   background: rgba(255, 255, 255, 0.16);
   box-shadow: inset 4px 0 0 rgba(255, 255, 255, 0.9);
 }
+
+/* Sidebar logo: the wide "mco" wordmark (static/img/mco-wordmark.png) instead of the theme's round
+   picture, on a white card so the teal "m" stands out from the teal sidebar. */
+#sidebar[data-behavior] .sidebar-profile img.mco-wordmark {
+  width: 150px; height: auto; line-height: normal; border-radius: 6px; background: #fff;
+}
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  #sidebar[data-behavior] .sidebar-profile img.mco-wordmark { width: 62px; border-radius: 4px; }
+}

@@ -3,7 +3,7 @@
     {{ with ($.Scratch.Get "authorPicture") }}
       <div class="sidebar-profile">
         <a href="{{ if $.Site.Params.sidebar.profile.url }}{{ $.Site.Params.sidebar.profile.url }}{{ else }}{{ "/" }}{{ end }}">
-          <img style="background-color: white; border-radius: 0px" class="sidebar-profile-picture" src="/img/logo.png?s=110" alt="{{ i18n "global.author_picture" }}" />
+          <img class="sidebar-profile-picture mco-wordmark" src="{{ "img/mco-wordmark.png" | absURL }}" alt="mco.dev home" />
         </a>
 <!--
         <h4 class="sidebar-profile-name">
