@@ -187,6 +187,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
+<div class="app-card" data-tags="tools music">
+<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="playlist"><a href="/playlist/"><img class="app-icon" src="/playlist/icons/icon.svg" alt="" width="32" height="32">Playlist</a></h3>
+<p class="app-tagline">Every song you've played N times or more</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
+<p>Pick a number and get a Spotify playlist of every song you've played at least that many times, going back to your very first play. Spotify's apps only remember your last 50 plays, so Playlist walks you through asking Spotify for your complete listening history, then reads the file right in your browser and counts every play. Drag the slider to watch the list grow and shrink, see how many hours of your life those songs add up to, and make the playlist in one click. It never uploads your history: the only thing that leaves your device is the playlist itself, sent straight to your Spotify account. Making the playlist needs your own free Spotify developer Client ID, and you can try it first with sample data.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an in-browser ZIP reader (DecompressionStream), IndexedDB, Spotify sign-in with Authorization Code + PKCE and the Spotify Web API, an SVG chart, a canvas for the confetti, an installable offline web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
 <div class="app-card" data-tags="tools">
 <a href="/modelage/"><img class="app-shot" src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
@@ -213,21 +228,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools music">
-<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="playlist"><a href="/playlist/"><img class="app-icon" src="/playlist/icons/icon.svg" alt="" width="32" height="32">Playlist</a></h3>
-<p class="app-tagline">Every song you've played N times or more</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>Pick a number and get a Spotify playlist of every song you've played at least that many times, going back to your very first play. Spotify's apps only remember your last 50 plays, so Playlist walks you through asking Spotify for your complete listening history, then reads the file right in your browser and counts every play. Drag the slider to watch the list grow and shrink, see how many hours of your life those songs add up to, and make the playlist in one click. It never uploads your history: the only thing that leaves your device is the playlist itself, sent straight to your Spotify account. Making the playlist needs your own free Spotify developer Client ID, and you can try it first with sample data.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, an in-browser ZIP reader (DecompressionStream), IndexedDB, Spotify sign-in with Authorization Code + PKCE and the Spotify Web API, an SVG chart, a canvas for the confetti, an installable offline web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

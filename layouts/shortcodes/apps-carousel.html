@@ -88,6 +88,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "playlist") }}
+    <li class="ac-app">
+      <a href="/playlist/" target="_blank">
+        <img src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy">
+        <strong>Playlist</strong>
+        <span>Every song you've played N times or more</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "modelage") }}
     <li class="ac-app">
       <a href="/modelage/" target="_blank">
@@ -103,15 +112,6 @@
         <img src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy">
         <strong>Fringe Benefits</strong>
         <span>The Fringe shows everyone’s booking</span>
-      </a>
-    </li>
-    {{- end }}
-    {{- if not (in $skip "playlist") }}
-    <li class="ac-app">
-      <a href="/playlist/" target="_blank">
-        <img src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy">
-        <strong>Playlist</strong>
-        <span>Every song you've played N times or more</span>
       </a>
     </li>
     {{- end }}
