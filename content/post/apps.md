@@ -8,7 +8,7 @@ showMeta = false
 showActions = false
 +++
 
-These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server. If you'd like to learn how to build your own app, check out [my course](https://mco.dev/build).
+These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server. If you'd like to learn how to build your own apps, like these, check out [my course](https://mco.dev/build).
 
 <style>
 /* The theme sets 1rem = 10px. */
