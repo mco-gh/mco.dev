@@ -80,21 +80,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-grid">
 
 <div class="app-card" data-tags="justice">
-<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="aipac"><a href="/aipac/"><img class="app-icon" src="/aipac/icons/icon.svg" alt="" width="32" height="32">AIPAC Money in Congress</a></h3>
-<p class="app-tagline">What AIPAC spent on each member of Congress</p>
-<p class="app-tags"><button type="button" data-filter="justice"><span aria-hidden="true">🏛️</span>Justice</button></p>
-<p>"Funded by AIPAC" can mean four very different things, so this site keeps them apart: contributions from AIPAC's own PAC, donors' gifts that AIPAC collects and passes on to candidates, and what its super PAC spent to help or to defeat them, including money it routed through other PACs. Look up any member of Congress or candidate by name or zip code, sort by any column, and share anyone's page. Every number comes from Federal Election Commission filings and links to the report it came from, and the site checks for new filings every night.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Node build script that reads FEC bulk files and committees' raw electronic filings (.fec), the OpenFEC API, Census zip-to-district data, a nightly GitHub Actions rebuild, share pages with link previews, an installable web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="justice">
 <a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="laws"><a href="/laws/"><img class="app-icon" src="/laws/icons/icon.svg" alt="" width="32" height="32">Unequal by Law</a></h3>
@@ -105,6 +90,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/laws/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/laws" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="justice">
+<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="aipac"><a href="/aipac/"><img class="app-icon" src="/aipac/icons/icon.svg" alt="" width="32" height="32">AIPAC Money in Congress</a></h3>
+<p class="app-tagline">What AIPAC spent on each member of Congress</p>
+<p class="app-tags"><button type="button" data-filter="justice"><span aria-hidden="true">🏛️</span>Justice</button></p>
+<p>"Funded by AIPAC" can mean four very different things, so this site keeps them apart: contributions from AIPAC's own PAC, donors' gifts that AIPAC collects and passes on to candidates, and what its super PAC spent to help or to defeat them, including money it routed through other PACs. Look up any member of Congress or candidate by name or zip code, sort by any column, and share anyone's page. Every number comes from Federal Election Commission filings and links to the report it came from, and the site checks for new filings every night.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Node build script that reads FEC bulk files and committees' raw electronic filings (.fec), the OpenFEC API, Census zip-to-district data, a nightly GitHub Actions rebuild, share pages with link previews, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/aipac/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/aipac" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

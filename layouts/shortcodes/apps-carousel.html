@@ -24,21 +24,21 @@
 <div class="ac-carousel">
   <button class="ac-arrow ac-prev" type="button" aria-label="Previous apps">‹</button>
   <ul class="ac-track" tabindex="0" aria-label="Apps built with AI">
-    {{- if not (in $skip "aipac") }}
-    <li class="ac-app">
-      <a href="/aipac/" target="_blank">
-        <img src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy">
-        <strong>AIPAC Money in Congress</strong>
-        <span>What AIPAC spent on each member of Congress</span>
-      </a>
-    </li>
-    {{- end }}
     {{- if not (in $skip "laws") }}
     <li class="ac-app">
       <a href="/laws/" target="_blank">
         <img src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy">
         <strong>Unequal by Law</strong>
         <span>How Israeli law treats Palestinians differently</span>
+      </a>
+    </li>
+    {{- end }}
+    {{- if not (in $skip "aipac") }}
+    <li class="ac-app">
+      <a href="/aipac/" target="_blank">
+        <img src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy">
+        <strong>AIPAC Money in Congress</strong>
+        <span>What AIPAC spent on each member of Congress</span>
       </a>
     </li>
     {{- end }}
