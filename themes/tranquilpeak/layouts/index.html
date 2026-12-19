@@ -10,8 +10,14 @@
                {{ with .Params.coverCaption }}hasCoverCaption{{ end }}">
         <style>
           .home-banner { margin: 0 auto 20px; max-width: 1100px; padding: 20px 20px 0; }
-          .home-banner figure { margin: 0; border-radius: 4px; overflow: hidden; }
+          .home-banner figure { position: relative; margin: 0; border-radius: 4px; overflow: hidden; }
           .home-banner img { display: block; width: 100%; height: auto; }
+          /* Easter egg: clicking the desk lamp turns the lights out (and back on). */
+          .home-night { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .5s; pointer-events: none; }
+          .home-banner .is-dark .home-night { opacity: 1; }
+          .home-lamp { position: absolute; left: 87.2%; top: 47.5%; width: 10.3%; height: 42%; padding: 0; border: 0; border-radius: 6px;
+            background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+          .home-lamp:focus-visible { outline: 3px solid #fff; outline-offset: -3px; box-shadow: inset 0 0 0 6px #1f5f80; }
           @media (max-width: 767px) {
             .home-banner { padding: 0; } .home-banner figure { border-radius: 0; }
           }
@@ -20,6 +26,22 @@
           <figure>
             <img src="{{ "img/header.jpg" | absURL }}" width="2000" height="667"
                  alt="mco.dev: Tech, music, books, films, ideas. A wooden desk in a brick loft with an electric guitar, a record player, a shelf of books, a chessboard, a notebook, a monitor full of code and a chalkboard of equations">
+            <svg class="home-night" viewBox="0 0 2000 667" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="home-dark" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(1005 165) scale(1150 560)">
+                  <stop offset="0" stop-color="#05060f" stop-opacity="0"/>
+                  <stop offset=".22" stop-color="#05060f" stop-opacity=".08"/>
+                  <stop offset=".5" stop-color="#05060f" stop-opacity=".82"/>
+                  <stop offset="1" stop-color="#05060f" stop-opacity=".92"/>
+                </radialGradient>
+                <mask id="home-screen" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="667">
+                  <path d="M0 0H2000V667H0Z" fill="#fff"/><path d="M1290 320L1665 333L1661 499L1289 474Z" fill="#333"/>
+                </mask>
+              </defs>
+              <path d="M0 0H2000V667H0Z" fill="url(#home-dark)" mask="url(#home-screen)"/>
+            </svg>
+            <button type="button" class="home-lamp" aria-label="Lights out" aria-pressed="false"
+                    onclick="this.setAttribute('aria-pressed', this.parentNode.classList.toggle('is-dark'))"></button>
           </figure>
         </div>
         <div class="gcse-search"></div>
