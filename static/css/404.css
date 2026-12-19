@@ -1,0 +1,75 @@
+/* The 404 page: the header room with a 404 sign and things to touch. 1rem = 10px in this theme. */
+.lost { display: block; }
+.lost-scene { max-width: 1100px; margin: 0 auto; padding: 20px 20px 0; }
+.lost-room { position: relative; overflow: hidden; border-radius: 4px; }
+.lost-room img, .lost-art { display: block; width: 100%; height: auto; }
+.lost-art, .lost-spots { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.lost-art { pointer-events: none; }
+html:not(.lost-ready) .lost-js { display: none; }
+
+@media (min-width: 768px) { .lost-swipe { display: none; } }
+
+/* The sign */
+.lost-sign text { font-family: "Open Sans", Arial, sans-serif; text-anchor: middle; }
+.lost-big { font-size: 235px; font-weight: 700; letter-spacing: 6px; fill: url(#lost-cream);
+  filter: drop-shadow(3px 4px 0 #c9781c) drop-shadow(0 0 12px rgba(255, 170, 60, .75)); }
+.lost-small { font-size: 35px; font-weight: 700; letter-spacing: 1px; fill: #f3cf94; }
+.lost-burnt { fill: #8d7a5c; text-decoration: line-through; }
+.lost-found .lost-big { font-size: 165px; letter-spacing: 0; }
+
+/* Drawings that appear when you touch something */
+.lost-platter, .lost-terminal, .lost-steam, .lost-night { opacity: 0; transition: opacity .5s; }
+.is-playing .lost-platter, .is-typing .lost-terminal, .is-dark .lost-night { opacity: 1; }
+.is-steaming .lost-steam { opacity: .4; }
+.lost-terminal text { font-family: Menlo, Consolas, monospace; font-size: 23px; fill: #7dffa0; }
+
+/* Hotspots */
+.lost-spots button { position: absolute; padding: 0; border: 0; border-radius: 8px; background: none; cursor: pointer;
+  -webkit-tap-highlight-color: transparent; }
+.lost-spots button::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px;
+  border-radius: 50%; background: rgba(255, 255, 255, .9); box-shadow: 0 0 0 4px rgba(20, 20, 40, .45), 0 0 10px 4px rgba(255, 190, 90, .6);
+  transition: transform .2s, background-color .2s; }
+.lost-spots button:hover::after { transform: scale(1.5); }
+.lost-spots button.seen::after { background: #ffb84d; box-shadow: 0 0 0 3px rgba(20, 20, 40, .4); opacity: .75; }
+.is-typing .spot-computer::after { opacity: 0 !important; }
+.lost-spots button:focus-visible { outline: 3px solid #fff; outline-offset: -3px; box-shadow: inset 0 0 0 6px #1f5f80; }
+
+/* Words under the scene */
+.lost-text { max-width: 720px; margin: 0 auto; padding: 24px 20px 0; text-align: center; font-size: 1.8rem; line-height: 1.6; }
+.lost-text h1 { margin: 0 0 8px; font-size: 3.2rem; line-height: 1.25; }
+.lost-text p { margin: 0; }
+#lost-path.is-path { padding: 1px 6px; border-radius: 4px; background: #eef1f6; font-family: Menlo, Consolas, monospace;
+  font-size: .85em; overflow-wrap: anywhere; }
+.lost-note { display: grid; align-content: center; min-height: 76px; margin: 20px 0 10px; padding: 14px 20px; border-radius: 8px;
+  background: linear-gradient(120deg, #1F7F9A 0%, #2A3F8C 55%, #211C4A 100%); color: #fff; }
+.lost-note p { color: #fff; }
+.lost-note a { color: #ffe0a3; font-weight: 700; text-decoration: underline; }
+.lost-text .lost-tools { font-size: 1.4rem; color: #5d686f; }
+#lost-sound { margin-left: 10px; min-height: 28px; padding: 2px 12px; border: 1px solid #8a97a0; border-radius: 14px; background: #fff; color: #3a4145; cursor: pointer; }
+#lost-sound[aria-pressed="false"] { text-decoration: line-through; }
+.lost-exits { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 22px 0 10px; padding: 0; list-style: none; }
+.lost-exits a { display: block; padding: 8px 18px; border: 2px solid #2A3F8C; border-radius: 6px; color: #2A3F8C; font-size: 1.6rem; font-weight: 600; text-decoration: none; }
+.lost-exits a:hover { background: #eef1fa; }
+.lost-exits a.lost-home { background: #2A3F8C; color: #fff; }
+.lost-exits a.lost-home:hover { background: #211C4A; }
+#lost-sound:focus-visible, .lost-exits a:focus-visible { outline: 3px solid #1F7F9A; outline-offset: 2px; }
+
+/* Phones: keep the room a useful size and let people look around it sideways */
+@media (max-width: 767px) {
+  .lost-scene { padding: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .lost-room { width: 870px; border-radius: 0; }
+  .lost-text { font-size: 1.7rem; }
+  .lost-text h1 { font-size: 2.7rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .is-playing .lost-spin { animation: lost-spin 1.8s linear infinite; }
+  .is-steaming .lost-steam path { animation: lost-steam 2.2s ease-in-out 2; }
+  .is-strummed .lost-room { animation: lost-buzz .25s linear; }
+  /* A sign warming up, once: two slow dips, well under three flashes a second */
+  .lost-sign { animation: lost-flicker 2.6s ease-out 1; }
+}
+@keyframes lost-spin { to { transform: rotate(360deg); } }
+@keyframes lost-steam { 50% { transform: translateY(-14px); } }
+@keyframes lost-buzz { 25% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }
+@keyframes lost-flicker { 0% { opacity: .15; } 25% { opacity: .85; } 45% { opacity: .3; } 70% { opacity: 1; } 82% { opacity: .65; } 100% { opacity: 1; } }

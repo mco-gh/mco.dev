@@ -1,9 +1,76 @@
 {{ partial "head.html" . }}
-<main class="posts">
-  <article class="post">
-    <h1>404 Not Found</h1>
-    <p>Sorry, but we couldn't find the page you're looking for.</p>
-    <p>Please head back <a href="/">home</a>.</p>
-  </article>
-</main>
+  <body>
+    <link rel="stylesheet" href="/css/404.css">
+    <div id="blog">
+      {{ partial "header.html" . }}
+      {{ partial "sidebar.html" . }}
+      <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+        {{/* The home page's header room with a blank wall; /js/404.js brings the objects to life.
+             Hotspots and drawings use the picture's own 2000 x 667 coordinates. */}}
+        <main class="lost">
+          <div class="lost-scene" id="lost-scene">
+            <div class="lost-room">
+              <img src="/img/room-404.jpg" width="2000" height="667"
+                   alt="The desk from the mco.dev home page, with a glowing 404 sign on the wall where the mco.dev sign usually hangs">
+              <svg class="lost-art" viewBox="0 0 2000 667" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="lost-cream" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fffdf3"/><stop offset="1" stop-color="#ffe9b8"/>
+                  </linearGradient>
+                  <radialGradient id="lost-halo">
+                    <stop offset="0" stop-color="#ffb84d" stop-opacity=".42"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="lost-dark" gradientUnits="userSpaceOnUse" cx="1005" cy="170" r="900" gradientTransform="translate(0 60) scale(1 .65)">
+                    <stop offset="0" stop-color="#05060f" stop-opacity=".35"/><stop offset=".6" stop-color="#05060f" stop-opacity=".84"/><stop offset="1" stop-color="#05060f" stop-opacity=".92"/>
+                  </radialGradient>
+                  <clipPath id="lost-screen"><path d="M1290 320 L1665 333 L1661 499 L1289 474Z"/></clipPath>
+                </defs>
+                <g class="lost-platter" transform="translate(550 476) scale(1 .235)">
+                  <g class="lost-spin">
+                    <path d="M0 0 L90 -22 A93 93 0 0 1 90 22Z M0 0 L-90 22 A93 93 0 0 1 -90 -22Z" fill="#fff" opacity=".28"/>
+                    <circle r="31" fill="#d8452e"/><circle cx="17" r="8" fill="#fff3d6"/><circle r="4" fill="#111"/>
+                  </g>
+                </g>
+                <rect class="lost-night" width="2000" height="667" fill="url(#lost-dark)"/>
+                <g class="lost-terminal" clip-path="url(#lost-screen)">
+                  <path d="M1280 310H1675V510H1280Z" fill="#071019"/>
+                  <text transform="matrix(1 .045 0 1 1306 352)" id="lost-terminal-text"></text>
+                </g>
+                <g class="lost-steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+                  <path d="M1775 560c-18-22 16-34 0-58s14-32 2-52"/><path d="M1806 560c-18-22 16-34 0-58s14-32 2-52"/>
+                </g>
+                <g class="lost-sign">
+                  <ellipse cx="1005" cy="165" rx="460" ry="190" fill="url(#lost-halo)"/>
+                  <text class="lost-big" x="1005" y="212" id="lost-big">404</text>
+                  <text class="lost-small" x="1005" y="276" id="lost-small">TECH · MUSIC · BOOKS · FILMS · <tspan class="lost-burnt">THIS PAGE</tspan></text>
+                </g>
+              </svg>
+              <div class="lost-spots" id="lost-spots"></div>
+            </div>
+          </div>
+
+          <div class="lost-text">
+            <h1>This page isn’t in the room</h1>
+            <p>I checked behind the records, under the chessboard and between the books, and there’s no sign of <span id="lost-path">the page you wanted</span>.</p>
+            <div class="lost-note" id="lost-note" role="status">
+              <p>While you’re here, have a poke around. <span class="lost-js">The dots mark things you can touch<span class="lost-swipe">, and the picture slides sideways</span>.</span></p>
+            </div>
+            <p class="lost-tools lost-js">
+              <span id="lost-count"></span>
+              <button type="button" id="lost-sound" aria-pressed="true">Sound</button>
+            </p>
+            <nav aria-label="Ways out of here">
+              <ul class="lost-exits">
+                <li><a class="lost-home" href="/">Take me home</a></li>
+                <li><a href="/apps/">Play with my apps</a></li>
+                <li><a href="/archives/">Browse the archives</a></li>
+              </ul>
+            </nav>
+            <div class="gcse-search"></div>
+          </div>
+        </main>
+        {{ partial "footer.html" . }}
+      </div>
+    </div>
+    <script src="/js/404.js" defer></script>
 {{ partial "foot.html" . }}
