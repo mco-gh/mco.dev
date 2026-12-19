@@ -45,7 +45,7 @@
   {{ end }}
 {{ end }}
 
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{{ if or .Params.thumbnailImage .Params.coverImage .Params.gallery }}summary{{ else }}summary_large_image{{ end }}">
 {{ with .Site.Author.twitter }}
   <meta name="twitter:site" content="@{{ . }}">
 {{ end }}
@@ -79,14 +79,13 @@
   {{ end }}
 {{ end }}
 
-{{/* Site override of the theme's meta.html: fall back to the author picture
-     only when the page has no image of its own, so link previews don't
-     pick up a second, unrelated og:image. */}}
+{{/* Site override of the theme's meta.html: a page with no image of its own
+     gets the blog's share picture (the header, cropped to 1200 x 630). */}}
 {{ if or .Params.thumbnailImage .Params.coverImage .Params.gallery }}
-{{ else if .Scratch.Get "gravatarEmail" }}
-  <meta property="og:image" content="https://www.gravatar.com/avatar/{{ (md5 (.Scratch.Get "gravatarEmail")) | urlize }}?s=640">
-  <meta property="twitter:image" content="https://www.gravatar.com/avatar/{{ (md5 (.Scratch.Get "gravatarEmail")) | urlize }}?s=640">
-{{ else if .Site.Author.picture }}
-  <meta property="og:image" content="{{ .Site.Author.picture | absURL }}">
-  <meta property="twitter:image" content="{{ .Site.Author.picture | absURL }}">
+{{ else }}
+  <meta property="og:image" content="{{ "img/share.jpg" | absURL }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A desk in a brick loft under a glowing mco.dev sign: tech, music, books, films, ideas">
+  <meta property="twitter:image" content="{{ "img/share.jpg" | absURL }}">
 {{ end }}
