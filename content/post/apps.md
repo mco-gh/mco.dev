@@ -277,13 +277,13 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
-<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the question How much delay can a conversation take, above a diagram of Ana asking Ben to coffee, waiting 1.10 seconds and talking over his answer, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
+<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
-<p class="app-tagline">How much delay can a conversation take?</p>
+<p class="app-tagline">Try talking while you hear yourself late</p>
 <p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Less than you'd think. Call a friend, then drag a slider to delay everything you each hear. Either of you can move it, and it moves for both. At a few tenths of a second you start talking over each other, and two moving strips show why: each of you is hearing a different conversation. Try counting to twenty together, or turn on a mystery delay and both guess how long it is. On your own, you can hear your voice come back late while you read aloud, which is surprisingly hard. The science behind it is explained on the page. Wear headphones.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS) with a TURN relay as backup, Web Audio delay lines that crossfade, voice detection for the moving strips, an installable web app (service worker)</div>
+<p>Put on headphones, hear your own voice a fifth of a second late, and try to keep talking. Most people slow down, get louder, stretch their words or grind to a halt. Set the delay with a slider, turn up your own voice, and time yourself reading aloud with and without it. Or call a friend: you hear each other normally, each with your own delay, and if you're brave you can let them control yours. It's a homage to Delayed Speech, an exhibit at San Francisco's Exploratorium, and the page explains the science behind it.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio delay lines that crossfade, voice detection for the moving strip, WebRTC voice calls (PeerJS) with a TURN relay as backup, an installable web app (service worker)</div>
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/delay/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/delay" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
