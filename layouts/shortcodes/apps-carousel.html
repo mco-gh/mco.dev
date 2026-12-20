@@ -115,6 +115,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "hush") }}
+    <li class="ac-app">
+      <a href="/hush/" target="_blank">
+        <img src="/img/apps/hush.jpg" alt="The Hush home page: the question What do you need?, with choices such as sleep, focus and relax, six ready-made mixes including Rainy night and Beach house, and a player bar with a volume slider and a timer" width="1280" height="860" loading="lazy">
+        <strong>Hush</strong>
+        <span>A white noise machine</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "delay") }}
     <li class="ac-app">
       <a href="/delay/" target="_blank">

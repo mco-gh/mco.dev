@@ -85,3 +85,6 @@
 [submodule "static/delay"]
 	path = static/delay
 	url = https://github.com/mco-gh/delay.git
+[submodule "static/hush"]
+	path = static/hush
+	url = https://github.com/mco-gh/hush.git

@@ -68,9 +68,9 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">25</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">26</span></button>
 <button type="button" data-filter="justice" aria-pressed="false"><span aria-hidden="true">🏛️</span>Justice <span class="app-cat-count">2</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">8</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
@@ -227,6 +227,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/hush/"><img class="app-shot" src="/img/apps/hush.jpg" alt="The Hush home page: the question What do you need?, with choices such as sleep, focus and relax, six ready-made mixes including Rainy night and Beach house, and a player bar with a volume slider and a timer" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="hush"><a href="/hush/"><img class="app-icon" src="/hush/icons/icon.svg" alt="" width="32" height="32">Hush</a></h3>
+<p class="app-tagline">A white noise machine</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>Say what you need (sleep, focus, relaxing, meditating, a calmer baby or less noise from next door) and pick a ready-made mix, or layer your own from 40 sounds: rain, waves and crickets, every color of noise, a café, a purring cat, a wandering piano, even a pulsar and the hum of the Sun. Each sound has its own volume, and a timer fades it all out gently. None of it is recorded: your device makes every sound as you listen, so it never loops.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, 40 synthesizers running in Web Audio worklets, Media Session controls, an installable web app (service worker), localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/hush/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/hush" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
