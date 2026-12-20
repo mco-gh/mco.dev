@@ -65,15 +65,11 @@
     {{ end }}
     {{/* Only the pages with the search box need Google's search script. */}}
     {{ if or .IsHome (eq .Kind "404") }}
-      {{/* Google fills the box with its logo, which its terms require us to show. Show it
-           below the box instead, so the box can say what it searches. */}}
+      {{/* Replace the Google logo in the box with a prompt that grows with the screen. Only the
+           prompt goes below 16px: iPhones zoom in on a smaller box when it's tapped. */}}
       <style>
-        input.gsc-input { background-image: none !important; }
-        input.gsc-input::placeholder { color: #666; opacity: 1; }
-        form.gsc-search-box::after {
-          content: ''; display: block; height: 20px; margin: 4px 0 0 8px;
-          background: url(https://www.google.com/cse/static/images/1x/en/branding.png) left center no-repeat;
-        }
+        input.gsc-input { background-image: none !important; font-size: clamp(16px, 5vw, 24px) !important; }
+        input.gsc-input::placeholder { color: #666; opacity: 1; font-size: clamp(11px, 5vw, 24px) !important; }
       </style>
       <script>
         window.__gcse = {
