@@ -1,0 +1,85 @@
++++
+description = "What mco.dev and its apps store, what they send, and where it goes."
+tags = ["me"]
+title = "Privacy"
+url = "/privacy"
+showMeta = false
+showActions = false
++++
+
+This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 20 December 2026.*
+
+<!--more-->
+
+### The short version
+
+* There are no accounts and no ads, and I don't sell or share anything about you.
+* What you do in the apps (your progress, settings, history and files) is kept **in your own browser**. I can't see it.
+* A few apps need another service to do their job, such as Spotify or an AI model. They're listed [below](#apps).
+* I count visits, without cookies, to see which pages people use.
+
+### Counting visits {#visits}
+
+I use [Plausible](https://plausible.io/data-policy), a privacy-friendly analytics service based in the EU. It sets no cookies, stores nothing on your device and doesn't follow you from one day to the next or to other sites. For each visit, it's told:
+
+* which page you opened, how far you scrolled and how long it was open;
+* the site that sent you here;
+* your browser, operating system and type of device;
+* your approximate location, worked out from your IP address, which isn't kept;
+* on most pages, if you follow a link to another site, download a file or submit a form (but not what you typed).
+
+Page addresses are trimmed before they're sent, so searches, game codes and sign-in codes in them are left out. In Memex, Playlist and Sheet, the links you follow aren't reported either.
+
+**Don't want to be counted?** Open [mco.dev/?ignore-me](https://mco.dev/?ignore-me) once in each browser you use. To undo it, open [mco.dev/?count-me](https://mco.dev/?count-me).
+
+### The website {#website}
+
+* **Hosting:** the site is hosted by [Netlify](https://www.netlify.com/privacy/). Like any web host, it sees your IP address when it sends you a page.
+* **Fonts and code:** blog pages load fonts from Google and some standard code from public libraries such as Cloudflare's cdnjs, so those services see your IP address too. Of the apps, only Modelage and Riffle load fonts from Google.
+* **Search:** the search box on the home page is Google's. Google handles what you type there and may set cookies.
+* **Embeds:** some posts include videos, music or posts from sites like YouTube, Vimeo, Spotify and Twitter. Those sites may set cookies and count your visit under their own policies.
+* **Newsletter and course:** these are handled by [Buttondown](https://buttondown.com/legal/privacy) and [Stripe](https://stripe.com/privacy). If you sign up, they pass me what I need to run them, such as your email address. I never see your card number.
+
+### The apps {#apps}
+
+The apps keep their data in your browser's storage for mco.dev. Clearing your browser's data for this site deletes it. (Memex also keeps your articles in your own GitHub repository.)
+
+#### Nothing you do leaves your browser {#local}
+
+<span id="laws"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="mpsg"></span><span id="pomo"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
+
+Drum, Frets, Fringe Benefits, Geo, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits).
+
+#### Games and quizzes with other people {#games}
+
+<span id="bg"></span><span id="bridge"></span><span id="chess"></span><span id="code"></span><span id="four"></span><span id="gin"></span><span id="quiz"></span>
+
+BG, Bridge, Chess, Code, Four, Gin and Quiz connect players' browsers directly to each other.
+
+* A public server run by [PeerJS](https://peerjs.com/) introduces the browsers, using the game code.
+* After that, moves, chat, video and sound go straight between you. Connecting this way shows your IP address to the people you play with.
+* If a direct connection isn't possible, a relay run by [Metered](https://www.metered.ca/) passes the traffic along. It's encrypted, so the relay can't read it.
+* Google or Metered helps your browser find its own address on the internet, which the connection needs.
+* Games, chats and calls aren't recorded. Your camera and microphone are only used if you turn them on.
+
+In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anthropic](https://www.anthropic.com/legal/privacy), using the host's own key.
+
+#### Apps that use another service {#services}
+
+* <span id="aipac"></span>**AIPAC Money in Congress** loads photos of members of Congress from GitHub.
+* <span id="analyze"></span>**Analyze** runs its chess engine in your browser. If you give it a Lichess link, it fetches that game from Lichess. If you ask it to read a picture of a board, the picture goes to [Anthropic](https://www.anthropic.com/legal/privacy).
+* <span id="bookshelf"></span>**Bookshelf** sends your photo to [Anthropic](https://www.anthropic.com/legal/privacy) to read the spines. It looks up the titles and covers of books at [Open Library](https://openlibrary.org/).
+* <span id="memex"></span>**Memex** saves your articles to your own private GitHub repository. It has its own [privacy policy](https://mco.dev/memex/privacy.html), which also covers the browser extension.
+* <span id="modelage"></span>**Modelage** sends your pictures and instructions to [OpenAI](https://openai.com/policies/privacy-policy/) or [Google](https://policies.google.com/privacy), whichever you choose.
+* <span id="playlist"></span>**Playlist** reads your listening history in your browser and never uploads it. When you make a playlist, its name and songs go to [Spotify](https://www.spotify.com/legal/privacy-policy/).
+* <span id="sheet"></span>**Sheet** sends your searches to the Internet Archive and, by way of mco.dev, to IMSLP and the Mutopia Project.
+* <span id="starweight"></span>**Starweight** is a browser extension that collects nothing. It has its own [privacy policy](https://mco.dev/starweight/privacy.html).
+* <span id="turntable"></span>**Turntable** plays music through [Spotify](https://www.spotify.com/legal/privacy-policy/). It looks up lyrics at LRCLIB, and record labels at MusicBrainz and the Cover Art Archive.
+
+#### Your keys and sign-ins {#keys}
+
+Some apps ask for your own API key or a Spotify sign-in. These are kept in your browser and sent only to the service they belong to, never to me.
+
+### Questions and changes {#questions}
+
+If this page changes, the date at the top will too. If you have a question or spot a mistake, please [open an issue on GitHub](https://github.com/mco-gh/mco.dev/issues).

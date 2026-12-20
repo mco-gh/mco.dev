@@ -2,7 +2,6 @@
 description = "A five-week, hands-on course: go from an idea to a working web app you can share, with AI doing the heavy lifting."
 title = "Build an App with AI"
 url = "/build"
-comments = false
 showMeta = false
 showActions = false
 thumbnailImage = "/img/build-preview.jpg"   # link-preview image (og:image); the page is unlisted so no list shows it

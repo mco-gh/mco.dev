@@ -3,7 +3,6 @@ description = ""
 tags = ["education"]
 title = "Online Courses"
 url = "/courses"
-comments = false
 showMeta = false
 showActions = false
 coverImage = "/img/talks.jpg"

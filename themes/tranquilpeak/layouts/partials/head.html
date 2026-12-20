@@ -63,7 +63,9 @@
     {{ else }}
       {{ template "_internal/google_analytics.html" . }}
     {{ end }}
-    <script async src="https://cse.google.com/cse.js?cx=009859154628224535549:3huzj3mfa7m"></script>
-    <script async data-id="101477520" src="//static.getclicky.com/js"></script>
+    {{/* Only the pages with the search box need Google's search script. */}}
+    {{ if or .IsHome (eq .Kind "404") }}
+      <script async src="https://cse.google.com/cse.js?cx=009859154628224535549:3huzj3mfa7m"></script>
+    {{ end }}
     {{ partial "head_end.html" . }}
   </head>

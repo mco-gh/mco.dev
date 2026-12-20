@@ -2,7 +2,6 @@
 description = "Marc's short links: easy-to-remember addresses for talks, labs, notebooks and courses."
 title = "Short Links"
 url = "/links"
-comments = false
 showMeta = false
 showActions = false
 

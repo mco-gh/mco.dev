@@ -8,10 +8,8 @@ tags:
 - hexo theme
 - responsive
 - gravatar
-- disqus
 - google analytics
 keywords:
-- disqus
 - google
 - gravatar
 autoThumbnailImage: false
@@ -97,7 +95,6 @@ Please all the credit should be attributed to [original *Hexo* version](https://
 
 **Integrated services:**
 
-- Disqus
 - Google analytics
 - Gravatar
 - Facebook Insights

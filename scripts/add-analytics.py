@@ -9,7 +9,8 @@ Only the production build runs it (see netlify.toml), so previews and local
 runs are not counted.
 
 Skipped: redirect pages (the visit counts on the page they lead to), pages
-with no </head>, the apps' own build files, which nobody visits.
+with no </head>, the apps' own build files, which nobody visits, and sites
+made for other people (NOT_COUNTED).
 
 To leave your own visits out, open mco.dev/?ignore-me once in each browser
 (mco.dev/?count-me undoes it).
@@ -59,6 +60,8 @@ PRIVATE_LINKS = {"memex", "playlist", "sheet"}
 NO_LINKS = b" outboundLinks: false, fileDownloads: false,"
 MARKER = b"plausible.io/js/"
 SKIP_DIRS = {"build", "dist", "store-assets", "node_modules", ".git"}
+# Sites made for other people, whose visits aren't counted.
+NOT_COUNTED = {"djam", "lmt", "migal"}
 HEAD_END = re.compile(rb"</head\s*>", re.I)
 REFRESH = re.compile(rb"<meta[^>]+http-equiv=[\"']?refresh", re.I)
 
@@ -67,7 +70,9 @@ added = already = skipped = 0
 
 for folder, dirs, files in os.walk(public):
     # /build/ at the top is the course page; deeper ones are apps' build files.
-    if folder != public:
+    if folder == public:
+        dirs[:] = [d for d in dirs if d not in NOT_COUNTED]
+    else:
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
     app = os.path.relpath(folder, public).split(os.sep)[0]
     snippet = SNIPPET % (NO_LINKS if app in PRIVATE_LINKS else b"")

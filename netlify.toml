@@ -128,6 +128,7 @@ status = 301
 force = true
 
 # Talk is switched off for now. To bring it back, delete these two rules and
+# add it to content/post/privacy.md (it uses Google's Gemini), and
 # unhide its card in content/post/apps.md and layouts/shortcodes/apps-carousel.html.
 # 302, not 301, so browsers don't remember the redirect.
 [[redirects]]
