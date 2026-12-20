@@ -46,9 +46,9 @@ The apps keep their data in your browser's storage for mco.dev. Clearing your br
 
 #### Nothing you do leaves your browser {#local}
 
-<span id="laws"></span><span id="delay"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="hush"></span><span id="mpsg"></span><span id="pomo"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
+<span id="laws"></span><span id="delay"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="hush"></span><span id="mpsg"></span><span id="pomo"></span><span id="progress"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
 
-Delay, Drum, Frets, Fringe Benefits, Geo, Hush, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits). Delay uses your microphone to play your own voice back to you, and doesn't record it.
+AI Progress, Delay, Drum, Frets, Fringe Benefits, Geo, Hush, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits). Delay uses your microphone to play your own voice back to you, and doesn't record it.
 
 #### Games and quizzes with other people {#games}
 

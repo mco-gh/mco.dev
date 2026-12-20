@@ -1,0 +1,34 @@
+# Moves the static/progress submodule to the latest commit of mco-gh/progress, whose own
+# nightly workflow updates the data. Pushing here makes Netlify redeploy.
+name: Update AI Progress
+
+on:
+  schedule:
+    - cron: '7 11 * * *'   # 90 minutes after the progress update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Move static/progress to the latest commit
+        run: |
+          git submodule update --init static/progress
+          git -C static/progress fetch --depth=1 origin main
+          git -C static/progress checkout --detach FETCH_HEAD
+          if git diff --quiet -- static/progress; then
+            echo "static/progress is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/progress
+          git commit -m "Update AI Progress data"
+          git pull --rebase   # the AIPAC workflow pushes to this branch too
+          git push

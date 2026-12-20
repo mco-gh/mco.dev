@@ -68,9 +68,9 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">26</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">27</span></button>
 <button type="button" data-filter="justice" aria-pressed="false"><span aria-hidden="true">🏛️</span>Justice <span class="app-cat-count">2</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">8</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">9</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
@@ -242,6 +242,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/hush/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/hush" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="tools">
+<a href="/progress/"><img class="app-shot" src="/img/apps/progress.jpg" alt="The AI Progress home page: the headline How fast is AI improving?, above four figures for the highest score, the pace of progress, the longest task AI can do and how far open models trail, and the top of a chart of model scores over time" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="progress"><a href="/progress/"><img class="app-icon" src="/progress/icons/icon.svg" alt="" width="32" height="32">AI Progress</a></h3>
+<p class="app-tagline">How fast is AI improving?</p>
+<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
+<p>New AI models arrive every few weeks, each claiming to be the best. This site puts the most useful public measurements in one place: an index that combines dozens of benchmarks, the length of task AI can handle, what people prefer, what it costs and how much computing power goes into it. It also says which benchmarks still mean something, which are maxed out and which reviewers found flawed. Look up any model or benchmark to see its results. It checks for new ones every night.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, hand-drawn SVG charts, a Node script that reads and checks open data from Epoch AI, METR, Arena and OpenRouter, a nightly GitHub Actions update, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/progress/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/progress" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

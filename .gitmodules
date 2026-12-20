@@ -88,3 +88,6 @@
 [submodule "static/hush"]
 	path = static/hush
 	url = https://github.com/mco-gh/hush.git
+[submodule "static/progress"]
+	path = static/progress
+	url = https://github.com/mco-gh/progress.git

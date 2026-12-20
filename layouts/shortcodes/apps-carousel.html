@@ -124,6 +124,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "progress") }}
+    <li class="ac-app">
+      <a href="/progress/" target="_blank">
+        <img src="/img/apps/progress.jpg" alt="The AI Progress home page: the headline How fast is AI improving?, above four figures for the highest score, the pace of progress, the longest task AI can do and how far open models trail, and the top of a chart of model scores over time" width="1280" height="860" loading="lazy">
+        <strong>AI Progress</strong>
+        <span>How fast is AI improving?</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "delay") }}
     <li class="ac-app">
       <a href="/delay/" target="_blank">
