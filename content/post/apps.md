@@ -68,10 +68,10 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">25</span></button>
 <button type="button" data-filter="justice" aria-pressed="false"><span aria-hidden="true">🏛️</span>Justice <span class="app-cat-count">2</span></button>
 <button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
-<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">3</span></button>
+<button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
 <button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 </div>
@@ -272,6 +272,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/frets/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/frets" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning">
+<a href="/lag/"><img class="app-shot" src="/img/apps/lag.jpg" alt="The Lag home page: the question How much delay can a conversation take, above a diagram of Ana asking Ben to coffee, waiting 1.10 seconds and talking over his answer, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="lag"><a href="/lag/"><img class="app-icon" src="/lag/icons/icon.svg" alt="" width="32" height="32">Lag</a></h3>
+<p class="app-tagline">How much delay can a conversation take?</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
+<p>Less than you'd think. Video call a friend, then drag a slider to delay everything you each hear and see. Either of you can move it, and it moves for both. At a few tenths of a second you start talking over each other, and two moving strips show why: each of you is hearing a different conversation. Try counting to twenty together, or turn on a mystery delay and both guess how long it is. On your own, you can hear your voice come back late while you read aloud, which is surprisingly hard. The science behind it is explained on the page. Wear headphones.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS) with a TURN relay as backup, Web Audio delay lines that crossfade, a canvas queue that holds back video frames, voice detection for the moving strips, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/lag/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/lag" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
