@@ -65,6 +65,30 @@
     {{ end }}
     {{/* Only the pages with the search box need Google's search script. */}}
     {{ if or .IsHome (eq .Kind "404") }}
+      {{/* Google fills the box with its logo, which its terms require us to show. Show it
+           below the box instead, so the box can say what it searches. */}}
+      <style>
+        input.gsc-input { background-image: none !important; }
+        input.gsc-input::placeholder { color: #666; opacity: 1; }
+        form.gsc-search-box::after {
+          content: ''; display: block; height: 20px; margin: 4px 0 0 8px;
+          background: url(https://www.google.com/cse/static/images/1x/en/branding.png) left center no-repeat;
+        }
+      </style>
+      <script>
+        window.__gcse = {
+          initializationCallback: function () {
+            function label() {
+              document.querySelectorAll('input.gsc-input').forEach(function (box) {
+                box.placeholder = box.title = 'Search mco.dev';
+                box.setAttribute('aria-label', 'Search mco.dev');
+              });
+            }
+            if (document.readyState === 'complete') label();
+            else window.addEventListener('load', label);
+          }
+        };
+      </script>
       <script async src="https://cse.google.com/cse.js?cx=009859154628224535549:3huzj3mfa7m"></script>
     {{ end }}
     {{ partial "head_end.html" . }}
