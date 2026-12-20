@@ -46,9 +46,9 @@ The apps keep their data in your browser's storage for mco.dev. Clearing your br
 
 #### Nothing you do leaves your browser {#local}
 
-<span id="laws"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="mpsg"></span><span id="pomo"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
+<span id="laws"></span><span id="delay"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="mpsg"></span><span id="pomo"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
 
-Drum, Frets, Fringe Benefits, Geo, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits).
+Delay, Drum, Frets, Fringe Benefits, Geo, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits). Delay uses your microphone to play your own voice back to you, and doesn't record it.
 
 #### Games and quizzes with other people {#games}
 
@@ -61,8 +61,6 @@ BG, Bridge, Chess, Code, Four, Gin and Quiz connect players' browsers directly t
 * If a direct connection isn't possible, a relay run by [Metered](https://www.metered.ca/) passes the traffic along. It's encrypted, so the relay can't read it.
 * Google or Metered helps your browser find its own address on the internet, which the connection needs.
 * Games, chats and calls aren't recorded. Your camera and microphone are only used if you turn them on.
-
-<span id="delay"></span>**Delay** plays your own voice back to you, so it needs your microphone. On your own, your voice never leaves your browser. Calls with a friend connect in the same way as the games.
 
 In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anthropic](https://www.anthropic.com/legal/privacy), using the host's own key.
 

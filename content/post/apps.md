@@ -282,8 +282,8 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
 <p class="app-tagline">Try talking while you hear yourself late</p>
 <p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Put on headphones, hear your own voice a fifth of a second late, and try to keep talking. Most people slow down, get louder, stretch their words or grind to a halt. Set the delay with a slider, turn up your own voice, and time yourself reading aloud with and without it. Or call a friend: you hear each other normally, each with your own delay, and if you're brave you can let them control yours. It's a homage to Delayed Speech, an exhibit at San Francisco's Exploratorium, and the page explains the science behind it.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio delay lines that crossfade, voice detection for the moving strip, WebRTC voice calls (PeerJS) with a TURN relay as backup, an installable web app (service worker)</div>
+<p>Put on headphones, hear your own voice a fifth of a second late, and try to keep talking. Most people slow down, get louder, stretch their words or grind to a halt. Set the delay with a slider, turn up your own voice, and time yourself reading aloud with and without it. It's a homage to Delayed Speech, an exhibit at San Francisco's Exploratorium, and the page explains the science behind it.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio delay lines that crossfade, voice detection for the moving strip, an installable web app (service worker)</div>
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/delay/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/delay" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
