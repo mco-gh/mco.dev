@@ -232,6 +232,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
+<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
+<p class="app-tagline">Try talking while you hear yourself late</p>
+<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
+<p>Put on headphones, hear your own voice a fifth of a second late, and try to keep talking. Most people slow down, get louder, stretch their words or grind to a halt. Set the delay with a slider, turn up your own voice, and time yourself reading aloud with and without it. It's a homage to Delayed Speech, an exhibit at San Francisco's Exploratorium, and the page explains the science behind it.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio delay lines that crossfade, voice detection for the moving strip, an installable web app (service worker)</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/delay/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/delay" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="learning">
 <a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="words"><a href="/words/"><img class="app-icon" src="/words/icons/icon.svg" alt="" width="32" height="32">Words</a></h3>
@@ -272,21 +287,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/frets/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/frets" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="learning">
-<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
-<p class="app-tagline">Try talking while you hear yourself late</p>
-<p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Put on headphones, hear your own voice a fifth of a second late, and try to keep talking. Most people slow down, get louder, stretch their words or grind to a halt. Set the delay with a slider, turn up your own voice, and time yourself reading aloud with and without it. It's a homage to Delayed Speech, an exhibit at San Francisco's Exploratorium, and the page explains the science behind it.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, Web Audio delay lines that crossfade, voice detection for the moving strip, an installable web app (service worker)</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/delay/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/delay" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

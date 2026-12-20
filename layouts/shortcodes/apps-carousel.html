@@ -115,6 +115,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "delay") }}
+    <li class="ac-app">
+      <a href="/delay/" target="_blank">
+        <img src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy">
+        <strong>Delay</strong>
+        <span>Try talking while you hear yourself late</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "words") }}
     <li class="ac-app">
       <a href="/words/" target="_blank">
@@ -139,15 +148,6 @@
         <img src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" loading="lazy">
         <strong>Frets</strong>
         <span>Know your way around the neck</span>
-      </a>
-    </li>
-    {{- end }}
-    {{- if not (in $skip "delay") }}
-    <li class="ac-app">
-      <a href="/delay/" target="_blank">
-        <img src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy">
-        <strong>Delay</strong>
-        <span>Try talking while you hear yourself late</span>
       </a>
     </li>
     {{- end }}
