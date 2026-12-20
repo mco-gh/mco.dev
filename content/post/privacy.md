@@ -62,7 +62,7 @@ BG, Bridge, Chess, Code, Four, Gin and Quiz connect players' browsers directly t
 * Google or Metered helps your browser find its own address on the internet, which the connection needs.
 * Games, chats and calls aren't recorded. Your camera and microphone are only used if you turn them on.
 
-<span id="lag"></span>**Lag** is a video call for two that connects in the same way, so it needs your microphone, and your camera if you allow it. If you try it by yourself, your voice never leaves your browser.
+<span id="delay"></span>**Delay** is a voice call for two that connects in the same way, so it needs your microphone. If you try it by yourself, your voice never leaves your browser.
 
 In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anthropic](https://www.anthropic.com/legal/privacy), using the host's own key.
 

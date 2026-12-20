@@ -127,6 +127,19 @@ to = "/starweight/"
 status = 301
 force = true
 
+# Lag was renamed Delay.
+[[redirects]]
+from = "/lag/*"
+to = "/delay/:splat"
+status = 301
+force = true   # old files can linger in the deploy and would otherwise win
+
+[[redirects]]
+from = "/lag"
+to = "/delay/"
+status = 301
+force = true
+
 # Talk is switched off for now. To bring it back, delete these two rules and
 # add it to content/post/privacy.md (it uses Google's Gemini), and
 # unhide its card in content/post/apps.md and layouts/shortcodes/apps-carousel.html.

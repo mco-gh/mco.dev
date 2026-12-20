@@ -82,6 +82,6 @@
 [submodule "static/laws"]
 	path = static/laws
 	url = https://github.com/mco-gh/laws.git
-[submodule "static/lag"]
-	path = static/lag
-	url = https://github.com/mco-gh/lag.git
+[submodule "static/delay"]
+	path = static/delay
+	url = https://github.com/mco-gh/delay.git

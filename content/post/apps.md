@@ -277,16 +277,16 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
-<a href="/lag/"><img class="app-shot" src="/img/apps/lag.jpg" alt="The Lag home page: the question How much delay can a conversation take, above a diagram of Ana asking Ben to coffee, waiting 1.10 seconds and talking over his answer, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
+<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the question How much delay can a conversation take, above a diagram of Ana asking Ben to coffee, waiting 1.10 seconds and talking over his answer, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
-<h3 id="lag"><a href="/lag/"><img class="app-icon" src="/lag/icons/icon.svg" alt="" width="32" height="32">Lag</a></h3>
+<h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
 <p class="app-tagline">How much delay can a conversation take?</p>
 <p class="app-tags"><button type="button" data-filter="learning"><span aria-hidden="true">🧠</span>Learning</button></p>
-<p>Less than you'd think. Video call a friend, then drag a slider to delay everything you each hear and see. Either of you can move it, and it moves for both. At a few tenths of a second you start talking over each other, and two moving strips show why: each of you is hearing a different conversation. Try counting to twenty together, or turn on a mystery delay and both guess how long it is. On your own, you can hear your voice come back late while you read aloud, which is surprisingly hard. The science behind it is explained on the page. Wear headphones.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS) with a TURN relay as backup, Web Audio delay lines that crossfade, a canvas queue that holds back video frames, voice detection for the moving strips, an installable web app (service worker)</div>
+<p>Less than you'd think. Call a friend, then drag a slider to delay everything you each hear. Either of you can move it, and it moves for both. At a few tenths of a second you start talking over each other, and two moving strips show why: each of you is hearing a different conversation. Try counting to twenty together, or turn on a mystery delay and both guess how long it is. On your own, you can hear your voice come back late while you read aloud, which is surprisingly hard. The science behind it is explained on the page. Wear headphones.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS) with a TURN relay as backup, Web Audio delay lines that crossfade, voice detection for the moving strips, an installable web app (service worker)</div>
 <div class="app-actions">
-<a class="app-btn app-btn-primary" href="/lag/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/lag" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+<a class="app-btn app-btn-primary" href="/delay/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/delay" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
