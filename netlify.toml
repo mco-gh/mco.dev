@@ -142,3 +142,20 @@ from = "/talk"
 to = "/apps/"
 status = 302
 force = true
+
+# Sites made for other people: keep them out of search engines, images and all.
+# Don't block them in a robots.txt as well: Google has to fetch a page to see this.
+[[headers]]
+for = "/djam/*"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+
+[[headers]]
+for = "/migal/*"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+
+[[headers]]
+for = "/lmt/*"
+  [headers.values]
+  X-Robots-Tag = "noindex"
