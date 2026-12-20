@@ -11,6 +11,9 @@ runs are not counted.
 Skipped: redirect pages (the visit counts on the page they lead to), pages
 with no </head>, the apps' own build files, which nobody visits.
 
+To leave your own visits out, open mco.dev/?ignore-me once in each browser
+(mco.dev/?count-me undoes it).
+
 Plain Python with no packages, as it runs in Netlify's build.
 """
 import os
@@ -18,6 +21,18 @@ import re
 import sys
 
 SNIPPET = b"""<!-- Privacy-friendly analytics by Plausible -->
+<script>
+  // Opening any page with ?ignore-me stops counting visits from this browser;
+  // ?count-me starts again. This comes first, so that visit isn't counted either.
+  (function () {
+    var q = new URLSearchParams(location.search), off = q.has('ignore-me');
+    if (!off && !q.has('count-me')) return;
+    var say = off ? 'Visits from this browser are no longer counted.' : 'Visits from this browser are counted again.';
+    try { off ? localStorage.setItem('plausible_ignore', 'true') : localStorage.removeItem('plausible_ignore'); }
+    catch (e) { say = 'This browser would not save the setting.'; }
+    addEventListener('load', function () { alert(say); });
+  })();
+</script>
 <script async src="https://plausible.io/js/pa-_sqX1vYix_AoC2uMWGrrf.js"></script>
 <script>
   window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
