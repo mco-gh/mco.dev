@@ -29,6 +29,6 @@ Other things I'm interested in:
 * great books, music, theater, and films (especially documentaries)
 
 <br>
-<img height="300px" style="margin:10px" src="/img/talks.jpg">
+<img style="margin:10px; width:auto; height:auto; max-width:calc(100% - 20px); max-height:300px" src="/img/talks.jpg">
 <br>
 
