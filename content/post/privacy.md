@@ -7,7 +7,7 @@ showMeta = false
 showActions = false
 +++
 
-This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 20 December 2026.*
+This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 21 December 2026.*
 
 <!--more-->
 
@@ -68,7 +68,7 @@ In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anth
 
 * <span id="aipac"></span>**AIPAC Money in Congress** loads photos of members of Congress from GitHub.
 * <span id="analyze"></span>**Analyze** runs its chess engine in your browser. If you give it a Lichess link, it fetches that game from Lichess. If you ask it to read a picture of a board, the picture goes to [Anthropic](https://www.anthropic.com/legal/privacy).
-* <span id="bookshelf"></span>**Bookshelf** sends your photo to [Anthropic](https://www.anthropic.com/legal/privacy) to read the spines. It looks up the titles and covers of books at [Open Library](https://openlibrary.org/).
+* <span id="bookshelf"></span>**Bookshelf** sends your photo to [Anthropic](https://www.anthropic.com/legal/privacy) to read the spines. It looks up the titles and covers of books at [Open Library](https://openlibrary.org/). If you share a link to a shelf, Bookshelf saves a copy, photo included, in your own [Google Drive](https://policies.google.com/privacy), where anyone with the link can see it. It asks Google only for access to the files it makes itself, uses that only to save, update and delete your shared shelves, and never sends me anything from your Drive. Choosing “Stop sharing” deletes the copy. Opening someone's shared shelf loads it from Google.
 * <span id="memex"></span>**Memex** saves your articles to your own private GitHub repository. It has its own [privacy policy](https://mco.dev/memex/privacy.html), which also covers the browser extension.
 * <span id="modelage"></span>**Modelage** sends your pictures and instructions to [OpenAI](https://openai.com/policies/privacy-policy/) or [Google](https://policies.google.com/privacy), whichever you choose.
 * <span id="playlist"></span>**Playlist** reads your listening history in your browser and never uploads it. When you make a playlist, its name and songs go to [Spotify](https://www.spotify.com/legal/privacy-policy/).
@@ -78,7 +78,7 @@ In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anth
 
 #### Your keys and sign-ins {#keys}
 
-Some apps ask for your own API key or a Spotify sign-in. These are kept in your browser and sent only to the service they belong to, never to me.
+Some apps ask for your own API key, or a Spotify or Google sign-in. These are kept in your browser and sent only to the service they belong to, never to me.
 
 ### Questions and changes {#questions}
 
