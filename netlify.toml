@@ -65,6 +65,19 @@ to = "/four/"
 status = 301
 force = true
 
+# Vowels was renamed Accent.
+[[redirects]]
+from = "/vowels/*"
+to = "/accent/:splat"
+status = 301
+force = true   # old files can linger in the deploy and would otherwise win
+
+[[redirects]]
+from = "/vowels"
+to = "/accent/"
+status = 301
+force = true
+
 # MM was renamed Code.
 [[redirects]]
 from = "/mm/*"
