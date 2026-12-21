@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Vowels — a live map of your English vowels (prototype)</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./" translate="no">Vowels</a> <span class="badge">Prototype</span>
+    <p class="credit">Made with ❤️ by <a href="https://mco.dev/about">Marc</a> · <a href="https://mco.dev/apps/">All apps</a></p>
+  </header>
+
+  <main>
+    <section id="start" class="card">
+      <h1>See where your vowels land</h1>
+      <p>Say a word and watch your voice move across a map of American English vowels. The aim is to be easily understood, not to erase your accent.</p>
+      <p><button id="go" class="primary" type="button">Turn on the microphone</button></p>
+      <p class="quiet">Your voice is measured on this device. It is never recorded, saved or sent anywhere. A quiet room and a relaxed, low voice work best.</p>
+    </section>
+
+    <section id="fit" class="card" hidden>
+      <p class="step" id="fit-step"></p>
+      <h1 id="fit-title" tabindex="-1"></h1>
+      <p id="fit-help"></p>
+      <progress id="fit-bar" max="1" value="0" aria-label="Sound collected"></progress>
+      <p id="fit-note" role="status"></p>
+    </section>
+
+    <section id="practice" hidden>
+      <div class="map-wrap">
+        <svg id="map" viewBox="0 0 640 460" role="img" aria-label="Vowel map. Up means the tongue is high, left means it is forward."></svg>
+      </div>
+      <div class="side">
+        <div class="card">
+          <p class="step" id="mode">Practice</p>
+          <h1 id="word" tabindex="-1"></h1>
+          <p id="hint"></p>
+          <p id="verdict" class="verdict" role="status"></p>
+          <p class="row">
+            <button id="listen" type="button">Hear it at your pitch</button>
+            <button id="skip" type="button" hidden>Skip</button>
+          </p>
+          <p class="quiet" id="readout"></p>
+        </div>
+        <fieldset id="words" class="words"><legend>Pick a vowel</legend></fieldset>
+        <p class="row">
+          <button id="check" type="button">Test the app on me</button>
+          <button id="refit" type="button">Refit to my voice</button>
+        </p>
+      </div>
+      <div id="report" class="card" hidden>
+        <h2 tabindex="-1">How it did</h2>
+        <p id="summary"></p>
+        <div class="scroll"><table><thead><tr><th scope="col">Word</th><th scope="col">Try 1</th><th scope="col">Try 2</th><th scope="col">Difference between tries</th></tr></thead><tbody id="rows"></tbody></table></div>
+        <p><button id="copy" type="button">Copy the measurements</button> <span id="copied" role="status"></span></p>
+      </div>
+    </section>
+
+    <section id="demo" class="card" hidden>
+      <h2>Demo voice</h2>
+      <p class="quiet">No microphone in this mode. Each button feeds the app a silent, synthetic voice saying that word.</p>
+      <p class="row" id="demo-words"></p>
+    </section>
+    <p id="error" class="error" role="alert"></p>
+  </main>
+  <footer>© 2026 Marc Cohen</footer>
+</body>
+</html>
