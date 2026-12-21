@@ -26,7 +26,7 @@
   <head>
     {{ partial "head_start.html" . }}
     {{ partial "meta.html" . }}
-    <title>{{ with .Title }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}</title>
+    <title>{{ if and .IsHome .Site.Params.subtitle }}{{ .Site.Params.subtitle }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}{{ end }}</title>
 
     <link rel="icon" href="{{ with .Site.Params.favicon }}{{ . }}?v=5{{ else }}/favicon.png{{ end }}">
     {{ with .OutputFormats.Get "RSS" }}
