@@ -91,3 +91,6 @@
 [submodule "static/progress"]
 	path = static/progress
 	url = https://github.com/mco-gh/progress.git
+[submodule "static/mcd"]
+	path = static/mcd
+	url = https://github.com/mco-gh/mcd.git

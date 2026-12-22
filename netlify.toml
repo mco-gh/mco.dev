@@ -182,6 +182,11 @@ for = "/migal/*"
   X-Robots-Tag = "noindex"
 
 [[headers]]
+for = "/mcd/*"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+
+[[headers]]
 for = "/lmt/*"
   [headers.values]
   X-Robots-Tag = "noindex"
