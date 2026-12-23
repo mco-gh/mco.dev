@@ -40,5 +40,5 @@
 #sidebar ul.sidebar-buttons.sidebar-banner { margin-top: 35px; }
 
 /* Sidebar background: the logo's teal "m" fading into the record's navy, instead of letting the
-   teal cover photo (img/cover.jpg) show through the see-through sidebar. */
+   page show through the see-through sidebar. */
 #sidebar { background: linear-gradient(180deg, #1F7F9A 0%, #2A3F8C 55%, #211C4A 100%); }
