@@ -15,9 +15,17 @@ This file is also read by sessions opened in an app's folder.
 This matters because a folder's hooks and settings apply to every session opened there. For
 example, sessions opened in `static/words` run the Words tests.
 
-When Marc's first message in a session clearly belongs in a different folder, say so in one
-sentence and offer to start a session there, before changing any files. If he says yes, start it with
-that folder as its working directory. Don't bring it up for quick questions, or more than once.
+On Marc's first message in a session, compare the work with the folder the session was opened in:
+
+- **General work in an app's folder, or work on one app in `mco.dev` or another app's folder:** start
+  the reply by saying so in one sentence, naming the right folder, and offer to start a session there.
+  This includes questions that have nothing to do with the site. If it's a question, answer it as
+  well. If it means changing files, wait for his answer first.
+- **The right folder, or it isn't clear:** say nothing about folders. General work in `mco.dev` is
+  always in the right folder.
+
+If he says yes, start the session with that folder as its working directory. If he'd rather stay,
+carry on. Raise it once per session at most, and never in a session that another session started.
 
 ## Working across repos
 
