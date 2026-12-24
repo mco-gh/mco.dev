@@ -94,3 +94,6 @@
 [submodule "static/mcd"]
 	path = static/mcd
 	url = https://github.com/mco-gh/mcd.git
+[submodule "static/jingle"]
+	path = static/jingle
+	url = https://github.com/mco-gh/jingle.git
