@@ -12,4 +12,14 @@ if [ "${NETLIFY:-}" != "true" ] || [ -n "${NETLIFY_LOCAL:-}" ]; then
   echo "clean-removed-apps: not on Netlify, nothing done"
   exit 0
 fi
-git clean -ffdx static
+report=$(mktemp)
+{
+  echo "public/ before build: $([ -d public ] && echo yes || echo no), public/jingle: $([ -d public/jingle ] && echo yes || echo no)"
+  echo "static/jingle: $([ -d static/jingle ] && echo yes || echo no)"
+  echo "public/img/apps/lag.jpg: $([ -f public/img/apps/lag.jpg ] && echo yes || echo no)"
+  echo "commit $(git rev-parse --short HEAD)"
+  git status --short static | head -20
+  echo "clean:"
+  git clean -ffdx static 2>&1 | head -40
+} > "$report" 2>&1 || true
+cp "$report" static/build-report.txt
