@@ -61,7 +61,7 @@ NO_LINKS = b" outboundLinks: false, fileDownloads: false,"
 MARKER = b"plausible.io/js/"
 SKIP_DIRS = {"build", "dist", "store-assets", "node_modules", ".git"}
 # Sites made for other people, whose visits aren't counted.
-NOT_COUNTED = {"djam", "jingle", "lmt", "mcd", "migal"}
+NOT_COUNTED = {"djam", "lmt", "mcd", "migal"}
 HEAD_END = re.compile(rb"</head\s*>", re.I)
 REFRESH = re.compile(rb"<meta[^>]+http-equiv=[\"']?refresh", re.I)
 
