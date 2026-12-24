@@ -153,6 +153,13 @@ to = "/delay/"
 status = 301
 force = true
 
+# Jingle was removed.
+[[redirects]]
+from = "/jingle/*"
+to = "/404.html"
+status = 404
+force = true   # old files can linger in the deploy and would otherwise win
+
 # Talk is switched off for now. To bring it back, delete these two rules and
 # add it to content/post/privacy.md (it uses Google's Gemini), and
 # unhide its card in content/post/apps.md and layouts/shortcodes/apps-carousel.html.
