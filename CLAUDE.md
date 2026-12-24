@@ -15,17 +15,27 @@ This file is also read by sessions opened in an app's folder.
 This matters because a folder's hooks and settings apply to every session opened there. For
 example, sessions opened in `static/words` run the Words tests.
 
-On Marc's first message in a session, compare the work with the folder the session was opened in:
+On Marc's first message in a session, before anything else, compare the work with the folder the
+session was opened in:
 
-- **General work in an app's folder, or work on one app in `mco.dev` or another app's folder:** start
-  the reply by saying so in one sentence, naming the right folder, and offer to start a session there.
-  This includes questions that have nothing to do with the site. If it's a question, answer it as
-  well. If it means changing files, wait for his answer first.
+- **General work in an app's folder, or work on one app in `mco.dev` or another app's folder:** don't
+  start on it. Make no tool calls (no task list either). Reply only with one sentence naming the
+  right folder and a question, then end the turn and wait for his answer. This goes for questions
+  too, even quick ones and ones that have nothing to do with the site.
+  For example, "Tell me about the chess app" in `static/words` gets only: "This session is in the
+  Words folder; Chess work belongs in `static/chess`. Move this session there, or carry on here?"
 - **The right folder, or it isn't clear:** say nothing about folders. General work in `mco.dev` is
   always in the right folder.
 
-If he says yes, start the session with that folder as its working directory. If he'd rather stay,
-carry on. Raise it once per session at most, and never in a session that another session started.
+If he wants the other folder, move this session there; don't start a new one. Use the desktop app's
+`change_directory` tool (`mcp__ccd_directory__change_directory`, loaded with ToolSearch) with the
+folder's absolute path. Then do his original request in the same turn, so he doesn't have to retype
+it. The move only takes effect when the turn ends, so until then use absolute paths, and read and
+follow the new folder's own CLAUDE.md, if it has one, before changing anything there. If the tool
+is missing or the move fails, tell him and ask before doing anything else.
+
+If he'd rather stay, do the request here. Raise it once per session at most, and never in a session
+that another session started.
 
 ## Working across repos
 
