@@ -1,10 +1,11 @@
 [build]
 publish = "public"
+# clean-removed-apps.sh deletes what removed apps leave in Netlify's checkout.
 # check-links.py fails the deploy if a short link (data/links.yaml)
 # clashes with a page or is malformed.
 # add-analytics.py puts the Plausible script on every page, apps included.
 # Previews and branch deploys have their own commands below, without it.
-command = "hugo && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
 
 [context.production.environment]
 HUGO_VERSION = "0.69.2"
@@ -13,13 +14,13 @@ HUGO_ENABLEGITINFO = "true"
 PYTHON_VERSION = "3.8"
 
 [context.deploy-preview]
-command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
 
 [context.deploy-preview.environment]
 HUGO_VERSION = "0.69.2"
 
 [context.branch-deploy]
-command = "hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
 
 [context.branch-deploy.environment]
 HUGO_VERSION = "0.56.3"
