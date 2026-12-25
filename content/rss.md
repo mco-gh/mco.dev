@@ -28,7 +28,7 @@ The feed has the full text of the 30 latest posts. If you [open it in a browser]
 /* The theme sets 1rem = 10px. */
 .rss-box { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; margin: 2.4rem 0 0; padding: 1.6rem 2rem; border-radius: 14px; background: #eaf4f7; }
 .post .rss-box code { flex: 1 1 auto; padding: 0; border: 0; background: none; color: #2f3a44; font-size: 1.7rem; overflow-wrap: anywhere; user-select: all; }
-.rss-box button { min-height: 4.4rem; padding: 0 2.2rem; border: 0; border-radius: 999px; background: #1a7089; color: #fff; font: 700 1.5rem "Bricolage Grotesque", sans-serif; cursor: pointer; }
+.rss-box button { min-height: 4.4rem; padding: 0 2.2rem; border: 0; border-radius: 999px; background: #1a7089; color: #fff; font: 700 1.5rem "Open Sans", sans-serif; cursor: pointer; }
 .rss-box button[hidden] { display: none; }
 .rss-box button:hover { background: #2a3f8c; }
 .rss-box button:focus-visible { outline: 3px solid #349ef3; outline-offset: 2px; }

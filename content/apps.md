@@ -25,7 +25,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 @media (min-width: 1024px) { .app-grid { inline-size: min(calc(100vw - 180px - 4rem), 120rem); } }
 /* Category jump links above the grid, as pill buttons. */
 .app-cats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2.4rem 0 0; scroll-margin-top: 8rem; }
-.app-cats button { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 1.8rem; border: 2px solid #349ef3; border-radius: 999px; background: #fff; color: #349ef3; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.5rem; font-weight: 700; cursor: pointer; transition: background-color .15s, color .15s; }
+.app-cats button { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 1.8rem; border: 2px solid #349ef3; border-radius: 999px; background: #fff; color: #349ef3; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; cursor: pointer; transition: background-color .15s, color .15s; }
 .app-cats button:hover { background: #eef6fe; color: #1f86d8; }
 .app-cats button[aria-pressed="true"] { background: #349ef3; color: #fff; }
 .app-cat-count { padding: .1rem .8rem; border-radius: 999px; background: #eef6fe; color: #349ef3; font-size: 1.2rem; }
@@ -34,7 +34,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 .app-grid .app-card[hidden] { display: none; }
 /* Each card's tags, as small chips; clicking one filters to that tag. */
 .post .post-content .app-card .app-card-body > p.app-tags { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.6rem; }
-.app-tags button { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem 1rem; border: 0; border-radius: 999px; background: #eef6fe; color: #1f86d8; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.6; cursor: pointer; }
+.app-tags button { display: inline-flex; align-items: center; gap: .4rem; padding: .3rem 1rem; border: 0; border-radius: 999px; background: #eef6fe; color: #1f86d8; font-family: "Open Sans", sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.6; cursor: pointer; }
 .app-tags button:hover { background: #dcecfc; }
 /* Each card is a column, so the buttons line up along the bottom of every card in a row. */
 .app-card { display: flex; flex-direction: column; margin: 0; border: 1px solid #e3e7ea; border-radius: 18px; background: #fff; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.06), 0 1px 3px rgba(0,0,0,.04); }
@@ -48,11 +48,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 .post .post-content .app-card h3 img.app-icon { display: block; flex: none; width: 3.2rem; height: 3.2rem; margin: 0; border: 0; box-shadow: none; }
 /* Scoped under .post .post-content to outrank the theme's paragraph spacing. */
 .post .post-content .app-card .app-card-body > p { margin: 0 0 2rem; }
-.post .post-content .app-card .app-card-body > p.app-tagline { margin: .4rem 0 1.6rem; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.7rem; font-weight: 600; letter-spacing: -.01em; color: #909ba2; line-height: 1.5; }
+.post .post-content .app-card .app-card-body > p.app-tagline { margin: .4rem 0 1.6rem; font-family: "Open Sans", sans-serif; font-size: 1.7rem; font-weight: 600; letter-spacing: -.01em; color: #909ba2; line-height: 1.5; }
 .app-tech { margin: 0 0 2.4rem; padding: 1.4rem 1.8rem; border-left: 4px solid #349ef3; border-radius: 8px; background: #f4f8fb; font-size: 1.4rem; line-height: 1.75; }
 .app-tech strong { color: #4a4a4a; }
 .app-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: auto; padding-top: 2.4rem; border-top: 1px solid #e3e7ea; }
-.app-card a.app-btn, .app-card a.app-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 2rem; border: 2px solid #349ef3; border-radius: 8px; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.5rem; font-weight: 700; line-height: 1; text-decoration: none; transition: background-color .15s, color .15s; }
+.app-card a.app-btn, .app-card a.app-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 0 2rem; border: 2px solid #349ef3; border-radius: 8px; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; line-height: 1; text-decoration: none; transition: background-color .15s, color .15s; }
 .app-card a.app-btn-primary, .app-card a.app-btn-primary:visited { background: #349ef3; color: #fff; }
 .app-card a.app-btn-primary:hover { background: #1f86d8; border-color: #1f86d8; color: #fff; text-decoration: none; }
 .app-card a.app-btn-secondary, .app-card a.app-btn-secondary:visited { background: #fff; color: #349ef3; }

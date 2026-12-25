@@ -10,7 +10,7 @@ html:not(.lost-ready) .lost-js { display: none; }
 @media (min-width: 768px) { .lost-swipe { display: none; } }
 
 /* The sign */
-.lost-sign text { font-family: "Bricolage Grotesque", Arial, sans-serif; text-anchor: middle; }
+.lost-sign text { font-family: "Open Sans", Arial, sans-serif; text-anchor: middle; }
 .lost-big { font-size: 235px; font-weight: 700; letter-spacing: 6px; fill: url(#lost-cream);
   filter: drop-shadow(3px 4px 0 #c9781c) drop-shadow(0 0 12px rgba(255, 170, 60, .75)); }
 .lost-small { font-size: 31px; font-weight: 700; letter-spacing: .5px; fill: #f3cf94; }

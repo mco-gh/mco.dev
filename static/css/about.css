@@ -1,7 +1,7 @@
 /* The About page (layouts/_default/about.html). The theme sets 1rem = 10px.
    Same colors as the Archives page and the sidebar: teal fading into navy. */
 .abt { --teal: #1a7089; --navy: #2a3f8c; --tint: #eaf4f7; --line: #e3e9ee; --soft: #5b6873;
-  max-width: 92rem; margin: 0 auto; padding: 4rem 2.4rem 8rem; color: #2f3a44; font: 1.6rem/1.65 "Bricolage Grotesque", sans-serif; }
+  max-width: 92rem; margin: 0 auto; padding: 4rem 2.4rem 8rem; color: #2f3a44; font: 1.6rem/1.65 "Open Sans", sans-serif; }
 .abt :is(h1, h2, p, ul, li) { margin: 0; padding: 0; }
 .abt ul { list-style: none; }
 .abt img { display: block; height: auto; }
