@@ -11,7 +11,7 @@
 # use grunt task `build` to synchronize assets
 
 baseURL = "https://mco.dev/"
-languageCode = "en-us"
+locale = "en-us"
 defaultContentLanguage = "en-us"
 title = "mco.dev"
 theme = "tranquilpeak"
@@ -20,7 +20,6 @@ theme = "tranquilpeak"
 # Hugo also copies them to /proto/fb/, as proto/ is inside apps/; netlify.toml deletes that copy.
 staticDir = ["static", "apps", "apps/proto"]
 #googleAnalytics = "G-YN0ZXJRY95"
-paginate = 30
 canonifyurls = true
 # Show tag names as the posts write them ("Reina del Cid", not "Reina Del Cid").
 titleCaseStyle = "firstupper"
@@ -37,8 +36,7 @@ titleCaseStyle = "firstupper"
   target = "assets/img"
 
 # Short links (data/links.yaml) become public/_redirects, made from
-# layouts/index.redirects alongside the home page. This recipe also works in
-# Hugo 0.69, which Netlify builds the site with.
+# layouts/index.redirects alongside the home page.
 [mediaTypes."text/netlify"]
   delimiter = ""
 
@@ -57,6 +55,9 @@ titleCaseStyle = "firstupper"
 
 [outputs]
   home = ["HTML", "RSS", "REDIRECTS", "SEARCH"]
+
+[pagination]
+  pagerSize = 30
 
 [permalinks]
   post = "/:title/"
@@ -130,7 +131,7 @@ titleCaseStyle = "firstupper"
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-rss\"></i>"
   url = "/index.xml"
 
-[author]
+[params.author]
   picture = "/img/talks.jpg"
 
 [params]

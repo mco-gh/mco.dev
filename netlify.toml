@@ -9,7 +9,7 @@ publish = "public"
 command = "bash scripts/clean-removed-apps.sh && hugo && rm -rf public/proto && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
 
 [context.production.environment]
-HUGO_VERSION = "0.133.1"
+HUGO_VERSION = "0.173.1"
 HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
 PYTHON_VERSION = "3.8"
@@ -18,13 +18,13 @@ PYTHON_VERSION = "3.8"
 command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm -rf public/proto && python3 scripts/check-links.py public"
 
 [context.deploy-preview.environment]
-HUGO_VERSION = "0.133.1"
+HUGO_VERSION = "0.173.1"
 
 [context.branch-deploy]
 command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm -rf public/proto && python3 scripts/check-links.py public"
 
 [context.branch-deploy.environment]
-HUGO_VERSION = "0.133.1"
+HUGO_VERSION = "0.173.1"
 
 
 # The course page moved from /build-an-app to /build (Stripe's sold-out

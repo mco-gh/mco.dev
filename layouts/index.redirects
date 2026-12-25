@@ -3,6 +3,6 @@
 # Generated from data/links.yaml by layouts/index.redirects: edit those, not this file.
 
 # Short links. Not forced: a real page at the same address wins.
-{{- range sort .Site.Data.links "key" }}
+{{- range sort hugo.Data.links "key" }}
 /{{ .key }}  {{ .url }}  301
 {{- end }}

@@ -12,7 +12,7 @@
             <img src="/img/marc.jpg" width="480" height="471" fetchpriority="high" alt="Marc Cohen, smiling">
             <div>
               <h1>{{ .Title }}</h1>
-              {{ .Params.summary | markdownify }}
+              {{ .RawSummary | markdownify }}
             </div>
           </header>
           {{ .Content }}

@@ -9,8 +9,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 
 # Published at /build but unlisted: kept out of the home page, tag and
 # archive lists, the RSS feed and the sitemap. Only people with the link find it.
-# "_build" (not "build"): Netlify builds the site with Hugo 0.69, which only knows this name.
-[_build]
+[build]
   list = "never"
 
 # Upcoming offerings, listed by the "Upcoming dates" button in the banner.

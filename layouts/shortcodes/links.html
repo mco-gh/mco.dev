@@ -1,7 +1,7 @@
 {{- /* The short links in data/links.yaml: a table for everyone, plus the editor
        (static/js/links-editor.js), which only works with a GitHub token.
        Styles live with the page (content/links.md). */ -}}
-{{- $n := len .Site.Data.links }}
+{{- $n := len hugo.Data.links }}
 <div id="links-bar" class="lk-bar">
   <span id="links-count">{{ $n }} link{{ if ne $n 1 }}s{{ end }}</span>
   <button id="links-edit" type="button" class="lk-edit-btn">Edit links</button>
@@ -10,7 +10,7 @@
 <table class="lk-table">
   <thead><tr><th>Link</th><th>Goes to</th></tr></thead>
   <tbody>
-  {{- range sort .Site.Data.links "key" }}
+  {{- range sort hugo.Data.links "key" }}
     <tr data-key="{{ .key }}" data-url="{{ .url }}" data-desc="{{ .desc }}">
       <td><a href="/{{ .key }}">mco.dev/<b>{{ .key }}</b></a></td>
       <td>{{ .desc }}</td>

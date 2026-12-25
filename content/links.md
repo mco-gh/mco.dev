@@ -7,8 +7,7 @@ showActions = false
 
 # Published at /links but unlisted: kept out of the home page, tag and archive
 # lists, the RSS feed and the sitemap.
-# "_build" (not "build"): Netlify builds the site with Hugo 0.69, which only knows this name.
-[_build]
+[build]
   list = "never"
 +++
 
