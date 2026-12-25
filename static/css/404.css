@@ -13,9 +13,10 @@ html:not(.lost-ready) .lost-js { display: none; }
 .lost-sign text { font-family: "Open Sans", Arial, sans-serif; text-anchor: middle; }
 .lost-big { font-size: 235px; font-weight: 700; letter-spacing: 6px; fill: url(#lost-cream);
   filter: drop-shadow(3px 4px 0 #c9781c) drop-shadow(0 0 12px rgba(255, 170, 60, .75)); }
-.lost-small { font-size: 35px; font-weight: 700; letter-spacing: 1px; fill: #f3cf94; }
+.lost-small { font-size: 31px; font-weight: 700; letter-spacing: .5px; fill: #f3cf94; }
 .lost-burnt { fill: #8d7a5c; text-decoration: line-through; }
 .lost-found .lost-big { font-size: 165px; letter-spacing: 0; }
+.lost-found .lost-small { font-size: 35px; letter-spacing: 1px; }
 
 /* Drawings that appear when you touch something */
 .lost-platter, .lost-terminal, .lost-steam, .lost-night { opacity: 0; transition: opacity .5s; }

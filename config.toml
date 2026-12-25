@@ -144,7 +144,7 @@ canonifyurls = true
 
   # Browser tab title of the home page. Browsers show the domain under the
   # title when you hover on a tab, so a title of "mco.dev" appeared twice.
-  subtitle = "Tech, music, books, films, ideas"
+  subtitle = "Tech, music, films, puzzles, politics"
 
   # Customization
   # Define the behavior of the sidebar
