@@ -1,6 +1,6 @@
 {{- /* The short links in data/links.yaml: a table for everyone, plus the editor
        (static/js/links-editor.js), which only works with a GitHub token.
-       Styles live with the page (content/post/links.md). */ -}}
+       Styles live with the page (content/links.md). */ -}}
 {{- $n := len .Site.Data.links }}
 <div id="links-bar" class="lk-bar">
   <span id="links-count">{{ $n }} link{{ if ne $n 1 }}s{{ end }}</span>

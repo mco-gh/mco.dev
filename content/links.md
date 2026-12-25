@@ -32,7 +32,7 @@ Short, easy-to-remember addresses for my talks, labs, notebooks and courses.
 .lk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 /* The editor widens past the theme's 750px post column, up to 1200px, centred on it,
-   the way the Apps grid does (content/post/apps.md). */
+   the way the Apps grid does (content/apps.md). */
 @media (min-width: 800px) { .lk-editor { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
 @media (min-width: 800px) and (max-width: 1023px) { .lk-editor { inline-size: min(calc(100vw - 75px - 4rem), 120rem); } }
 @media (min-width: 1024px) { .lk-editor { inline-size: min(calc(100vw - 180px - 4rem), 120rem); } }

@@ -23,6 +23,12 @@ staticDir = ["static", "apps", "apps/proto"]
 paginate = 30
 canonifyurls = true
 
+# The posts and pages are directly in content/, but Hugo treats them as if they were in
+# content/post/: the templates list pages of type "post", which Hugo takes from that folder.
+[[module.mounts]]
+  source = "content"
+  target = "content/post"
+
 # Short links (data/links.yaml) become public/_redirects, made from
 # layouts/index.redirects alongside the home page. This recipe also works in
 # Hugo 0.69, which Netlify builds the site with.
