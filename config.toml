@@ -56,6 +56,10 @@ titleCaseStyle = "firstupper"
 [outputs]
   home = ["HTML", "RSS", "REDIRECTS", "SEARCH"]
 
+# How many of the latest posts the RSS feed (/index.xml) holds.
+[services.rss]
+  limit = 30
+
 [pagination]
   pagerSize = 30
 
@@ -129,7 +133,7 @@ titleCaseStyle = "firstupper"
   identifier = "rss"
   name = "RSS"
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-rss\"></i>"
-  url = "/index.xml"
+  url = "/rss"
 
 [params.author]
   picture = "/img/talks.jpg"
