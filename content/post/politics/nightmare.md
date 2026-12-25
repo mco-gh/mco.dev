@@ -1,7 +1,7 @@
 +++
 categories = ["Politics"]
 tags = ["Trump", "US Politics", "QAnon", "Conspiracy Theories"]
-title= "Make America Hate Again"
+title = "Waking Up from a Nightmare"
 date = "2020-10-20"
 coverImage = "/img/qanon.png"
 draft = false

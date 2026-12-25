@@ -3,6 +3,7 @@ categories = ["Education"]
 tags = ["Medicine", "Hospitals", "Statistics"]
 title = "Why July is a Bad Time to Get Sick"
 date = "2010-07-08"
+draft = true
 thumbnailImage = "/img/july.png"
 +++
 I love a good puzzle. Tonight my wife told me something amazing: July is the worst month in which to undergo a medical procedure because the risk of a mistake is higher in July than in any other month of the year.
