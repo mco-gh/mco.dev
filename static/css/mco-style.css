@@ -46,3 +46,6 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 /* Sidebar background: the logo's teal "m" fading into the record's navy, instead of letting the
    page show through the see-through sidebar. */
 #sidebar { background: linear-gradient(180deg, #1F7F9A 0%, #2A3F8C 55%, #211C4A 100%); }
+
+/* How many posts have a tag, in the tag buttons at the end of a post. */
+.tag-count { margin-left: .3rem; color: #5b6873; }

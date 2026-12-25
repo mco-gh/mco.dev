@@ -1,16 +1,17 @@
 {{- /* Only tags that another post also has: the page for a one-off tag would lead straight back here.
-       One-off tags still count in the Archives search. */ -}}
+       One-off tags still count in the Archives search. Each tag shows how many posts have it. */ -}}
 {{- $shared := slice -}}
 {{- range .Params.tags -}}
-  {{- if gt (len (where $.Site.RegularPages "Params.tags" "intersect" (slice .))) 1 -}}
-    {{- $shared = $shared | append . -}}
+  {{- $count := len (where $.Site.RegularPages "Params.tags" "intersect" (slice .)) -}}
+  {{- if gt $count 1 -}}
+    {{- $shared = $shared | append (dict "name" . "count" $count) -}}
   {{- end -}}
 {{- end -}}
 {{- with $shared }}
 <div class="post-footer-tags">
   <span class="text-color-light text-small">{{ i18n "post.tagged_in" }}</span><br/>
   {{ range . }}
-  <a class="tag tag--primary tag--small" href="{{ $.Site.LanguagePrefix }}/tags/{{ . | urlize }}/">{{ . }}</a>
+  <a class="tag tag--primary tag--small" href="{{ $.Site.LanguagePrefix }}/tags/{{ .name | urlize }}/" title="{{ .count }} posts tagged {{ .name }}">{{ .name }} <span class="tag-count">{{ .count }}</span></a>
   {{ end }}
 </div>
 {{- end }}
