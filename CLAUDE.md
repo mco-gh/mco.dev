@@ -1,7 +1,7 @@
 # mco.dev
 
 A Hugo blog plus a set of web apps. Each app is its own repo (mco-gh/<app>), mounted as a git
-submodule at `apps/<app>` and served at mco.dev/<app>/. Prototypes (fb, mcd, modelage, mpsg, sheet, talk)
+submodule at `apps/<app>` and served at mco.dev/<app>/. Prototypes (fb, mcd, modelage, mpsg, sheet, snippet, talk)
 are in `apps/proto/<app>` instead: same addresses, a "Prototype" tag beside the app's name, and no card on
 the Apps page or in the carousel. `apps/proto` also holds three sites made for other people (djam, lmt, migal);
 they are plain folders in this repo, not submodules, and have no tests. Below, `apps/<app>` means either place. Pushing `master` deploys the site.

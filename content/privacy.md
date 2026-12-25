@@ -7,7 +7,7 @@ showMeta = false
 showActions = false
 +++
 
-This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 21 December 2026.*
+This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 25 December 2026.*
 
 <!--more-->
 
@@ -73,6 +73,7 @@ In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anth
 * <span id="modelage"></span>**Modelage** sends your pictures and instructions to [OpenAI](https://openai.com/policies/privacy-policy/) or [Google](https://policies.google.com/privacy), whichever you choose.
 * <span id="playlist"></span>**Playlist** reads your listening history in your browser and never uploads it. When you make a playlist, its name and songs go to [Spotify](https://www.spotify.com/legal/privacy-policy/).
 * <span id="sheet"></span>**Sheet** sends your searches to the Internet Archive and, by way of mco.dev, to IMSLP and the Mutopia Project.
+* <span id="snippet"></span>**Snippet** plays songs in YouTube’s own player, so [Google](https://policies.google.com/privacy) can see which ones you play, may set cookies and may show ads. The genres you add stay in your browser.
 * <span id="starweight"></span>**Starweight** is a browser extension that collects nothing. It has its own [privacy policy](https://mco.dev/starweight/privacy.html).
 * <span id="turntable"></span>**Turntable** plays music through [Spotify](https://www.spotify.com/legal/privacy-policy/). It looks up lyrics at LRCLIB, and record labels at MusicBrainz and the Cover Art Archive.
 
