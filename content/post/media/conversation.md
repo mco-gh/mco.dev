@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Short Films", "Documentaries", "Snowboarding", "Diversity"]
 title= "A Conversation"
 date = "2021-09-19"

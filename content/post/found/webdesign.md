@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Web Design", "Design", "Tutorials"]
 title= "Web Design in 4 Minutes"
 date = "2021-01-10"

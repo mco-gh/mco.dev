@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Movie Reviews", "Documentaries", "Electric Cars", "Environment", "California"]
 title = "Who Killed the Electric Car?"
 date = "2009-12-28"

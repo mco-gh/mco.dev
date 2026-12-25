@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["Wikipedia", "Big Data", "Data Engineering", "BigQuery", "Google Cloud", "SQL", "Tutorials"]
 title = "Processing 10TB of Wikipedia Page Views - Part 1"
 subtitle = "Data Engineering"

@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Tech"]
 tags = ["Attention", "Social Media", "Smartphones", "Digital Minimalism", "Books"]
 title = "Your attention was stolen. What are you going to do about it?"
 date = "2022-02-12"

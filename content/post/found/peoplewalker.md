@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Walking", "Social Connection", "Mental Health", "Health"]
 title = "The People Walker"
 date = "2020-10-30"

@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Exponential Growth", "Money"]
 date = "2011-03-13"
 title = "Penny For Your Thoughts"

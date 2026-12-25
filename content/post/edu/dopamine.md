@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Life"]
 tags = ["Motivation", "Productivity", "Inventions", "Focus"]
 title = "Dopamine Box"
 date = "2020-10-08"

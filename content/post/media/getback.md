@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Beatles", "John Lennon", "Paul McCartney", "George Harrison", "Documentaries", "Music History"]
 title= "Six Things I learned from The Beatles: Get Back"
 date = "2021-11-28"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["South Pole", "Travel"]
 title= "Dumbest PPE Ever"
 date = "2021-01-24"

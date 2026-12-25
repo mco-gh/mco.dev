@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Family", "Photography", "Personal"]
 title= "Cousins Reenact Photo After 20 Years"
 date = "2020-08-10"

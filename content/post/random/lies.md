@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Misinformation", "Social Media", "Twitter", "Psychology", "Quotations"]
 title = "Fast Lie, Slow Truth"
 date = "2020-06-14"

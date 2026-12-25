@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Words", "Language", "English", "Wikipedia"]
 title= "I Feel Gruntled Today"
 date = "2020-09-08"

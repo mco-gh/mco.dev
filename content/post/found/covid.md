@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Hospitals", "Medicine", "Animation", "Short Films"]
 title= "ER Diary"
 date = "2020-12-01"

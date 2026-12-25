@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Life"]
 tags = ["Project Management", "Teamwork", "Google", "Software Engineering", "Careers"]
 title = "Effective Projects - Lessons Learned"
 date = "2022-04-16"

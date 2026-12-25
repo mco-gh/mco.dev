@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Mothers", "Grief", "Mental Illness", "Personal"]
 title = "Another brick in the wall"
 date = "2022-05-14"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Food", "Cooking", "Italy", "Family"]
 title = "Secret Sauce"
 date = "2020-11-21"

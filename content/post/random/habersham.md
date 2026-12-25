@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Books and Language"]
 tags = ["Short Stories", "Addiction", "Alcohol", "Covid-19"]
 title = "Drowning Out a Pandemic with Alcohol"
 date = "2022-07-10"

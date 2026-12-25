@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Bob Dylan", "Live Music", "Music"]
 title = "A Concert for One"
 date = "2026-10-10"

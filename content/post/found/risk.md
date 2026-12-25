@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Risk", "Humor", "Comics", "Data Visualization"]
 title = "Covid vs. non-Covid Risk"
 date = "2020-10-02"

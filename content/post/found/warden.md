@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Death Penalty", "Prisons", "Criminal Justice", "Interviews"]
 title= "Warden/Executioner Interview"
 date = "2020-07-22"

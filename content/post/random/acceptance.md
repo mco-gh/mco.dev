@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Relationships", "Communication", "Religion", "Personal"]
 title = "On Accepting Differences"
 date = "2025-01-12"

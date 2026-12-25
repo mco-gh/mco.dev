@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 image = "birthday.jpg"
 tags = ["Math Puzzles", "Probability", "Birthdays"]
 date = "2017-04-29"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Books and Language"]
 tags = ["Book Reviews", "Books", "Startups", "Silicon Valley", "Aging"]
 title = "Coming of Age in Silicon Valley"
 date = "2017-03-29"

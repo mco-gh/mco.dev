@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Spotify", "Playlists", "Music"]
 title = "My 2016 Spotify Playlist"
 date = "2016-12-31"

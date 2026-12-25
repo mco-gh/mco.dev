@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Learning"]
 tags = ["Learning", "Curiosity", "Lists"]
 title= "Curious Things"
 date = "2020-12-31"

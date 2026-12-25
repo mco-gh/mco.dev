@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["Sylvan Esso", "Tiny Desk", "Live Music", "Electronic Music", "Music"]
 title= "Sylvan Esso: Tiny Desk (Home) Concert"
 date = "2020-08-23"

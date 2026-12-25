@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Facebook", "Social Media", "Democracy", "Elections", "Regulation"]
 title= "Can We Please Regulate Facebook?"
 date = "2020-09-11"

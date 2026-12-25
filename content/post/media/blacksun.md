@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Ben Gibbard", "Tiny Desk", "Live Music", "Music"]
 title = "Black Sun"
 date = "2020-11-30"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Mental Health", "Research"]
 title= "Mental Health Impact of Covid-19"
 date = "2020-08-19"

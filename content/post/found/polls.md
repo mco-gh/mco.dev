@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Polling", "Elections", "US Politics", "Statistics"]
 title = "What Went Wrong in 2016?"
 date = "2020-10-24"

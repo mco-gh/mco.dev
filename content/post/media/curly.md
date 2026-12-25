@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Short Films", "Love"]
 title = "Your Curly Hair"
 date = "2022-03-19"

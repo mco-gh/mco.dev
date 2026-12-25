@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Alicia Keys", "Tiny Desk", "Live Music", "Music"]
 title = "Alicia Keys at the Tiny Desk"
 date = "2024-09-30"

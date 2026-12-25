@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Wingsuit Flying", "Extreme Sports", "Drones", "Short Films"]
 title= "Free Fallin'"
 date = "2020-11-24"

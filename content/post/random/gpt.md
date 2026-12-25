@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["ChatGPT", "AI", "Conversation", "Humor"]
 title = "My Chat with ChatGPT"
 date = "2023-03-12"

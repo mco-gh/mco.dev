@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Reading", "Books", "Book Clubs", "Summer Camp", "Friendship"]
+categories = ["Books and Language"]
+tags = ["Reading", "Books", "Book Clubs", "Summer Camp", "Friendship", "One Great Thing"]
 title = "Best Camp Ever?"
 date = "2025-08-30"
 coverImage = "/img/readingcamp.png"

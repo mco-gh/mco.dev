@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Photography", "Journalism"]
 title= "One Hundred Hour Lasagne"
 date = "2020-12-02"

@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Tech"]
 tags = ["Cloud Computing", "Teaching", "Google", "Job Interviews", "Communication"]
 date = "2017-05-02"
 title = "Explaining the Cloud to a Five Year Old"

@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["YouTube", "Data Analysis", "Data Science", "Jupyter Notebooks"]
 title = "Analyzing Trending Videos on YouTube"
 date = "2020-07-12"

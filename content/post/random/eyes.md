@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Machine Learning", "AI", "Vision", "Explainable AI", "Gender", "Medicine"]
 title = "The Eyes Have It"
 date = "2022-12-03"

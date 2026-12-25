@@ -1,5 +1,5 @@
 +++
-categories = ["education"]
+categories = ["Learning"]
 tags = ["Courses", "Online Learning", "Harvard"]
 title = "You've Been Accepted At Harvard"
 date = "2020-11-14"

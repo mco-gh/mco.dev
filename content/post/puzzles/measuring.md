@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles", "Math Puzzles", "Job Interviews"]
 date = "2011-03-25"
 title = "Measuring Mystery"

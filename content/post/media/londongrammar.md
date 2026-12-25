@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["London Grammar", "Live Music", "KEXP", "Music", "Seattle"]
 title = "London Grammar - Hey Now"
 date = "2019-12-30"

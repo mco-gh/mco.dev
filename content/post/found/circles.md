@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Optical Illusions", "Vision"]
 title= "Amazing Illusion"
 date = "2020-08-21"

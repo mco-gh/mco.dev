@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["CSNY", "Neil Young", "Music", "Rock Music", "Music History"]
 title = "The Lost CSNY Album"
 date = "2021-04-03"

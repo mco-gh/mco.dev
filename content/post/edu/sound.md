@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Science and Health"]
 tags = ["Sound", "Physics", "Science"]
 title = "What is sound?"
 date = "2022-12-19"

@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Trivia", "Egypt", "History"]
 date = "2011-02-12"
 title = "Egypt Trivia"

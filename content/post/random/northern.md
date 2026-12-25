@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Northern Lights", "Astronomy", "Space", "Photography"]
+categories = ["Science and Health"]
+tags = ["Northern Lights", "Astronomy", "Space", "Photography", "One Great Thing"]
 title = "The Northern Lights are on fire this week"
 date = "2024-10-12"
 coverImage = "/img/northern.webp"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Documentaries", "Short Films", "Disability", "Mountain Climbing"]
 title = "No Barriers"
 date = "2021-03-06"

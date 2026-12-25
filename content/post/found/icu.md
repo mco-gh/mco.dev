@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Hospitals"]
 title= ""
 date = "2021-02-28"

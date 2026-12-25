@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Books and Language"]
 tags = ["Book Reviews", "Books", "Chess", "Business", "Decision Making"]
 title = "Every Move Must Have a Purpose"
 date = "2009-01-04"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Art", "Creativity", "Short Films", "Documentaries", "Retirement", "Personal"]
 title = "We are all artists"
 date = "2026-06-14"

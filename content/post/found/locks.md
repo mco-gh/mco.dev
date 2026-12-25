@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Locks", "Engineering", "YouTube"]
 title= "Unpickable Lock"
 date = "2020-11-28"

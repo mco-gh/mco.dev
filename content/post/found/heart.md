@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Crime", "Scams", "Online Dating"]
 title = "Dating App Predator"
 date = "2020-10-06"

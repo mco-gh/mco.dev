@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Nurses", "Hospitals"]
 title= "Seven ICU Nurses Tell Their Stories"
 date = "2020-12-10"

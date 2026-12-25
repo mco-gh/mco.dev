@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["Jupyter Notebooks", "Data Science", "Google Cloud", "Talks"]
 title = "So Many Notebooks, So Little Time..."
 date = "2020-10-18"

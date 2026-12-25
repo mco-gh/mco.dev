@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Puzzles and Math"]
 tags = ["Gambling", "Blackjack", "Card Games", "Math", "Personal"]
 title = "Beating the Casino"
 date = "2020-10-18"

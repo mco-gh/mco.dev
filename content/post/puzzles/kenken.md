@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["KenKen", "Math Puzzles", "Short Films", "Teachers", "Japan"]
 date = "2021-01-31"
 title = "When I disappear, so will my universe."

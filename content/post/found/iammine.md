@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Dementia", "Caregiving", "Marriage", "Health"]
 title= "I Am Mine"
 date = "2020-12-22"

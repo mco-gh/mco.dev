@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["AOC", "US Politics", "Sexism", "Speeches"]
 title= "I am Someone's Daughter"
 date = "2020-07-24"

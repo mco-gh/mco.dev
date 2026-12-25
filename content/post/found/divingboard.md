@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Fear", "Psychology", "Short Films"]
 title = "Could you do this?"
 date = "2020-10-09"

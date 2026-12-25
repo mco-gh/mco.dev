@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Music"]
 tags = ["John Lennon", "Beatles", "Memory", "New York City", "Music History"]
 title = "John Lennon: Real or Imagined?"
 date = "2025-01-25"

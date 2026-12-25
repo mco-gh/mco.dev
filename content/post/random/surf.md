@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Film and TV"]
 tags = ["Surfing", "Short Films", "Documentaries", "Poverty", "South Africa"]
 title = "Surfing Saved My Life"
 date = "2023-01-14"

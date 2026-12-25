@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Tides", "Time-Lapse", "Short Films", "Nature", "France"]
 title = "Time and Tide Wait for No Man"
 date = "2021-08-01"

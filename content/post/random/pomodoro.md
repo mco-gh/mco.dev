@@ -1,5 +1,5 @@
 +++
-categories = ["Productivity"]
+categories = ["Life"]
 tags = ["Pomodoro", "Productivity", "Focus", "Time Management"]
 title = "My Favorite Productivity Tool"
 date = "2024-11-23"

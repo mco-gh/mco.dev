@@ -1,5 +1,5 @@
 +++
-categories = ["Poems"]
+categories = ["Music"]
 tags = ["Elliott Smith", "Lyrics", "Music"]
 title = "St. Ides Heaven"
 date = "2018-12-29"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Science and Health"]
 tags = ["Fitness", "Exercise", "Health", "Statistics"]
 title= "Can you do 40 pushups?"
 date = "2020-12-06"

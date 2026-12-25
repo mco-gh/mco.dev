@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Python", "Courses", "Programming", "Jupyter Notebooks", "Online Learning"]
 title = "Self-Study Python Course"
 date = "2020-10-25"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Short Films", "Animation", "Aging", "Friendship"]
 title = "You can't die without learning how to swim"
 date = "2025-11-01"

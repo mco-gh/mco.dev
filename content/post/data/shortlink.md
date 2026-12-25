@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["Google Cloud", "Cloud Run", "Firestore", "Serverless", "Programming", "Tutorials"]
 title = "Build Your Own bit.ly"
 subtitle = "with Cloud Run & Firestore"

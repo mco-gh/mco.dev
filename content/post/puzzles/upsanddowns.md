@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Logic Puzzles", "Calculus", "Mount Rainier"]
 date = "2011-05-06"
 title = "This Puzzle has its Ups and Downs"

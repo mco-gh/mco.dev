@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Frank Watkinson", "Covers", "Music", "Guitar", "YouTube"]
 title = "Frank Watkinson"
 date = "2026-10-25"

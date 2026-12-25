@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Amazon", "Search", "Product Reviews", "Statistics", "Open Letters"]
 title = "A Killer Feature for Amazon.com"
 date = "2010-01-12"

@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Chess", "AI", "Machine Learning", "Computer Chess"]
 title = "Chess and Intelligence"
 date = "2017-04-04"

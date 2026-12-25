@@ -1,5 +1,5 @@
 +++
-categories = ["Math"]
+categories = ["Puzzles and Math"]
 tags = ["Pi", "Isaac Newton", "Math", "Mathematicians", "History"]
 title = "Changing the Game"
 date = "2021-04-04"

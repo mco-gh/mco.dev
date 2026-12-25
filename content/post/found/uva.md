@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "College"]
 title = "University of Chaos"
 date = "2020-10-14"

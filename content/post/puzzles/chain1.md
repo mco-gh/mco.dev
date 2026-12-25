@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Trivia", "Word Puzzles", "Pop Culture"]
 date = "2022-05-01"
 title = "Chain Gang 1"

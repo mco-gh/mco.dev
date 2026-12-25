@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["History", "Candy", "Business", "Design"]
 title= "The Story of Pez"
 date = "2020-12-17"

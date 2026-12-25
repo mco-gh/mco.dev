@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Tech"]
 tags = ["AI", "AlphaGo", "Documentaries", "Google", "Games"]
 title = "The Human Side of AI"
 date = "2022-10-23"

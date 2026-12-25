@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Word Puzzles", "Language"]
 date = "2020-07-29"
 title = "An Unusual Paragraph"

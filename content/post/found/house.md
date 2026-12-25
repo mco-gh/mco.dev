@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Architecture", "Design", "Norway"]
 title= "I want to live here"
 date = "2020-12-03"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Puddles Pity Party", "Covers", "Live Music", "Music", "Edinburgh Fringe"]
 title = "Puddles Pity Party"
 date = "2025-05-04"

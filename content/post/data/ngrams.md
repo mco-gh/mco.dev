@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Books and Language"]
 tags = ["Google", "Books", "Data Visualization", "Language", "History", "Search"]
 title = "Most Popular: Sex, Drugs, or Rock & Roll?"
 date = "2010-07-08"

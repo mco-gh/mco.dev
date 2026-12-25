@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Addiction", "Opioids", "Grief", "Parenting"]
 title= "Revive"
 date = "2021-09-05"

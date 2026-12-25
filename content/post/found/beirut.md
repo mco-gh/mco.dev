@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Beirut", "Data Visualization", "Disasters"]
 title= "Beirut Explosion Visualized"
 date = "2020-08-15"

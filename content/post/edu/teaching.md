@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Teaching", "Python", "Programming", "Personal"]
 date = "2010-09-26"
 title = "Ten Things I've learned About Teaching"

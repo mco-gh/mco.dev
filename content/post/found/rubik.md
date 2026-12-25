@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Puzzles and Math"]
 tags = ["Rubik's Cube", "Inventions", "Math"]
 title = "Cubic Dude"
 date = "2020-09-17"

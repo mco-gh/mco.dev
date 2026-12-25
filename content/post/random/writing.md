@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Journaling", "Writing", "Mental Health", "Handwriting", "Habits"]
+categories = ["Life"]
+tags = ["Journaling", "Writing", "Mental Health", "Handwriting", "Habits", "One Great Thing"]
 title = "Writing as Therapy"
 date = "2025-05-31"
 coverImage = "/img/writing.jpg"

@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Tech"]
 tags = ["Gmail", "Email", "Productivity", "Google"]
 title = "You're Doing Gmail Wrong!"
 date = "2021-05-30"

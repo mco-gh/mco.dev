@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Twitter", "Math", "Language", "Humor"]
 title = "Are we running out of tweets?"
 date = "2021-06-13"

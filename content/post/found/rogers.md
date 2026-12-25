@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Film and TV"]
 tags = ["Fred Rogers", "Television", "Speeches", "US Politics"]
 title = "Mr. Rogers on Educational Television"
 date = "2020-10-17"

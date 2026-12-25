@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Documentaries", "Short Films", "Veterans", "PTSD", "Islamophobia"]
 title = "From Darkness to Light"
 date = "2022-11-26"

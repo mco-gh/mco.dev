@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Movies", "Screenwriting", "Storytelling", "Charlie Kaufman", "YouTube"]
 title= "A Video About a Video About a Movie About a Movie"
 date = "2022-01-09"

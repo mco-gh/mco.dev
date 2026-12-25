@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Movie Reviews", "Documentaries", "Russia", "Ukraine", "Propaganda", "Schools", "Authoritarianism"]
 title = "Movie Review: Mr. Nobody Against Putin"
 date = "2025-10-03"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Design", "Art", "Humor"]
 title = "Uncomfortable Things"
 date = "2020-09-24"

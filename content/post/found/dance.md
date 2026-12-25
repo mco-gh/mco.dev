@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Dance", "Performance Art"]
 title= "Dancing in Circles"
 date = "2020-08-29"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["Billie Eilish", "Tiny Desk", "Live Music", "Music"]
 title= "Music Sunday - Billie Eilish at the Tiny Desk"
 date = "2020-08-30"

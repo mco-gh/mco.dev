@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["Music", "Machine Learning", "Generative Art", "Google", "Relaxation"]
 title= "Chill in this Computer Generated Retro Room"
 date = "2020-09-02"

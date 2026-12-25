@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Elton John", "Songwriting", "Piano", "Music"]
 title = "Making Melody"
 date = "2026-09-27"

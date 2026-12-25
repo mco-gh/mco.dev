@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Time", "Covid-19", "Memory", "Psychology"]
 title= "What day is today?"
 date = "2020-09-12"

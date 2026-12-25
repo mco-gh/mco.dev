@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Tech"]
 tags = ["Turntables", "Vinyl Records", "Spotify", "Apps", "Music"]
 title = "Virtual Turntable"
 date = "2026-11-28"

@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Japan", "Identity", "Culture", "Childhood", "Interviews"]
 title = "Are you Japanese or English?"
 date = "2023-01-29"

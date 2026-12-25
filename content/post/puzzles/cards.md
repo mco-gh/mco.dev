@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles", "Job Interviews"]
 date = "2011-03-12"
 title = "Putting Your Cards on the Table"

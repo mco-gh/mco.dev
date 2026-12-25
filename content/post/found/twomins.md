@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Motivation", "Productivity", "Habits"]
 title = "Getting Started is the Hardest Part"
 date = "2020-10-27"

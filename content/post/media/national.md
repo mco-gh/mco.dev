@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["The National", "Tiny Desk", "Live Music", "Music"]
 title = "The National at the Tiny Desk"
 date = "2020-11-20"

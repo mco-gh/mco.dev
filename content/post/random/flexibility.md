@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Communication", "Teamwork", "Decision Making", "Personal"]
 date = "2019-04-08"
 title = "On Flexibility"

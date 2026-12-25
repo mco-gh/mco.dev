@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Books and Language"]
 tags = ["Reading", "Books", "Attention", "Habits"]
 title = "Make Time to Read"
 date = "2024-11-16"

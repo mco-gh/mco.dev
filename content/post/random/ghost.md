@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Fiction", "AI", "Short Stories"]
 title = "The Ghost in the Machine"
 date = "2009-05-29"

@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Graph Theory", "Leonhard Euler", "Bridges"]
 date = "2011-01-01"
 title = "The Konigsberg Bridge Problem"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Bell Labs", "Software Bugs", "Programming", "Technology", "History", "Personal"]
 title = "The Big Crash"
 date = "2020-11-19"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Bill Gates", "Fathers", "Tributes"]
 title = "The Original Bill Gates"
 date = "2020-09-16"

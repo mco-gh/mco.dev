@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Handwriting", "Calligraphy", "Teaching", "Poetry", "Art"]
+categories = ["Art and Design"]
+tags = ["Handwriting", "Calligraphy", "Teaching", "Poetry", "Art", "One Great Thing"]
 title = "The Lost Art of Handwriting"
 date = "2025-04-06"
 coverImage = "/img/handwriting.jpg"

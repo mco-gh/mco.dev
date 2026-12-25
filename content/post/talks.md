@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Talks", "Teaching", "Cloud Computing", "Python", "Internet", "Careers"]
 title = "My Talks"
 url = "/talks"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["The Shins", "James Mercer", "Live Music", "Music"]
 title = "James Mercer plays New Slang Live"
 date = "2024-11-30"

@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Python", "Programming", "Books", "Learning"]
 title = "My Favorite Books for Beginning Python Students"
 date = "2020-06-14"

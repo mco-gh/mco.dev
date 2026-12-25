@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Web Design", "AI", "Design"]
 title = "AI Tells You How Good Your Website Looks"
 date = "2020-09-19"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Pandemics", "History", "Medicine", "Covid-19"]
 title = "The Spanish Flu Pandemic of 1918"
 date = "2020-09-29"

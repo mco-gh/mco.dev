@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Biology", "Philosophy", "Identity"]
+categories = ["Science and Health"]
+tags = ["Biology", "Philosophy", "Identity", "One Great Thing"]
 title = "Morning Ritual"
 date = "2026-09-13"
 coverImage = "/img/ritual.jpg"

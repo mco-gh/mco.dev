@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Voting", "Elections", "US Politics"]
 title= "How to vote early"
 date = "2020-08-13"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Lists", "Wikipedia", "Books"]
 title= "List of Lists of Lists"
 date = "2021-10-02"

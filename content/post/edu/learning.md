@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Learning"]
 tags = ["Learning", "Programming", "Machine Learning", "Web Development"]
 title = "How to Learn"
 date = "2017-03-30"

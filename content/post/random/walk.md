@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Science and Health"]
 tags = ["Walking", "Creativity", "Research"]
 title = "Take a Walk"
 date = "2022-11-19"

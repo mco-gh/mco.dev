@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Led Zeppelin", "Covers", "Live Music", "Rock Music", "Music"]
 title = "Stairway to Heaven"
 date = "2024-11-10"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Strand of Oaks", "Live Music", "Music"]
 title = "Bonfire"
 date = "2020-09-26"

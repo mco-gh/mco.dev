@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Algebra"]
 date = "2022-11-12"
 title = "Don't get ripped off on Zog"

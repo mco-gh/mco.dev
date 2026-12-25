@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Trains", "London", "Short Films", "Poetry"]
+categories = ["Film and TV"]
+tags = ["Trains", "London", "Short Films", "Poetry", "One Great Thing"]
 title = "Metal Worms"
 date = "2025-04-13"
 coverImage = "/img/worms.png"

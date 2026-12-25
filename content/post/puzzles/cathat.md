@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles", "Cats"]
 date = "2020-11-29"
 title = "Cat in the Hat Puzzle"

@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Daydreaming", "Boredom", "Attention", "Smartphones", "Childhood"]
+categories = ["Life"]
+tags = ["Daydreaming", "Boredom", "Attention", "Smartphones", "Childhood", "One Great Thing"]
 title = "The Death of Daydreaming"
 date = "2025-05-18"
 coverImage = "/img/daydreaming.jpg"

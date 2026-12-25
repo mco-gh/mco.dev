@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Photography", "Instagram", "Santorini"]
 title= "Breathtaking Photography"
 date = "2020-12-04"

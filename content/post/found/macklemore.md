@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["Macklemore", "Tiny Desk", "Live Music", "Hip Hop", "Music"]
 title = "Macklemore on the Tiny Desk"
 date = "2020-09-30"

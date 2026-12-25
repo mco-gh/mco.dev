@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Numbers", "Nob Yoshigahara"]
 title = "Not What You Think"
 date = "2020-11-02"

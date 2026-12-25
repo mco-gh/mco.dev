@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Barack Obama", "Trump", "US Politics", "Comedy"]
 title = "Obama vs. Trump"
 date = "2020-10-13"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Film and TV"]
 tags = ["Buster Keaton", "Comedy", "Silent Films", "Movies"]
 title= "Greatest Physical Comedian Ever?"
 date = "2020-08-22"

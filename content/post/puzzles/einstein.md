@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles", "Albert Einstein"]
 date = "2011-01-29"
 title = "Einstein's Puzzle"

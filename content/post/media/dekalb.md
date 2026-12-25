@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Short Films", "School Shootings", "Gun Violence"]
 title = "DeKalb Elementary"
 date = "2022-10-15"

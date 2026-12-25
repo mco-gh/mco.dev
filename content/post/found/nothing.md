@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Film and TV"]
 tags = ["Death", "Philosophy", "Alan Watts", "Animation", "Short Films"]
 title = "Think of Nothing"
 date = "2020-11-18"

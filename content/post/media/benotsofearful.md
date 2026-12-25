@@ -1,5 +1,5 @@
 +++  
-categories = ["Media"]  
+categories = ["Music"]  
 tags = ["Bill Fay", "Lyrics", "Music"]  
 title = "Be Not So Fearful"  
 date = "2019-01-17"  

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Puzzles and Math"]
 tags = ["Statistics", "Data Analysis", "Critical Thinking"]
 title= "Catalog of Common Statistical Fallacies"
 date = "2020-08-31"

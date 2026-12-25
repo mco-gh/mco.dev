@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["Google Cloud", "Cloud Storage", "Data Engineering", "Wikipedia", "Tutorials"]
 title = "Getting Your Foot in the Door"
 subtitle = "Moving Data to the Google Cloud"

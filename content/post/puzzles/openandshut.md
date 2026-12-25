@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Number Theory", "Numbers"]
 date = "2021-05-23"
 title = "An Open and Shut Case"

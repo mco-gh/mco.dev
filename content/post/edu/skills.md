@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Schools", "Social Skills", "Empathy", "Bullying", "Parenting"]
 date = "2011-01-23"
 title = "Why Don't We Teach Social Skills?"

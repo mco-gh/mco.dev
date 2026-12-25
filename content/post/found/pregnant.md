@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Pregnancy", "Covid-19", "Parenting"]
 title = "Pandemic Pregnancies"
 date = "2020-10-11"

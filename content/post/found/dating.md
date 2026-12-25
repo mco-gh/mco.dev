@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Online Dating", "Gender", "Psychology", "Data Analysis"]
 title= "An Experiment in Online Dating"
 date = "2020-11-26"

@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Probability", "Family"]
 date = "2021-12-05"
 title = "Pink or Blue?"

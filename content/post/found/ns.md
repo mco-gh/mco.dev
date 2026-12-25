@@ -1,5 +1,5 @@
 +++
-categories = ["Productivity"]
+categories = ["Life"]
 tags = ["Productivity", "Focus", "Email", "Writing", "Neal Stephenson"]
 title = "The Power of No"
 date = "2020-10-15"

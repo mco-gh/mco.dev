@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Risk", "Decision Making", "Life Advice"]
 title = "Worst Case Scenarios"
 date = "2020-10-12"

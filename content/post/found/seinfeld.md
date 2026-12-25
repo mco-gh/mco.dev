@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Film and TV"]
 tags = ["Jerry Seinfeld", "Comedy", "Creativity", "Writing"]
 title = "This Changes Everything"
 date = "2020-10-22"

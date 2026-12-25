@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Paper Airplanes", "Hobbies", "Engineering", "Physics"]
 title= "Paper Airplane Engineering"
 date = "2020-09-05"

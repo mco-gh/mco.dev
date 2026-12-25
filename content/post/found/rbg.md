@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Ruth Bader Ginsburg", "Supreme Court", "Documentaries", "Feminism", "US Politics"]
 title = "RBG"
 date = "2020-09-21"

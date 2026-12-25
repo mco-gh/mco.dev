@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Books and Language"]
 tags = ["Books", "Reading", "Recommendations", "Lists"]
 title = "My Favorite Books of 2021"
 date = "2022-01-01"

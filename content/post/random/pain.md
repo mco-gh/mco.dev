@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Science and Health"]
 tags = ["Chronic Pain", "Opioids", "Addiction", "Perseverance"]
 title = "Breaking 108 Bones"
 date = "2022-10-09"

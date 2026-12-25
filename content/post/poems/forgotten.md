@@ -1,5 +1,5 @@
 +++
-categories = ["Politics", "Poems"]
+categories = ["Poems"]
 tags = ["Original Poems", "Israel", "Palestine", "Gaza", "Genocide", "Holocaust"]
 title= "Forgotten"
 date = "2024-01-20"

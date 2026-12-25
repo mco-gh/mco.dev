@@ -1,5 +1,5 @@
 +++
-categories = ["Politics"]
+categories = ["Poems"]
 tags = ["Original Poems", "Israel", "Palestine", "Family", "Identity", "Personal"]
 title= "Take me off this thread"
 date = "2025-12-28"

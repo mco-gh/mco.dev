@@ -1,5 +1,5 @@
 +++
-categories = ["Math"]
+categories = ["Puzzles and Math"]
 tags = ["Ron Graham", "Math", "Mathematicians", "Paul Erdos", "Bell Labs", "Tributes"]
 title = "Ron Graham (1935 – 2020)"
 date = "2020-07-14"

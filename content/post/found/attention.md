@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Attention", "Internet", "Social Media", "Technology"]
 title= "What's the Attention Economy Doing to Us?"
 date = "2021-02-07"

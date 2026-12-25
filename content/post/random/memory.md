@@ -1,6 +1,6 @@
 +++
-categories = ["Random"]
-tags = ["Memory", "Art", "Creativity", "Short Films", "Identity"]
+categories = ["Art and Design"]
+tags = ["Memory", "Art", "Creativity", "Short Films", "Identity", "One Great Thing"]
 title = "The Impermanence of Memory"
 date = "2025-01-05"
 coverImage = "/img/memory.png"

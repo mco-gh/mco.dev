@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles"]
 title = "Apples & Oranges"
 subtitle = "In front of you are three boxes. One contains only apples, one contains only oranges and one contains a mix of apples and oranges."

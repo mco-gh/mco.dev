@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Learning", "Memory", "Psychology"]
 title = "Repetition and Learning"
 date = "2020-06-11"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Racism", "Police Violence", "Criminal Justice", "Trevor Noah"]
 title= "In America, White Equals Right"
 date = "2020-08-28"

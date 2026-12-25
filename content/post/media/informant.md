@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Books and Language"]
 tags = ["Book Reviews", "Books", "True Crime", "FBI", "Business"]
 title = "The Informant"
 date = "2009-10-15"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Animation", "Short Films"]
 title = "Latitude Du Printemps"
 date = "2022-04-03"

@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["John Lewis", "Civil Rights", "Voting", "Documentaries", "History"]
 title= "John Lewis - Good Trouble"
 date = "2020-07-27"

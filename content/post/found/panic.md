@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Music"]
 tags = ["Panic", "Classical Music", "Piano", "Live Music"]
 title= "Managing Panic"
 date = "2021-06-06"

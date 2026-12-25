@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Conversation", "Communication", "Social Skills"]
 title = "Neither a Giver Nor a Taker Be"
 date = "2023-03-05"

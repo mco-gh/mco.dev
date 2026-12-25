@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["LGBTQ", "Identity"]
 title = "What Does Coming Out Mean?"
 date = "2020-10-26"

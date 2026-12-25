@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Movie Reviews", "Movies", "Bruges", "Travel"]
 title = "In Bruges"
 date = "2010-03-29"

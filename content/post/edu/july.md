@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Science and Health"]
 tags = ["Medicine", "Hospitals", "Statistics"]
 title = "Why July is a Bad Time to Get Sick"
 date = "2010-07-08"

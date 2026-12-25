@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Politics"]
 tags = ["Gender", "Feminism", "Domestic Violence", "Sexism"]
 title= "Men Are Ruining Everything"
 date = "2020-09-10"

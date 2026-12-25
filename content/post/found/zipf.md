@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Language", "Words", "Math", "Statistics"]
 title= "You Choose Your Words...Or Do You?"
 date = "2020-08-25"

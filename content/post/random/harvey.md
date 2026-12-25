@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Jeopardy", "Parkinson's Disease", "Television", "Perseverance", "Trivia"]
+categories = ["Film and TV"]
+tags = ["Jeopardy", "Parkinson's Disease", "Television", "Perseverance", "Trivia", "One Great Thing"]
 title = "An Epic Quest"
 date = "2025-03-15"
 coverImage = "/img/harvey.webp"

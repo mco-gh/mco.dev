@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Writing", "Careers", "Communication", "Language"]
 title= "What you should study"
 date = "2020-08-26"

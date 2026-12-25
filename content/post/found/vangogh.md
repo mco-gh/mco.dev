@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Art and Design"]
 tags = ["Van Gogh", "Art", "Art History"]
 title= "Discovered Location of Van Gogh's Final Painting"
 date = "2020-08-11"

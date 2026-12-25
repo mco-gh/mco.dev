@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Food", "Cooking"]
 title= "One Hundred Hour Lasagne"
 date = "2020-11-30"

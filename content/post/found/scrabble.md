@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Scrabble", "Games", "Language"]
 title= "The Michael Jordan of Scrabble"
 date = "2020-09-06"

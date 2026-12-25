@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Tech"]
 tags = ["Startups", "Business", "Food"]
 title= "The Great Ice Cream Meltdown"
 date = "2021-02-14"

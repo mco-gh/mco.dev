@@ -1,6 +1,6 @@
 +++
-categories = ["One Great Thing", "Random"]
-tags = ["Enthusiasm", "Childhood", "Identity", "Bullying", "Personal"]
+categories = ["Life"]
+tags = ["Enthusiasm", "Childhood", "Identity", "Bullying", "Personal", "One Great Thing"]
 title = "It's cool to care"
 date = "2026-04-19"
 coverImage = "/img/care.png"

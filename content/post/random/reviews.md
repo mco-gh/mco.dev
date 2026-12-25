@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Google", "Humor", "Internet", "Product Reviews"]
 title = "Reviewing our Reviews"
 date = "2023-01-08"

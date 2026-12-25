@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["Happiness", "Life Advice", "Philosophy"]
 title = "The Little Life"
 date = "2025-01-21"

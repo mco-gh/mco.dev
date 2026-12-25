@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Geology", "Maps", "Data Visualization", "History", "Science"]
 title= "Go Back in Time"
 date = "2020-09-15"

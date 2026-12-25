@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Puzzles and Math"]
 tags = ["Gambling", "Horse Racing", "Algorithms", "Math"]
 title = "Beating the House"
 date = "2021-05-02"

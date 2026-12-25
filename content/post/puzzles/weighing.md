@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Logic Puzzles", "Math Puzzles"]
 date = "2022-03-06"
 title = "Weighing Your Options"

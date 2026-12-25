@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Benches", "Hobbies", "Instagram", "UK"]
 title= "The Bench Rater"
 date = "2020-11-28"

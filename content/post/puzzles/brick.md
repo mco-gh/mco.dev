@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Algebra", "Martin Gardner"]
 date = "2010-11-19"
 title = "How Much Does a Brick Weigh?"

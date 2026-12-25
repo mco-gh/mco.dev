@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Learning"]
 tags = ["Teachers", "Childhood", "Schools", "Gratitude", "Personal"]
 title = "Reconnecting After Forty Years"
 date = "2010-04-29"

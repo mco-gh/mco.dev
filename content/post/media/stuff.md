@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Tech"]
 tags = ["Engineering", "Inventions", "YouTube", "Creativity"]
 title = "Stuff Made Here"
 date = "2022-05-21"

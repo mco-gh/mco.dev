@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Chrissie Hynde", "Joe Strummer", "Lyrics", "Music", "Rock Music"]
 title = "Biker"
 date = "2020-03-26"

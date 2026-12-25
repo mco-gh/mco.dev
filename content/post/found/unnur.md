@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Film and TV"]
 tags = ["Short Films", "Documentaries", "Iceland", "Parenting", "Nature"]
 title = "The Choices We Make"
 date = "2020-11-08"

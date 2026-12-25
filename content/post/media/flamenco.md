@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Flamenco", "Tiny Desk", "Live Music", "Music", "Spain"]
 title = "Pure Joy"
 date = "2021-04-25"

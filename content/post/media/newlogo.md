@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Art and Design"]
 tags = ["Design", "Blogging", "Art"]
 date = "2021-03-08"
 title = "New Logo"

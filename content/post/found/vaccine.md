@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Vaccines", "Covid-19", "Biology", "Science"]
 title= "How mRNA Vaccines Work (in ~2 Minutes)"
 date = "2020-12-08"

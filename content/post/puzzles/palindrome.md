@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Palindromes", "Word Puzzles", "Calendars"]
 date = "2011-04-08"
 title = "Palindromically Speaking"

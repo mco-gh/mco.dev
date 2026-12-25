@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Fame", "Social Media", "Mental Health", "Elections"]
 title = "Fame is a Drug"
 date = "2020-10-19"

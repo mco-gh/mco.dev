@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Careers", "Online Learning", "Google", "Technology"]
 title = "Considering a job in tech?"
 date = "2021-03-12"

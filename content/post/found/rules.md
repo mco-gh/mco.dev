@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Life Advice", "Philosophy", "Lists"]
 title = "Rules to Live By"
 date = "2020-09-27"

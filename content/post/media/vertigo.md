@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Alfred Hitchcock", "Movies", "San Francisco", "Architecture"]
 title = "San Francisco Then and Now"
 date = "2022-02-20"

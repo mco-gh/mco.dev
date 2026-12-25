@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Life"]
 tags = ["London", "Architecture", "Inequality"]
 title = "What's going on under London?"
 date = "2021-11-21"

@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Beatles", "Google Earth", "Maps", "Music"]
 title = "Here, There, and Everywhere"
 date = "2021-06-20"

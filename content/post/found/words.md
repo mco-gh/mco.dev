@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Books and Language"]
 tags = ["Words", "Language", "English", "Lists"]
 title= "Twelve Anomalous Words"
 date = "2020-07-21"

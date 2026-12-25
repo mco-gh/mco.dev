@@ -1,5 +1,5 @@
 +++
-categories = ["Politics"]
+categories = ["Poems"]
 tags = ["Original Poems", "Israel", "Palestine", "Gaza", "US Politics", "War"]
 title= "The American Way"
 date = "2024-01-18"

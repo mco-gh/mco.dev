@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Tech"]
 tags = ["Machine Learning", "AI", "Language", "Tutorials"]
 title = "Machine Learning Explained in Three Easy Steps"
 date = "2024-11-02"

@@ -1,5 +1,5 @@
 +++
-categories = ["Education"]
+categories = ["Learning"]
 tags = ["Math", "Parenting", "Learning", "Apps", "Programming"]
 title = "Introducing Robodad"
 date = "2009-01-04"

@@ -1,5 +1,5 @@
 +++
-categories = ["Puzzles"]
+categories = ["Puzzles and Math"]
 tags = ["Math Puzzles", "Geometry"]
 date = "2011-02-25"
 title = "Ring Around the Earth"

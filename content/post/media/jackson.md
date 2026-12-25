@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Movie Reviews", "Documentaries", "Art", "Jackson Pollock"]
 title = "Who the F*** is Jackson Pollack?"
 date = "2009-10-26"

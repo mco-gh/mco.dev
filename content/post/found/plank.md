@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Film and TV"]
 tags = ["Animation", "Short Films", "Relaxation"]
 title = "Plank"
 date = "2021-03-21"

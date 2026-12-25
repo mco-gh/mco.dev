@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Mistakes", "Wikipedia", "Life Advice"]
 title = "Mistakes Were Made"
 date = "2020-11-15"

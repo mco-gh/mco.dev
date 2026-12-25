@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Science and Health"]
 tags = ["Helen Keller", "Disability", "Blindness", "Teachers", "History"]
 title = "I am not dumb now"
 date = "2020-10-31"

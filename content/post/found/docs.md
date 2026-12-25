@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Film and TV"]
 tags = ["Documentaries", "Netflix", "Recommendations"]
 title = "Best Documentaries on Netflix"
 date = "2020-10-03"

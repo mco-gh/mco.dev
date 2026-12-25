@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Books and Language"]
 tags = ["Short Stories", "Reading", "Recommendations", "Lists"]
 title= "Ten Stories for 2022"
 date = "2022-01-15"

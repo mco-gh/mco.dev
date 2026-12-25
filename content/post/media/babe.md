@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Led Zeppelin", "Rock Music", "Live Music", "Covers", "Music", "Music History"]
 title = "Before They Were Huge"
 date = "2025-06-07"

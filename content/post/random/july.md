@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Science and Health"]
 tags = ["Medicine", "Hospitals", "Statistics"]
 title = "Why July is a Bad Time to Get Sick"
 date = "2022-11-19"

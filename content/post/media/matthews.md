@@ -1,5 +1,5 @@
 +++
-categories = ["Media", "Newsletter"]
+categories = ["Music"]
 tags = ["Dave Matthews", "Tiny Desk", "Live Music", "Music"]
 title = "Dave Matthews' Tiny Desk Concert"
 date = "2020-07-26"

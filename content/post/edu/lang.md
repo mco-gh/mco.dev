@@ -1,5 +1,5 @@
 +++
-categories = ["education"]
+categories = ["Books and Language"]
 tags = ["Language Learning", "Language", "Neuroscience", "Research"]
 title = "Language Learning has an Expiration Date"
 date = "2020-10-10"

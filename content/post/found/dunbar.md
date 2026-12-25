@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Life"]
 tags = ["Friendship", "Psychology", "Anthropology", "Social Connection"]
 title= "How many real friends do you have?"
 date = "2022-04-10"

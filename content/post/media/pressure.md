@@ -1,5 +1,5 @@
 +++
-categories = ["Media"]
+categories = ["Music"]
 tags = ["Karen O", "Willie Nelson", "Covers", "Music"]
 title = "Under Pressure"
 date = "2020-10-29"

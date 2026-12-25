@@ -1,5 +1,5 @@
 +++
-categories = ["Random"]
+categories = ["Tech"]
 tags = ["Bell Labs", "Google", "Careers", "Programming", "Technology", "Personal"]
 title = "No Tie, No Problem"
 date = "2011-08-19"

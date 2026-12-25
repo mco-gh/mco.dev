@@ -1,5 +1,5 @@
 +++
-categories = ["Data"]
+categories = ["Tech"]
 tags = ["Wikipedia", "Maps", "Data Visualization"]
 title = "Most Wikipedia'd Near You"
 date = "2020-09-22"

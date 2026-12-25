@@ -1,5 +1,5 @@
 +++
-categories = ["Newsletter"]
+categories = ["Science and Health"]
 tags = ["Covid-19", "Medicine", "Research", "Health"]
 title= "First Randomized Controlled Study on Vitamin D and Covid-19"
 date = "2020-09-04"
