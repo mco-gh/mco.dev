@@ -17,7 +17,7 @@
           </header>
 
           <form class="arc-tools" id="arc-tools" role="search" action="/archives/" hidden>
-            <label for="arc-q">Search titles and dates</label>
+            <label for="arc-q">Search titles, tags and dates</label>
             <input id="arc-q" name="q" type="search" placeholder="chess, or March 2020" autocomplete="off" enterkeyhint="search">
             <div class="arc-topics" id="arc-topics" role="group" aria-label="Show posts by topic"></div>
           </form>
@@ -37,7 +37,7 @@
               <h3>{{ .Key }}</h3>
               <ul>
                 {{- range .Pages }}
-                <li data-topics="{{ with .Params.categories }}{{ delimit . "|" }}{{ end }}" data-date="{{ .Date.Format "January 2 2006 2006-01-02 2006/01/02" }}">
+                <li data-topics="{{ with .Params.categories }}{{ delimit . "|" }}{{ end }}" data-tags="{{ with .Params.tags }}{{ delimit . "|" }}{{ end }}" data-date="{{ .Date.Format "January 2 2006 2006-01-02 2006/01/02" }}">
                   <a href="{{ .Permalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2" }}</time><span class="arc-title">{{ .Title }}</span></a>
                 </li>
                 {{- end }}
@@ -54,7 +54,7 @@
               <h3>No date</h3>
               <ul>
                 {{- range .Pages }}
-                <li data-topics="" data-date=""><a href="{{ .Permalink }}"><span class="arc-title">{{ .Title }}</span></a></li>
+                <li data-topics="" data-tags="{{ with .Params.tags }}{{ delimit . "|" }}{{ end }}" data-date=""><a href="{{ .Permalink }}"><span class="arc-title">{{ .Title }}</span></a></li>
                 {{- end }}
               </ul>
             </div>

@@ -1,3 +1,16 @@
-{{ range .Params.tags }}
+{{- /* Only tags that another post also has: the page for a one-off tag would lead straight back here.
+       One-off tags still count in the Archives search. */ -}}
+{{- $shared := slice -}}
+{{- range .Params.tags -}}
+  {{- if gt (len (where $.Site.RegularPages "Params.tags" "intersect" (slice .))) 1 -}}
+    {{- $shared = $shared | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- with $shared }}
+<div class="post-footer-tags">
+  <span class="text-color-light text-small">{{ i18n "post.tagged_in" }}</span><br/>
+  {{ range . }}
   <a class="tag tag--primary tag--small" href="{{ $.Site.LanguagePrefix }}/tags/{{ . | urlize }}/">{{ . }}</a>
-{{ end }}
+  {{ end }}
+</div>
+{{- end }}

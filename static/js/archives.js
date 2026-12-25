@@ -11,7 +11,7 @@
   var posts = Array.from(document.querySelectorAll('.arc-month li')).map(function (li) {
     var topics = li.dataset.topics ? li.dataset.topics.split('|').map(tidy) : [];
     topics.forEach(function (t) { counts[t] = (counts[t] || 0) + 1; });
-    return { li: li, topics: topics, text: plain(li.querySelector('.arc-title').textContent + ' ' + li.dataset.date) };
+    return { li: li, topics: topics, text: plain(li.querySelector('.arc-title').textContent + ' ' + li.dataset.tags + ' ' + li.dataset.date) };
   });
   var years = Array.from(document.querySelectorAll('.arc-year')).map(function (s) {
     var h = s.querySelector('h2');
