@@ -1,5 +1,6 @@
 +++
 description = ""
+summary = "These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads."
 tags = ["Apps", "Web Development", "AI"]
 title = "Apps"
 url = "/apps"
