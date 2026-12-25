@@ -1,0 +1,34 @@
+{{- /* What the home page's search box looks through, published as /search.json and read by
+       static/js/search.js. One entry for each published post and page, then one for each app,
+       taken from its card on the Apps page. Unlisted pages ([_build] list = "never") aren't in
+       Site.RegularPages, so they stay out. Must work in Hugo 0.69, which Netlify uses.
+       t: title, u: address, d: date, k: category or kind, g: tags, x: text. */ -}}
+{{- $items := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- /* /courses only redirects to the course page. */ -}}
+  {{- if ne .RelPermalink "/courses/" -}}
+    {{- $text := "" -}}
+    {{- /* The Apps page's text is all app cards, which get their own entries below. */ -}}
+    {{- if ne .RelPermalink "/apps/" -}}
+      {{- $html := replaceRE `(?is)<script.*?</script>|<style.*?</style>|<!--.*?-->` " " (string .Content) -}}
+      {{- $html = replaceRE `(?i)(</?(p|div|li|ul|ol|h[1-6]|t[dhr]|br|hr|pre|blockquote|footer|figcaption)[ />])` " $1" $html -}}
+      {{- $text = $html | plainify | htmlUnescape -}}
+    {{- end -}}
+    {{- $text = printf "%s %s %s" (.Params.subtitle | default "") (.Params.summary | default "" | plainify) $text -}}
+    {{- $text = trim (replaceRE `\s+` " " $text) " " -}}
+    {{- $date := "" -}}{{- if not .Date.IsZero -}}{{- $date = .Date.Format "2006-01-02" -}}{{- end -}}
+    {{- $kind := "Page" -}}{{- with .Params.categories -}}{{- $kind = index . 0 -}}{{- end -}}
+    {{- $items = $items | append (dict "t" .Title "u" .RelPermalink "d" $date "k" $kind "g" (.Params.tags | default slice) "x" $text) -}}
+  {{- end -}}
+  {{- if eq .RelPermalink "/apps/" -}}
+    {{- range findRE `(?s)<div class="app-card-body">.*?<div class="app-tech">` .RawContent -}}
+      {{- $title := index (findRE `(?s)<h3 id=.*?</h3>` .) 0 -}}
+      {{- $url := replaceRE `(?s)^.*?<a href="([^"]*)".*$` "$1" $title -}}
+      {{- $text := replaceRE `(?s)<h3 id=.*?</h3>|<p class="app-tags">.*?</p>` "" . -}}
+      {{- $text = replaceRE `</p>` ". " $text | plainify | htmlUnescape -}}
+      {{- $text = trim (replaceRE `([.!?])\s*\.` "$1" (replaceRE `\s+` " " $text)) " " -}}
+      {{- $items = $items | append (dict "t" ($title | plainify | htmlUnescape) "u" $url "d" "" "k" "App" "g" slice "x" $text) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $items | jsonify -}}

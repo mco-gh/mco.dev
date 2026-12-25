@@ -1,0 +1,16 @@
+{{/* The search box, for the home page and the 404 page. static/js/search.js runs it, and explains how.
+     Without results (the 404 page), a search opens the home page. */}}
+<search class="site-search">
+  <form id="site-search" action="/">
+    <label for="site-q">Search mco.dev</label>
+    <div class="site-box">
+      <input id="site-q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <button type="submit" aria-label="Search"><i class="fa fa-search" aria-hidden="true"></i></button>
+    </div>
+  </form>
+  {{ if .IsHome }}
+  <p id="site-status" role="status"></p>
+  <ul id="site-results" hidden></ul>
+  {{ end }}
+</search>
+<script src="/js/search.js" defer></script>

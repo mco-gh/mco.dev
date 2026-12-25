@@ -36,7 +36,7 @@ Page addresses are trimmed before they're sent, so searches, game codes and sign
 
 * **Hosting:** the site is hosted by [Netlify](https://www.netlify.com/privacy/). Like any web host, it sees your IP address when it sends you a page.
 * **Fonts and code:** blog pages load fonts from Google and some standard code from public libraries such as Cloudflare's cdnjs, so those services see your IP address too. Of the apps, only Modelage and Riffle load fonts from Google.
-* **Search:** the search box on the home page is Google's. Google handles what you type there and may set cookies.
+* **Search:** the search box on the home page works in your browser. What you type there isn't sent to me or anyone else.
 * **Embeds:** some posts include videos, music or posts from sites like YouTube, Vimeo, Spotify and Twitter. Those sites may set cookies and count your visit under their own policies.
 * **Newsletter and course:** these are handled by [Buttondown](https://buttondown.com/legal/privacy) and [Stripe](https://stripe.com/privacy). If you sign up, they pass me what I need to run them, such as your email address. I never see your card number.
 

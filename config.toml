@@ -46,8 +46,15 @@ canonifyurls = true
   isPlainText = true
   notAlternative = true
 
+# What the search box looks through: public/search.json, made from layouts/index.search.json.
+[outputFormats.SEARCH]
+  mediaType = "application/json"
+  baseName = "search"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "REDIRECTS"]
+  home = ["HTML", "RSS", "REDIRECTS", "SEARCH"]
 
 [permalinks]
   post = "/:title/"

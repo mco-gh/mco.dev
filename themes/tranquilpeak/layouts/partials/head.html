@@ -62,29 +62,5 @@
     {{ else }}
       {{ template "_internal/google_analytics.html" . }}
     {{ end }}
-    {{/* Only the pages with the search box need Google's search script. */}}
-    {{ if or .IsHome (eq .Kind "404") }}
-      {{/* Replace the Google logo in the box with a prompt that grows with the screen. Only the
-           prompt goes below 16px: iPhones zoom in on a smaller box when it's tapped. */}}
-      <style>
-        input.gsc-input { background-image: none !important; font-size: clamp(16px, 4vw, 19px) !important; }
-        input.gsc-input::placeholder { color: #666; opacity: 1; font-size: clamp(10px, 4vw, 19px) !important; }
-      </style>
-      <script>
-        window.__gcse = {
-          initializationCallback: function () {
-            function label() {
-              document.querySelectorAll('input.gsc-input').forEach(function (box) {
-                box.placeholder = box.title = 'Search mco.dev';
-                box.setAttribute('aria-label', 'Search mco.dev');
-              });
-            }
-            if (document.readyState === 'complete') label();
-            else window.addEventListener('load', label);
-          }
-        };
-      </script>
-      <script async src="https://cse.google.com/cse.js?cx=009859154628224535549:3huzj3mfa7m"></script>
-    {{ end }}
     {{ partial "head_end.html" . }}
   </head>
