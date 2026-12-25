@@ -42,6 +42,8 @@ that another session started.
 - To publish an app change: commit and push in the app's repo (`main`), then commit the new
   submodule pointer here and push `master`. The last step is part of the app's work, so it
   doesn't need a session of its own.
+- To run every app's tests, one app after another: `scripts/test-all.sh` (or name some:
+  `scripts/test-all.sh chess words`). It takes several minutes, so run it in the background.
 - After adding an app, run `python3 scripts/setup-claude-folders.py`. It gives the app's folder the
   shared notes and the local preview.
 - To remove an app, remove its submodule and push. The build clears out the old files.
