@@ -1,8 +1,30 @@
 {{ if .Params.coverimage }}
+  {{/* The picture covers the whole window. Wide windows get a copy at most 1800px wide. Tall ones, such
+       as phones, only see the middle of it, so they get that part alone, at a phone's resolution.
+       A copy is used only if it's smaller than the picture itself. */}}
+  {{ $cover := .Params.coverimage | relURL }}
+  {{ $tall := "" }}
+  {{ with resources.Get .Params.coverimage }}
+    {{ if in (slice "jpeg" "png") .MediaType.SubType }}
+      {{ $full := . }}
+      {{ $size := len .Content }}
+      {{ $wide := .Resize (printf "%dx webp q80" (math.Min .Width 1800 | int)) }}
+      {{ if lt (len $wide.Content) $size }}{{ $cover = $wide.RelPermalink }}{{ $size = len $wide.Content }}{{ end }}
+      {{ $h := math.Min .Height 1400 | int }}
+      {{ $w := math.Ceil (mul $h 0.65) | int }}
+      {{ if and (lt $w .Width) (not $.Params.coversize) }}
+        {{ $crop := .Fill (printf "%dx%d Center webp q80" $w $h) }}
+        {{ if lt (len $crop.Content) $size }}{{ $tall = $crop.RelPermalink }}{{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  <style>
+    .post-header-cover { background-image: url("{{ $cover }}"); }
+    {{ with $tall }}@media (max-width: 767px) and (max-aspect-ratio: 16/25) { .post-header-cover { background-image: url("{{ . }}"); } }{{ end }}
+  </style>
   <div class="post-header-cover
               {{ if .Params.metaalignment }}text-{{ .Params.metaalignment }}{{ else }}text-left{{ end }}
               {{ with .Params.coversize }}post-header-cover--{{ . }}{{ end }}"
-       style="background-image:url('{{ .Params.coverimage | relURL }}')"
        data-behavior="{{ $.Scratch.Get "sidebarBehavior" }}">
     {{ if or (eq .Params.covermeta "in") (not .Params.covermeta) }}
       {{ partial "post/header.html" . }}

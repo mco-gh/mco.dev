@@ -30,10 +30,21 @@ titleCaseStyle = "firstupper"
   source = "content"
   target = "content/post"
 # The pictures, where Hugo can also make small copies of them for the lists of posts
-# (themes/tranquilpeak/layouts/partials/post/thumbnail.html).
+# (themes/tranquilpeak/layouts/partials/post/thumbnail.html), and at the sizes
+# the page needs (layouts/partials/img-srcset.html).
 [[module.mounts]]
   source = "static/img"
   target = "assets/img"
+# The styles that partials/head.html joins into one file.
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/css"
+  target = "assets/css"
+[[module.mounts]]
+  source = "themes/tranquilpeak/static/css"
+  target = "assets/css/theme"
 
 # Short links (data/links.yaml) become public/_redirects, made from
 # layouts/index.redirects alongside the home page.

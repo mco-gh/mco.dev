@@ -516,6 +516,8 @@
      * @returns {void}
      */
     function fancyFox() {
+      // Only pages with a gallery load the plugin
+      if (!$.fn.fancybox) return;
       var arrows = true;
       var thumbs = null;
 

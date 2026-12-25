@@ -24,7 +24,9 @@
         </style>
         <div class="home-banner">
           <figure>
-            <img src="{{ "img/header.jpg" | absURL }}" width="2000" height="667"
+            <img src="{{ "img/header.jpg" | absURL }}" width="2000" height="667" fetchpriority="high"
+                 srcset="{{ partial "img-srcset.html" (dict "src" "/img/header.jpg" "widths" (slice 800 1200 1600)) }}"
+                 sizes="(min-width: 1024px) min(1060px, calc(100vw - 220px)), (min-width: 768px) calc(100vw - 115px), 100vw"
                  alt="mco.dev: Tech, music, films, puzzles, politics. A wooden desk in a brick loft with an electric guitar, a record player, a shelf of books, a chessboard, a notebook, a monitor full of code and a chalkboard of equations">
             <svg class="home-night" viewBox="0 0 2000 667" preserveAspectRatio="none" aria-hidden="true" focusable="false">
               <defs>

@@ -27,6 +27,18 @@ command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm
 HUGO_VERSION = "0.173.1"
 
 
+# These names change whenever their contents do (or, for fonts, the contents never change),
+# so browsers can keep them for good.
+[[headers]]
+for = "/bundle/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+for = "/fonts/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
 # The course page moved from /build-an-app to /build (Stripe's sold-out
 # messages still point at the old address).
 [[redirects]]

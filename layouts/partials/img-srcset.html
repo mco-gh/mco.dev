@@ -1,0 +1,17 @@
+{{- /* The srcset for a picture in static/img: WebP copies at the widths given, plus one at the
+       picture's own width. Empty if the picture isn't there, or is of a kind Hugo can't resize.
+       Use: partial "img-srcset.html" (dict "src" "/img/header.jpg" "widths" (slice 800 1200)) */ -}}
+{{- $set := slice -}}
+{{- if findRE `(?i)\.(jpe?g|png)$` .src -}}
+  {{- $widths := .widths -}}
+  {{- with resources.Get .src -}}
+    {{- $img := . -}}
+    {{- range $widths -}}
+      {{- if lt . $img.Width -}}
+        {{- $set = $set | append (printf "%s %dw" ($img.Resize (printf "%dx webp q80" .)).RelPermalink .) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $set = $set | append (printf "%s %dw" ($img.Resize (printf "%dx webp q80" $img.Width)).RelPermalink $img.Width) -}}
+  {{- end -}}
+{{- end -}}
+{{- return delimit $set ", " -}}

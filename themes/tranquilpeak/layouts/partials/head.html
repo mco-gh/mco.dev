@@ -19,7 +19,10 @@
 {{- if .Scratch.Get "gravatarEmail" -}}
   {{- .Scratch.Set "authorPicture" (printf "https://www.gravatar.com/avatar/%s" (urlize (md5 (.Scratch.Get "gravatarEmail")))) -}}
 {{- else if .Site.Params.author.picture -}}
-  {{- .Scratch.Set "authorPicture" (absURL .Site.Params.author.picture) -}}
+  {{- /* Shown at 110px at most, so a small copy does. */ -}}
+  {{- $picture := absURL .Site.Params.author.picture -}}
+  {{- with resources.Get .Site.Params.author.picture -}}{{- $picture = (.Resize "x240 q80").Permalink -}}{{- end -}}
+  {{- .Scratch.Set "authorPicture" $picture -}}
 {{- end -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
@@ -28,7 +31,9 @@
     {{ partial "meta.html" . }}
     <title>{{ if and .IsHome .Site.Params.subtitle }}{{ .Site.Params.subtitle }}{{ else }}{{ with .Title }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}{{ end }}</title>
 
-    <link rel="icon" href="{{ with .Site.Params.favicon }}{{ . }}?v=5{{ else }}/favicon.png{{ end }}">
+    {{ $icon := .Site.Params.favicon | default "/favicon.png" }}
+    {{ with resources.Get $icon }}{{ $icon = (.Resize "96x96").RelPermalink }}{{ end }}
+    <link rel="icon" href="{{ $icon }}">
     {{ with .OutputFormats.Get "RSS" }}
       <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ .RelPermalink }}">
     {{ end }}
@@ -39,15 +44,23 @@
 
     <link rel="canonical" href="{{ .Permalink }}">
 
-    <!--EXTERNAL STYLES-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" crossorigin="anonymous" />
+    {{/* One stylesheet, served from this site, so the first paint waits for a single file. The order
+         matters: the theme overrides Font Awesome and normalize, and mco-style.css overrides the theme.
+         Fancybox (a photo viewer) is only for posts with a gallery or the theme's image shortcode. */}}
+    <link rel="preload" href="/fonts/open-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/open-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+    {{ if partial "uses-fancybox.html" . }}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.4/jquery.fancybox.min.css" integrity="sha256-vuXZ9LGmmwtjqFX1F+EKin1ThZMub58gKULUyf0qECk=" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.4/helpers/jquery.fancybox-thumbs.min.css" integrity="sha256-SEa4XYAHihTcEP1f5gARTB2K26Uk8PsndQYHQC1f4jU=" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
-    <!--EXTERNAL STYLES END-->
+    {{ end }}
     <!--STYLES-->
-    <link rel="stylesheet" href="/css/style-acjvgth7p01vbqypn6z7ko7lnhnmwwyzhqvwfagtqdgukft6vx4jy5zyva.min.css" />
-    <link rel="stylesheet" href="/css/mco-style.css">
+    {{ $styles := slice }}
+    {{ range slice "css/fonts.css" "css/font-awesome.css" "css/normalize.css" "css/theme/style-acjvgth7p01vbqypn6z7ko7lnhnmwwyzhqvwfagtqdgukft6vx4jy5zyva.min.css" "css/mco-style.css" }}
+      {{ $styles = $styles | append (resources.Get .) }}
+    {{ end }}
+    {{ with $styles | resources.Concat "bundle/site.css" | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
     <!--STYLES END-->
     {{ range .Site.Params.customCSS }}
       {{ if isset . "href" }}

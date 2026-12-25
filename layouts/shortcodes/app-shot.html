@@ -1,0 +1,5 @@
+{{- /* The address of an app's screenshot (static/img/apps/<app>.jpg) with smaller copies, for the
+       Apps page. Goes inside the img tag, in place of src: app-shot "chess" in shortcode brackets. */ -}}
+{{- $src := printf "/img/apps/%s.jpg" (.Get 0) -}}
+src="{{ $src }}" srcset="{{ partial "img-srcset.html" (dict "src" $src "widths" (slice 400 800)) }}" sizes="(min-width: 830px) 500px, calc(100vw - 42px)"
+{{- /* no newline after this */ -}}

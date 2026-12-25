@@ -12,6 +12,7 @@ collection of small, free [web apps](https://mco.dev/apps) I've built.
 - `apps/proto/<app>/`: prototypes, also served at `mco.dev/<app>/` but not listed on the Apps page.
   Three of them (`djam`, `lmt`, `migal`) are plain folders in this repo, not submodules.
 - `static/`: images, styles and other files, copied to the site as they are
+- `assets/css/`: styles that the build joins with those in `static/css` and the theme into one file
 - `data/links.yaml`: the short links listed at [mco.dev/links](https://mco.dev/links)
 - `layouts/`, `themes/tranquilpeak/`: the site's templates and theme
 - `scripts/`: checks and steps that run as part of the build
