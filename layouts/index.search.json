@@ -1,7 +1,7 @@
 {{- /* What the home page's search box looks through, published as /search.json and read by
        static/js/search.js. One entry for each published post and page, then one for each app,
        taken from its card on the Apps page. Unlisted pages ([_build] list = "never") aren't in
-       Site.RegularPages, so they stay out. Must work in Hugo 0.69, which Netlify uses.
+       Site.RegularPages, so they stay out.
        t: title, u: address, d: date, k: category or kind, g: tags, x: text. */ -}}
 {{- $items := slice -}}
 {{- range .Site.RegularPages -}}
@@ -14,7 +14,7 @@
       {{- $html = replaceRE `(?i)(</?(p|div|li|ul|ol|h[1-6]|t[dhr]|br|hr|pre|blockquote|footer|figcaption)[ />])` " $1" $html -}}
       {{- $text = $html | plainify | htmlUnescape -}}
     {{- end -}}
-    {{- $text = printf "%s %s %s" (.Params.subtitle | default "") (.Params.summary | default "" | plainify) $text -}}
+    {{- $text = printf "%s %s %s" (.Params.subtitle | default "") (.RawSummary | default "" | plainify) $text -}}
     {{- $text = trim (replaceRE `\s+` " " $text) " " -}}
     {{- $date := "" -}}{{- if not .Date.IsZero -}}{{- $date = .Date.Format "2006-01-02" -}}{{- end -}}
     {{- $kind := "Page" -}}{{- with .Params.categories -}}{{- $kind = index . 0 -}}{{- end -}}

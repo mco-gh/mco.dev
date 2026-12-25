@@ -7,10 +7,10 @@
         </a>
 <!--
         <h4 class="sidebar-profile-name">
-          {{ $.Site.Author.name }}<br>
+          {{ $.Site.Params.author.name }}<br>
           <a style="font-size: 2.5rem; color: white" href="/">mco.dev</a>
         </h4>
-        {{ with $.Site.Author.bio }}
+        {{ with $.Site.Params.author.bio }}
           <h5 class="sidebar-profile-bio">{{ . | markdownify }}</h5>
         {{ end }}
 -->

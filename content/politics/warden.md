@@ -2,6 +2,7 @@
 categories = ["Politics"]
 tags = ["Death Penalty", "Prisons", "Criminal Justice", "Interviews"]
 title= "Warden/Executioner Interview"
+url = "/warden/executioner-interview/"
 date = "2020-07-22"
 coverImage = "/img/jones.png"
 +++
