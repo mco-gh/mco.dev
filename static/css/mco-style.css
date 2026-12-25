@@ -29,8 +29,8 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
   box-shadow: inset 4px 0 0 rgba(255, 255, 255, 0.9);
 }
 
-/* Menu text: slightly larger than the theme's 1.5rem. */
-#sidebar[data-behavior="2"] ul.sidebar-buttons li.sidebar-button .sidebar-button-link .sidebar-button-desc { font-size: 1.6rem; }
+/* Menu text: larger than the theme's 1.5rem. */
+#sidebar[data-behavior="2"] ul.sidebar-buttons li.sidebar-button .sidebar-button-link .sidebar-button-desc { font-size: 1.7rem; }
 
 /* Sidebar logo: the wide "mco" wordmark (static/img/mco-wordmark.png) instead of the theme's round
    picture, on a white card so the teal "m" stands out from the teal sidebar. */
