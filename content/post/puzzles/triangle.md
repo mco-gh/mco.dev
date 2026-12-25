@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Geometry", "Optical Illusions"]
 date = "2021-04-11"
 title = "Something doesn't add up here"
 coverImage = "/img/triangle.jpg"

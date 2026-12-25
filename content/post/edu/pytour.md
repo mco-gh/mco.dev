@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Python", "Programming", "Books", "Learning"]
 title = "My Favorite Books for Beginning Python Students"
 date = "2020-06-14"
 coverImage = "/img/pytour.jpg"

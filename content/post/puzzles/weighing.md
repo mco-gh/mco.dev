@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Math Puzzles"]
 date = "2022-03-06"
 title = "Weighing Your Options"
 coverImage = "/img/weighing.jpg"

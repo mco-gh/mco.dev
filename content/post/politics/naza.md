@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza", "Movie review", "Naza"]
+tags = ["Movie Reviews", "Documentaries", "Israel", "Palestine", "Gaza", "Genocide", "Holocaust"]
 title= "Movie Review: Naza"
 date = "2026-10-17"
 coverImage = "/img/naza.png"

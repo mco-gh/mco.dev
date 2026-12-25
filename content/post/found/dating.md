@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Online Dating"]
+tags = ["Online Dating", "Gender", "Psychology", "Data Analysis"]
 title= "An Experiment in Online Dating"
 date = "2020-11-26"
 coverImage = "/img/dating.jpg"

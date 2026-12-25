@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza", "Genocide"]
+tags = ["Israel", "Palestine", "Gaza", "Genocide", "Apartheid", "Google", "Cloud Computing", "Open Letters"]
 title= "Open Letter to Sundar Pichai"
 date = "2024-04-13"
 coverImage = "/img/nimbus.jpg"

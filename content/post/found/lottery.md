@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Lottery"]
+tags = ["Lottery", "Gambling", "Math", "Retirement"]
 title = "Hacking the Lottery"
 date = "2020-10-01"
 coverImage = "/img/lottery.png"

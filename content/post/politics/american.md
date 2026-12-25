@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Original Poems", "Israel", "Palestine", "Gaza", "US Politics", "War"]
 title= "The American Way"
 date = "2024-01-18"
 coverImage = "/img/american.jpg"

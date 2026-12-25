@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Puddles Pity Party", "Covers", "Live Music", "Music", "Edinburgh Fringe"]
 title = "Puddles Pity Party"
 date = "2025-05-04"
 coverImage = "/img/puddles.jpg"

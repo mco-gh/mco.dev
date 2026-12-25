@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["2020"]
+tags = ["Google", "Search", "Covid-19", "Beatles"]
 title= "The Year in Search 2020"
 date = "2020-12-09"
 coverImage = "/img/sunrise.jpg"

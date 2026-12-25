@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["edu"]
+tags = ["Learning", "Programming", "Machine Learning", "Web Development"]
 title = "How to Learn"
 date = "2017-03-30"
 coverImage = "/img/learning.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Math Puzzles", "Job Interviews"]
 date = "2011-03-25"
 title = "Measuring Mystery"
 subtitle = "Classic interview question in the Aha! category"

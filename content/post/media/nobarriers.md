@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Documentaries"]
+tags = ["Documentaries", "Short Films", "Disability", "Mountain Climbing"]
 title = "No Barriers"
 date = "2021-03-06"
 coverImage = "/img/nobarriers.png"

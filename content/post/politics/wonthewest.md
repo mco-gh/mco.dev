@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Propaganda", "History", "Media Bias"]
 title= "How Israel Won the West"
 date = "2024-10-27"
 coverImage = "/img/wonthewest.png"

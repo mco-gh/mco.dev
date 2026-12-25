@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Vision"]
+tags = ["Vision", "Color", "Neuroscience", "Science"]
 title= "Our Eyes Can't Focus on Blue"
 date = "2021-08-15"
 coverImage = "/img/blue.jpg"

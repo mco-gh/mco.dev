@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["PPE"]
+tags = ["South Pole", "Travel"]
 title= "Dumbest PPE Ever"
 date = "2021-01-24"
 draft = true

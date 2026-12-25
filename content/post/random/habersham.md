@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["drinking"]
+tags = ["Short Stories", "Addiction", "Alcohol", "Covid-19"]
 title = "Drowning Out a Pandemic with Alcohol"
 date = "2022-07-10"
 coverImage = "/img/habersham.png"

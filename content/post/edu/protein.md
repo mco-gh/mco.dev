@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["AI, Science"]
+tags = ["AI", "Science", "Biology", "Medicine", "Google"]
 title = "The biggest medical breakthrough you might not have heard about"
 date = "2024-11-30"
 coverImage = "/img/protein.jpg"

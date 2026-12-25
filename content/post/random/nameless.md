@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Feynman"]
+tags = ["Richard Feynman", "Physics", "Life Advice"]
 title = "Do Not Remain Nameless"
 date = "2020-07-13"
 coverImage = "/img/feynman.jpg"

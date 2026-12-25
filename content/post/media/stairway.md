@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Led Zeppelin", "Covers", "Live Music", "Rock Music", "Music"]
 title = "Stairway to Heaven"
 date = "2024-11-10"
 coverImage = "/img/stairway.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["learning"]
+tags = ["Learning", "Curiosity", "Lists"]
 title= "Curious Things"
 date = "2020-12-31"
 coverImage = "/img/learnings.jpg"

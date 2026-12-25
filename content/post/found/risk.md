@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Lottery"]
+tags = ["Covid-19", "Risk", "Humor", "Comics", "Data Visualization"]
 title = "Covid vs. non-Covid Risk"
 date = "2020-10-02"
 coverImage = "/img/risk.jpg"

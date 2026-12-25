@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video", "documentary"]
+tags = ["Movie Reviews", "Documentaries", "Russia", "Ukraine", "Propaganda", "Schools", "Authoritarianism"]
 title = "Movie Review: Mr. Nobody Against Putin"
 date = "2025-10-03"
 coverImage = "/img/nobody.png"

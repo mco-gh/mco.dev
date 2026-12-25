@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Elections"]
+tags = ["Elections", "US Politics", "Joe Biden", "Trump", "Data Analysis", "Arizona"]
 title= "Biden Will Win Arizona by 2.3%"
 date = "2020-11-05"
 coverImage = "/img/az.jpg"

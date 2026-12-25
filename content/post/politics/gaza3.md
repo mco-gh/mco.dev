@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "War", "Statistics", "Hunger"]
 title= "Gaza by the Numbers"
 date = "2024-01-08"
 coverImage = "/img/gaza3.jpg"

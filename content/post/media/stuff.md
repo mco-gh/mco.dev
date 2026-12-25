@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Videos"]
+tags = ["Engineering", "Inventions", "YouTube", "Creativity"]
 title = "Stuff Made Here"
 date = "2022-05-21"
 coverImage = "/img/stuff.png"

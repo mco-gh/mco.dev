@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Life"]
+tags = ["Happiness", "Life Advice", "Philosophy"]
 title = "The Little Life"
 date = "2025-01-21"
 coverImage = "/img/little.jpg"

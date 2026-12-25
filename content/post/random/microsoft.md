@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["random"]
+tags = ["Microsoft", "Stock Market", "Money", "Mistakes", "Personal"]
 title = "How I Nearly Made $6M in the Stock Market"
 date = "2022-11-19"
 draft = true

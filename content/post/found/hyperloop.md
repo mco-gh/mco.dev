@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["transportation"]
+tags = ["Trains", "Transportation", "Infrastructure", "Climate", "US Politics"]
 title = "NY to SF by Train in Four Hours"
 date = "2020-11-01"
 coverImage = "/img/hyperloop.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Risk"]
+tags = ["Risk", "Decision Making", "Life Advice"]
 title = "Worst Case Scenarios"
 date = "2020-10-12"
 coverImage = "/img/worstcase.jpg"

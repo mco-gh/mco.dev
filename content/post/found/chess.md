@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Chess"]
+tags = ["Chess", "Learning", "Aging", "Parenting", "Neuroscience"]
 title = "Learning Chess at Four and Forty"
 date = "2020-11-22"
 coverImage = "/img/maya-chess.png"

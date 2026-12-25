@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Covid-19"]
+tags = ["Covid-19", "Hospitals", "Medicine", "Animation", "Short Films"]
 title= "ER Diary"
 date = "2020-12-01"
 coverImage = "/img/covid.jpg"

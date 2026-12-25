@@ -1,7 +1,7 @@
 +++
 description = ""
 summary = "I'm an American software engineer based in London. My mission is building tools, tutorials, and online courses to help make computing, mathematics, and data science more accessible and more inclusive."
-tags = ["me"]
+tags = ["Personal", "Software Engineering", "Teaching"]
 title = "About Marc"
 url = "/about"
 layout = "about"

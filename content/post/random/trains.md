@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "Random"]
+tags = ["Trains", "Travel", "USA", "Storytelling"]
 title = "Seeing America by Train"
 date = "2024-09-15"
 coverImage = "/img/trains.jpg"

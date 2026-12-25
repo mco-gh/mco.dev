@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["medicine"]
+tags = ["Medicine", "Hospitals", "Statistics"]
 title = "Why July is a Bad Time to Get Sick"
 date = "2022-11-19"
 coverImage = "/img/july.jpg"

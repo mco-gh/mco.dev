@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Math Puzzles", "Martin Gardner"]
 date = "2021-12-12"
 title = "Perilous Pills"
 subtitle = "A matter of life or death"

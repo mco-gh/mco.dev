@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Lists"]
+tags = ["Friendship", "Psychology", "Anthropology", "Social Connection"]
 title= "How many real friends do you have?"
 date = "2022-04-10"
 coverImage = "/img/dunbar.jpg"

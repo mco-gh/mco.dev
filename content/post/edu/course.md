@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Courses", "Python", "Programming", "Teaching", "Diversity"]
 title = "Free Course: Practical Python Programming for Everyone"
 date = "2020-07-21"
 coverImage = "/img/workspace.jpg"

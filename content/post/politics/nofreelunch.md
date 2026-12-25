@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Google"]
+tags = ["Google", "Open Letters", "Inequality", "Hunger", "Philanthropy"]
 title= "No Free Lunch"
 date = "2021-03-07"
 coverImage = "/img/nofreelunch.jpg"

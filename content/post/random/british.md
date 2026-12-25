@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["English"]
+tags = ["British English", "Language", "English", "Words", "UK", "Humor"]
 title = "Learning to Speak English - Seven Strange British Sayings"
 date = "2009-05-30"
 coverImage = "/img/british.jpg"

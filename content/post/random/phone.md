@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags= ["smartphones"]
+tags = ["Smartphones", "Attention", "Digital Minimalism", "Open Letters", "Personal"]
 title = "It's Not You, It's Me"
 date = "2020-07-25"
 coverImage = "/img/phone.jpg"

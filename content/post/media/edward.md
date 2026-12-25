@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["book"]
+tags = ["Book Reviews", "Books", "Children's Books", "Parenting", "Reading"]
 title = "The Miraculous Journey of Edward Tulane"
 date = "2009-01-04"
 coverImage = "/img/edward.jpg"

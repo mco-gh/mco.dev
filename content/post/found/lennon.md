@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Beatles"]
+tags = ["John Lennon", "Beatles", "Music History"]
 title= "John Lennon's Last Day"
 date = "2021-01-02"
 coverImage = "/img/lennon.jpg"

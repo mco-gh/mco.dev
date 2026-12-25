@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Data"]
+tags = ["Statistics", "Data Analysis", "Critical Thinking"]
 title= "Catalog of Common Statistical Fallacies"
 date = "2020-08-31"
 coverImage = "/img/fallacies.png"

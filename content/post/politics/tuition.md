@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["College", "Tuition"]
+tags = ["College", "Tuition", "Philanthropy", "US Politics"]
 title= "Tuition Free"
 date = "2024-02-27"
 coverImage = "/img/tuition.png"

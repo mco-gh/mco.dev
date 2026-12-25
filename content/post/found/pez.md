@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["history"]
+tags = ["History", "Candy", "Business", "Design"]
 title= "The Story of Pez"
 date = "2020-12-17"
 coverImage = "/img/pez.jpg"

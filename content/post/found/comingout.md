@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["gay"]
+tags = ["LGBTQ", "Identity"]
 title = "What Does Coming Out Mean?"
 date = "2020-10-26"
 coverImage = "/img/comingout.jpg"

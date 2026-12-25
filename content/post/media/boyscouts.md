@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Documentaries"]
+tags = ["Documentaries", "Short Films", "Sexual Abuse", "Boy Scouts"]
 title = "Victim Silencing"
 date = "2021-02-21"
 coverImage = "/img/boyscouts.jpg"

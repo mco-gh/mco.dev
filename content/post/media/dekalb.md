@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Videos"]
+tags = ["Short Films", "School Shootings", "Gun Violence"]
 title = "DeKalb Elementary"
 date = "2022-10-15"
 coverImage = "/img/dekalb.png"

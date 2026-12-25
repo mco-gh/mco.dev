@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Words"]
+tags = ["Words", "Language", "English", "Lists"]
 title= "Twelve Anomalous Words"
 date = "2020-07-21"
 coverImage = "/img/dictionary.jpg"

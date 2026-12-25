@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Fear"]
+tags = ["Fear", "Psychology", "Short Films"]
 title = "Could you do this?"
 date = "2020-10-09"
 coverImage = "/img/divingboard.webp"

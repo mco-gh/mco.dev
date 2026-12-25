@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music"]
+tags = ["Chrissie Hynde", "Joe Strummer", "Lyrics", "Music", "Rock Music"]
 title = "Biker"
 date = "2020-03-26"
 coverImage = "img/strummer.png"

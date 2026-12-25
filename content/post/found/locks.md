@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Locks"]
+tags = ["Locks", "Engineering", "YouTube"]
 title= "Unpickable Lock"
 date = "2020-11-28"
 coverImage = "/img/locks.jpg"

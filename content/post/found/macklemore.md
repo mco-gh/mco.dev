@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["History"]
+tags = ["Macklemore", "Tiny Desk", "Live Music", "Hip Hop", "Music"]
 title = "Macklemore on the Tiny Desk"
 date = "2020-09-30"
 coverImage = "/img/macklemore.png"

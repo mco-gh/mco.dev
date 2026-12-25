@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music"]
+tags = ["Spotify", "Playlists", "Music"]
 title = "My 2016 Spotify Playlist"
 date = "2016-12-31"
 thumbnailImage = "/img/spotify16.png"

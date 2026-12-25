@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Videos"]
+tags = ["Documentaries", "Short Films", "Veterans", "PTSD", "Islamophobia"]
 title = "From Darkness to Light"
 date = "2022-11-26"
 coverImage = "/img/gates.png"

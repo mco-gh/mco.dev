@@ -1,5 +1,5 @@
 +++ categories = ["Education"]
-tags = ["edu"]
+tags = ["Schools", "Literacy", "Inequality", "Data Visualization"]
 title = "Most of the world gets a terrible education"
 date = "2022-08-28"
 coverImage = "/img/quality.jpg"

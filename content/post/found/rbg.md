@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Heroes"]
+tags = ["Ruth Bader Ginsburg", "Supreme Court", "Documentaries", "Feminism", "US Politics"]
 title = "RBG"
 date = "2020-09-21"
 coverImage = "/img/rbg.jpg"

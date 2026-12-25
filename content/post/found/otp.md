@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Security"]
+tags = ["Security", "Two-Factor Authentication", "Algorithms"]
 title= "How Time-Based One-Time Passwords Work"
 date = "2020-09-01"
 coverImage = "/img/otp.jpg"

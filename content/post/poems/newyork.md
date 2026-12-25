@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Original Poems", "New York City"]
 title = "New York"
 date = "2018-12-29"
 coverImage = "/img/newyork.jpg"

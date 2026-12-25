@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Original Poems", "Limericks", "Programming", "Humor"]
 title = "Nerdy Limericks"
 date = "2021-04-05"
 coverImage = "/img/nerdy.jpg"

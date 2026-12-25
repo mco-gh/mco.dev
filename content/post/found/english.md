@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Language"]
+tags = ["Writing", "Careers", "Communication", "Language"]
 title= "What you should study"
 date = "2020-08-26"
 coverImage = "/img/english.jpg"

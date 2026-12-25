@@ -1,6 +1,6 @@
 +++  
 categories = ["Poems"]  
-tags = []  
+tags = ["Original Poems", "Humor", "Software Engineering", "UK"]  
 title = "The Road to Alaska"  
 date = "2009-06-20"  
 coverImage = "/img/alaska.jpg"  

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["books"]
+tags = ["Book Reviews", "Books", "Startups", "Silicon Valley", "Aging"]
 title = "Coming of Age in Silicon Valley"
 date = "2017-03-29"
 coverImage = "/img/disrupted.jpg"

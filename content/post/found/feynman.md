@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Feynman"]
+tags = ["Richard Feynman", "Learning", "Life Advice", "Lists"]
 title = "Read Everyday"
 date = "2020-10-23"
 coverImage = "/img/feynman2.png"

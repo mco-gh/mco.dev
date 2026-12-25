@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Music"]
+tags = ["Karen O", "Willie Nelson", "Covers", "Music"]
 title = "Under Pressure"
 date = "2020-10-29"
 coverImage = "img/pressure.jpg"

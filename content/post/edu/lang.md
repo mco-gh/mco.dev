@@ -1,6 +1,6 @@
 +++
 categories = ["education"]
-tags = ["languages"]
+tags = ["Language Learning", "Language", "Neuroscience", "Research"]
 title = "Language Learning has an Expiration Date"
 date = "2020-10-10"
 coverImage = "/img/maya-chess.png"

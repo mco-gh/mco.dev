@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Zionism", "Antisemitism", "Nakba", "Judaism"]
 title= "Is Anti-Zionism Antisemitic?"
 date = "2024-03-09"
 coverImage = "/img/antizionism.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Productivity"]
-tags = ["Pomodoro", "Productivity"]
+tags = ["Pomodoro", "Productivity", "Focus", "Time Management"]
 title = "My Favorite Productivity Tool"
 date = "2024-11-23"
 coverImage = "/img/pomodoro.jpg"

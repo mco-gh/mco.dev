@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags= ["Science", "Art"]
+tags = ["Original Poems", "Science", "Art", "Astronomy", "Love"]
 title= "The Artist and the Scientist"
 date = "2026-05-23"
 coverImage = "/img/artist.png"

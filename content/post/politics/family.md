@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza", "family"]
+tags = ["Israel", "Palestine", "Gaza", "Family", "Judaism", "Indoctrination", "Personal"]
 title= "How I lost my family"
 date = "2026-11-27"
 coverImage = "/img/family.jpg"

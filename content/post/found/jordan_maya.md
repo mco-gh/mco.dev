@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Personal"]
+tags = ["Family", "Photography", "Personal"]
 title= "Cousins Reenact Photo After 20 Years"
 date = "2020-08-10"
 coverImage = "/img/jordan_maya.png"

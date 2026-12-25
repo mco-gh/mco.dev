@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video", "documentary"]
+tags = ["Short Films", "Animation", "Aging", "Friendship"]
 title = "You can't die without learning how to swim"
 date = "2025-11-01"
 coverImage = "/img/madeleine.png"

@@ -1,6 +1,6 @@
 +++
 description = ""
-tags = ["apps"]
+tags = ["Apps", "Web Development", "AI"]
 title = "Apps"
 url = "/apps"
 showMeta = false

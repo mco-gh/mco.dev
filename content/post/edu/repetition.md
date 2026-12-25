@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Learning", "Memory", "Psychology"]
 title = "Repetition and Learning"
 date = "2020-06-11"
 coverImage = "/img/notebook2.jpg"

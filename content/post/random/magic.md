@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "Writing"]
+tags = ["Journaling", "Writing", "Mental Health", "Research", "Psychology"]
 title = "As close to magic as you can get"
 date = "2025-06-14"
 coverImage = "/img/writing2.jpg"

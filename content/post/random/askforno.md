@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "Random"]
+tags = ["Communication", "Productivity", "Careers", "Decision Making"]
 title = "Ask For No"
 date = "2025-02-23"
 coverImage = "/img/askforno.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Negotition", "Random"]
+tags = ["Negotiation", "Careers", "Job Interviews", "Money"]
 title = "You Have More Power Than You Realize"
 date = "2025-04-06"
 coverImage = "/img/power.png"

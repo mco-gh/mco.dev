@@ -1,6 +1,6 @@
 +++
 categories = ["Data"]
-tags = ["cloud"]
+tags = ["Google Cloud", "Cloud Storage", "Data Engineering", "Wikipedia", "Tutorials"]
 title = "Getting Your Foot in the Door"
 subtitle = "Moving Data to the Google Cloud"
 date = "2019-09-13"

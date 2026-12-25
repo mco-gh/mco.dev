@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["personal"]
+tags = ["Mothers", "Grief", "Mental Illness", "Personal"]
 title = "Another brick in the wall"
 date = "2022-05-14"
 coverImage = "/img/mom2.png"

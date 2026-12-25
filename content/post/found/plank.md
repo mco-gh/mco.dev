@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["art"]
+tags = ["Animation", "Short Films", "Relaxation"]
 title = "Plank"
 date = "2021-03-21"
 coverImage = "/img/plank.png"

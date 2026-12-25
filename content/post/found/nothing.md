@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["nothing"]
+tags = ["Death", "Philosophy", "Alan Watts", "Animation", "Short Films"]
 title = "Think of Nothing"
 date = "2020-11-18"
 coverImage = "/img/nothing.jpg"

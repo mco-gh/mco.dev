@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Hostages", "Prisons", "Human Rights"]
 title= "Free the Hostages"
 date = "2025-04-21"
 coverImage = "/img/hostages.jpg"

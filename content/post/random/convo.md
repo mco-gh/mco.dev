@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["conversation"]
+tags = ["Conversation", "Communication", "Social Skills"]
 title = "Neither a Giver Nor a Taker Be"
 date = "2023-03-05"
 coverImage = "/img/convo.jpg"

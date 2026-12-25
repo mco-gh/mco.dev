@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Apartheid", "Law", "Human Rights", "Judaism"]
 title= "Is Israel an Apartheid State?"
 date = "2024-03-13"
 coverImage = "/img/apartheid.jpg"

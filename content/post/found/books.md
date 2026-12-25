@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["books"]
+tags = ["Books", "Ebooks", "Publishing", "Reading"]
 title= "Death of Books Greatly Exaggerated"
 date = "2020-09-13"
 coverImage = "/img/door.jpg"

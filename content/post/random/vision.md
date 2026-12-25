@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "vision", "blindness"]
+tags = ["Blindness", "Vision", "Disability", "YouTube", "Neuroscience"]
 title = "Do blind people understand vision?"
 date = "2025-10-13"
 coverImage = "/img/vision.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = []
+tags = ["Schools", "Social Skills", "Empathy", "Bullying", "Parenting"]
 date = "2011-01-23"
 title = "Why Don't We Teach Social Skills?"
 coverImage = "/img/skills.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "List"]
+tags = ["Lists", "Happiness", "Life Advice"]
 title = "Life's Luxuries"
 date = "2026-09-06"
 coverImage = "/img/list.png"

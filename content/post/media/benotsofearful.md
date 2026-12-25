@@ -1,6 +1,6 @@
 +++  
 categories = ["Media"]  
-tags = ["music"]  
+tags = ["Bill Fay", "Lyrics", "Music"]  
 title = "Be Not So Fearful"  
 date = "2019-01-17"  
 coverImage = "img/benotsofearful.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["startups"]
+tags = ["Startups", "Business", "Food"]
 title= "The Great Ice Cream Meltdown"
 date = "2021-02-14"
 coverImage = "/img/icecream.jpg"

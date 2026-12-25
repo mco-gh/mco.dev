@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["language"]
+tags = ["Words", "Language", "English", "Wikipedia"]
 title= "I Feel Gruntled Today"
 date = "2020-09-08"
 coverImage = "/img/unpaired.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["coding"]
+tags = ["Programming", "Learning", "Careers"]
 title = "Should everyone learn to code?"
 date = "2021-05-09"
 coverImage = "/img/python.jpg"

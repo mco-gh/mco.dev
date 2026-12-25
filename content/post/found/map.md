@@ -1,6 +1,6 @@
 +++
 categories = ["Data"]
-tags = ["wikipedia", "maps"]
+tags = ["Wikipedia", "Maps", "Data Visualization"]
 title = "Most Wikipedia'd Near You"
 date = "2020-09-22"
 coverImage = "/img/map.png"

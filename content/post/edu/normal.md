@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Statistics", "Probability", "Math", "Google Sheets", "Tutorials"]
 title = "Simulating a Normal Distribution in Google Sheets"
 date = "2022-02-06"
 coverImage = "/img/normal.png"

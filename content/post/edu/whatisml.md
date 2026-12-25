@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["ai"]
+tags = ["Machine Learning", "AI", "Language", "Tutorials"]
 title = "Machine Learning Explained in Three Easy Steps"
 date = "2024-11-02"
 coverImage = "/img/whatisml.png"

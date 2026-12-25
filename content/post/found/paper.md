@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Hobbies"]
+tags = ["Paper Airplanes", "Hobbies", "Engineering", "Physics"]
 title= "Paper Airplane Engineering"
 date = "2020-09-05"
 coverImage = "/img/paper.jpg"

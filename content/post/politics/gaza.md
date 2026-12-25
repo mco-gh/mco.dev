@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Genocide", "Judaism", "Human Rights", "War"]
 title= "Not In My Name"
 date = "2023-10-30"
 coverImage = "/img/gaza.jpg"

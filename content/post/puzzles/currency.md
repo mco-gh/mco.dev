@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = ["algebra"]
+tags = ["Math Puzzles", "Algebra"]
 date = "2022-11-12"
 title = "Don't get ripped off on Zog"
 coverImage = "/img/currency.jpg"

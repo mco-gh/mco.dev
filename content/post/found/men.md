@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["gender"]
+tags = ["Gender", "Feminism", "Domestic Violence", "Sexism"]
 title= "Men Are Ruining Everything"
 date = "2020-09-10"
 coverImage = "/img/men.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Alicia Keys", "Tiny Desk", "Live Music", "Music"]
 title = "Alicia Keys at the Tiny Desk"
 date = "2024-09-30"
 coverImage = "/img/alicia.png"

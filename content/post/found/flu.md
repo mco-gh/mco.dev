@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["History"]
+tags = ["Pandemics", "History", "Medicine", "Covid-19"]
 title = "The Spanish Flu Pandemic of 1918"
 date = "2020-09-29"
 coverImage = "/img/flu.jpg"

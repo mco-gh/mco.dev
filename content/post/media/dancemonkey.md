@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Music"]
+tags = ["Piano", "Covers", "Street Performers", "Music", "London"]
 title = "Dance Monkey"
 date = "2020-10-07"
 coverImage = "img/dancemonkey.png"

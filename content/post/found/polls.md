@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Polling", "Elections"]
+tags = ["Polling", "Elections", "US Politics", "Statistics"]
 title = "What Went Wrong in 2016?"
 date = "2020-10-24"
 coverImage = "/img/polls.jpg"

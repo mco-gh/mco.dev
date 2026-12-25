@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["movie"]
+tags = ["Movie Reviews", "Documentaries", "Electric Cars", "Environment", "California"]
 title = "Who Killed the Electric Car?"
 date = "2009-12-28"
 coverImage = "/img/electric.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Beatles", "Google Earth", "Maps", "Music"]
 title = "Here, There, and Everywhere"
 date = "2021-06-20"
 coverImage = "/img/beatles.jpg"

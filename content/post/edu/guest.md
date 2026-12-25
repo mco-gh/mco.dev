@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["talks"]
+tags = ["Talks", "Teaching", "Data Science", "Programming", "Diversity"]
 title = "Join the Computing Revolution!"
 date = "2020-06-02"
 coverImage = "/img/class.jpg"

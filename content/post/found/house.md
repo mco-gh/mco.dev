@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["House"]
+tags = ["Architecture", "Design", "Norway"]
 title= "I want to live here"
 date = "2020-12-03"
 coverImage = "/img/house.jpg"

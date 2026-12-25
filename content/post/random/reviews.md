@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["reviews"]
+tags = ["Google", "Humor", "Internet", "Product Reviews"]
 title = "Reviewing our Reviews"
 date = "2023-01-08"
 coverImage = "/img/reviews.webp"

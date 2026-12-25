@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Immune System", "Biology", "Medicine", "Science"]
 title = "You Are Immune to Everything"
 date = "2021-11-07"
 coverImage = "/img/immune.png"

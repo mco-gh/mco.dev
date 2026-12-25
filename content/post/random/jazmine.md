@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["culture"]
+tags = ["Japan", "Identity", "Culture", "Childhood", "Interviews"]
 title = "Are you Japanese or English?"
 date = "2023-01-29"
 coverImage = "/img/jazmine.png"

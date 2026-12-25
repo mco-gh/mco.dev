@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Pandemic"]
+tags = ["Covid-19", "College"]
 title = "University of Chaos"
 date = "2020-10-14"
 coverImage = "/img/uva.jpg"

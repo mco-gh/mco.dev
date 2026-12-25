@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = []
+tags = ["Teaching", "Prisons", "Criminal Justice", "Programming", "Volunteering", "Personal"]
 title = "A Second Chance - Helping Prisoners Learn New Skills"
 date = "2017-12-17"
 coverImage = "/img/code4k.jpg"

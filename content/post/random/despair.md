@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Japan", "Tokyo"]
+tags = ["Tokyo", "Japan", "Trains", "Travel"]
 title = "Getting Stuck at a \"Station of Despair\" in Tokyo"
 date = "2025-02-08"
 coverImage = "/img/despair.png"

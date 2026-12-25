@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Soothing"]
+tags = ["Design", "Icons", "Crowdsourcing"]
 title= "Crowd Sourced Icons - the Noun Project"
 date = "2020-09-03"
 coverImage = "/img/noun.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["chess", "AI"]
+tags = ["Chess", "AI", "Machine Learning", "Computer Chess"]
 title = "Chess and Intelligence"
 date = "2017-04-04"
 coverImage = "/img/chess-and-computers.jpg"

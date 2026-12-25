@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Video"]
+tags = ["Street Performers", "Dance", "Music", "New York City"]
 title= "Subway Dancer"
 date = "2021-05-16"
 coverImage = "/img/subway.png"

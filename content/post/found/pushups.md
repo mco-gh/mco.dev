@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Health", "Fitness"]
+tags = ["Fitness", "Exercise", "Health", "Statistics"]
 title= "Can you do 40 pushups?"
 date = "2020-12-06"
 coverImage = "/img/pushups.jpg"

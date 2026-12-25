@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Tides", "Time-Lapse", "Short Films", "Nature", "France"]
 title = "Time and Tide Wait for No Man"
 date = "2021-08-01"
 coverImage = "/img/tides.jpg"

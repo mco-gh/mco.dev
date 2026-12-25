@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Speed"]
+tags = ["Skateboarding", "Extreme Sports", "Switzerland"]
 title= "Need for Speed"
 date = "2021-08-29"
 coverImage = "/img/speed.jpg"

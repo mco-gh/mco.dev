@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Addiction"]
+tags = ["Addiction", "Opioids", "Grief", "Parenting"]
 title= "Revive"
 date = "2021-09-05"
 coverImage = "/img/revive.jpg"

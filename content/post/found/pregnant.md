@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Pregnancy"]
+tags = ["Pregnancy", "Covid-19", "Parenting"]
 title = "Pandemic Pregnancies"
 date = "2020-10-11"
 coverImage = "/img/pregnant.jpg"

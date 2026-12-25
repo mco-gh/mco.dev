@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Algebra", "Martin Gardner"]
 date = "2010-11-19"
 title = "How Much Does a Brick Weigh?"
 subtitle = "From the fertile mind of the late, legendary puzzle master Martin Gardner"

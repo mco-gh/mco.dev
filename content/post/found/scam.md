@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["scam"]
+tags = ["Scams", "Crowdfunding", "Crime"]
 title = "GoFraudMe"
 date = "2020-10-25"
 coverImage = "/img/scam.jpg"

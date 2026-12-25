@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Memory"]
+tags = ["Memory", "Art", "Creativity", "Short Films", "Identity"]
 title = "The Impermanence of Memory"
 date = "2025-01-05"
 coverImage = "/img/memory.png"

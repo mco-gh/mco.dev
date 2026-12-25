@@ -1,6 +1,6 @@
 +++
 description = "What mco.dev and its apps store, what they send, and where it goes."
-tags = ["me"]
+tags = ["Privacy"]
 title = "Privacy"
 url = "/privacy"
 showMeta = false

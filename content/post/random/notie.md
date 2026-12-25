@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["random"]
+tags = ["Bell Labs", "Google", "Careers", "Programming", "Technology", "Personal"]
 title = "No Tie, No Problem"
 date = "2011-08-19"
 coverImage = "/img/notie.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video", "music"]
+tags = ["Led Zeppelin", "Rock Music", "Live Music", "Covers", "Music", "Music History"]
 title = "Before They Were Huge"
 date = "2025-06-07"
 coverImage = "/img/babe.png"

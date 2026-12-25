@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["sauce"]
+tags = ["Food", "Cooking", "Italy", "Family"]
 title = "Secret Sauce"
 date = "2020-11-21"
 coverImage = "/img/sauce.png"

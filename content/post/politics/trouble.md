@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Activism", "Indoctrination", "John Lewis", "Judaism", "Personal"]
 title= "Good Trouble"
 date = "2024-09-01"
 coverImage = "/img/trouble.jpg"

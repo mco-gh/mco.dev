@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Disaster"]
+tags = ["Wildfires", "Disasters", "California", "Climate"]
 title= "California Wildfire Up Close"
 date = "2020-08-20"
 coverImage = "/img/wildfire.png"

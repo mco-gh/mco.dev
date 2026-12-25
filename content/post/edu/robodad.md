@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = []
+tags = ["Math", "Parenting", "Learning", "Apps", "Programming"]
 title = "Introducing Robodad"
 date = "2009-01-04"
 coverImage = "/img/robodad.jpg"

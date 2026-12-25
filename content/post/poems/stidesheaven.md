@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Elliott Smith", "Lyrics", "Music"]
 title = "St. Ides Heaven"
 date = "2018-12-29"
 coverImage = "/img/stidesheaven.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Trivia", "Egypt", "History"]
 date = "2011-02-12"
 title = "Egypt Trivia"
 subtitle = "Can you name these things related to Egypt?"

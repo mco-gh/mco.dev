@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = [""]
+tags = ["Medicine", "Hospitals", "Statistics"]
 title = "Why July is a Bad Time to Get Sick"
 date = "2010-07-08"
 thumbnailImage = "/img/july.png"

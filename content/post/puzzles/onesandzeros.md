@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = ["numbers"]
+tags = ["Math Puzzles", "Number Theory", "Numbers", "Python", "Programming"]
 date = "2022-09-11"
 title = "Ones and Zeros"
 coverImage = "/img/onesandzeros.jpg"

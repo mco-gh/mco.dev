@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Optical Illusion"]
+tags = ["Optical Illusions", "Vision"]
 title= "Amazing Illusion"
 date = "2020-08-21"
 coverImage = "/img/circles.png"

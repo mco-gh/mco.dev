@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["talks"]
+tags = ["Talks", "Teaching", "Cloud Computing", "Python", "Internet", "Careers"]
 title = "My Talks"
 url = "/talks"
 date = "2020-11-01"

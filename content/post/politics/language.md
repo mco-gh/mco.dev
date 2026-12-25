@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Free Speech", "Apartheid", "Antisemitism", "George Orwell", "Jimmy Carter", "Language"]
 title= "1984 Redux"
 date = "2024-04-08"
 coverImage = "/img/language.png"

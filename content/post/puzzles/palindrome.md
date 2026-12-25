@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Palindromes", "Word Puzzles", "Calendars"]
 date = "2011-04-08"
 title = "Palindromically Speaking"
 subtitle = "Palindromes are normally words, but we're going to try to find calendrical palendromes"

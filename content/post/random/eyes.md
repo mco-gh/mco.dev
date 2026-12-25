@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["machine learning"]
+tags = ["Machine Learning", "AI", "Vision", "Explainable AI", "Gender", "Medicine"]
 title = "The Eyes Have It"
 date = "2022-12-03"
 coverImage = "/img/eye.jpg"

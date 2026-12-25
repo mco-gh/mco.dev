@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "Random"]
+tags = ["Security", "Smartphones", "Hacking", "Two-Factor Authentication", "Privacy"]
 title = "More vulnerable than you think"
 date = "2024-09-22"
 coverImage = "/img/vulnerable.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Scrabble"]
+tags = ["Scrabble", "Games", "Language"]
 title= "The Michael Jordan of Scrabble"
 date = "2020-09-06"
 coverImage = "/img/scrabble.jpg"

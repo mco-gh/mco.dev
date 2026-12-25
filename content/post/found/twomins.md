@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["motivation"]
+tags = ["Motivation", "Productivity", "Habits"]
 title = "Getting Started is the Hardest Part"
 date = "2020-10-27"
 coverImage = "/img/twomins.jpg"

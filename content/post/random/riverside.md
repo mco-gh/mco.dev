@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["mental illness"]
+tags = ["Mental Illness", "New York City"]
 title = "The Most Dangerous Building in New York Doesn't Exist"
 date = "2022-09-18"
 coverImage = "/img/riverside.webp"

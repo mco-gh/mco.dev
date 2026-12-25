@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["personal"]
+tags = ["Teachers", "Childhood", "Schools", "Gratitude", "Personal"]
 title = "Reconnecting After Forty Years"
 date = "2010-04-29"
 coverImage = "/img/reconnecting.jpg"

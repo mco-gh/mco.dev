@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["random"]
+tags = ["London", "Architecture", "Inequality"]
 title = "What's going on under London?"
 date = "2021-11-21"
 coverImage = "/img/london3.jpg"

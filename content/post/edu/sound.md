@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Sound", "Physics", "Science"]
 title = "What is sound?"
 date = "2022-12-19"
 coverImage = "/img/sound.jpg"

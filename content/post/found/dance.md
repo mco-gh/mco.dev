@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Dance"]
+tags = ["Dance", "Performance Art"]
 title= "Dancing in Circles"
 date = "2020-08-29"
 coverImage = "/img/dance.jpg"

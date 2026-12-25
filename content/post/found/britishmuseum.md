@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["video"]
+tags = ["Museums", "Colonialism", "History", "Art", "UK"]
 title= "Plundered Treasures in the British Museum"
 date = "2020-08-15"
 coverImage = "/img/britishmuseum.jpg"

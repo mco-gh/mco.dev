@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["Television"]
+tags = ["Fred Rogers", "Television", "Speeches", "US Politics"]
 title = "Mr. Rogers on Educational Television"
 date = "2020-10-17"
 coverImage = "/img/rogers.jpg"

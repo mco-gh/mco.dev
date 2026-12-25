@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Judaism", "Empathy", "Holocaust"]
 title= "What if it was my people?"
 date = "2024-10-23"
 coverImage = "/img/people.webp"

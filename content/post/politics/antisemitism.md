@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Antisemitism", "Zionism", "Free Speech", "Judaism"]
 title= "Some Things That Are NOT Antisemitic"
 date = "2024-02-06"
 coverImage = "/img/antisemitism.jpg"

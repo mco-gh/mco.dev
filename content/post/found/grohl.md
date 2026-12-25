@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Education"]
+tags = ["Teachers", "Schools", "Covid-19", "Dave Grohl"]
 title= "In Defense of Our Teachers"
 date = "2020-07-23"
 coverImage = "/img/grohl.jpg"

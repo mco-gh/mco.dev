@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Covid-19"]
+tags = ["Covid-19", "Family", "Photography", "Fathers"]
 title= "Your Dad's Not Feeling Well"
 date = "2020-09-07"
 coverImage = "/img/notwell.jpg"

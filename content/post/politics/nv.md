@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Elections"]
+tags = ["Elections", "US Politics", "Joe Biden", "Trump", "Data Analysis", "Nevada"]
 title= "Biden Will Win Nevada by 1%"
 date = "2020-11-05"
 coverImage = "/img/nv.jpg"

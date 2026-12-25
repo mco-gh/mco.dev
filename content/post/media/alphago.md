@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Videos"]
+tags = ["AI", "AlphaGo", "Documentaries", "Google", "Games"]
 title = "The Human Side of AI"
 date = "2022-10-23"
 coverImage = "/img/alphago.png"

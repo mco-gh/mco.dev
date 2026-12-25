@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["segregation"]
+tags = ["Segregation", "Racism", "Photography", "History", "Civil Rights", "Seattle"]
 title= "Photographic History of Segregation"
 date = "2020-12-02"
 coverImage = "/img/segregation.jpg"

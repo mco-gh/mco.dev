@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["language"]
+tags = ["Pronouns", "Gender", "Language", "LGBTQ"]
 title = "A Modest Proposal on Pronouns"
 date = "2022-08-28"
 coverImage = "/img/pronouns.jpg"

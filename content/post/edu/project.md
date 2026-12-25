@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["edu"]
+tags = ["Project Management", "Teamwork", "Google", "Software Engineering", "Careers"]
 title = "Effective Projects - Lessons Learned"
 date = "2022-04-16"
 coverImage = "/img/project.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags = ["Pandemic"]
+tags = ["Covid-19", "US Politics", "Journalism"]
 title = "How We Fucked It Up"
 date = "2020-10-05"
 coverImage = "/img/pandemicus.jpg"

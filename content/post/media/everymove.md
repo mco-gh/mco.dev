@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["book"]
+tags = ["Book Reviews", "Books", "Chess", "Business", "Decision Making"]
 title = "Every Move Must Have a Purpose"
 date = "2009-01-04"
 coverImage = "/img/everymove.jpg"

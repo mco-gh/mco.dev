@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Logic Puzzles", "Calculus", "Mount Rainier"]
 date = "2011-05-06"
 title = "This Puzzle has its Ups and Downs"
 subtitle = "Let’s imagine that at noon one day you set out from the base of Mt. Rainier and you reach the summit exactly 24 hours later..."

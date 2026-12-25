@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Movies"]
+tags = ["Documentaries", "Movie Reviews", "Netflix", "Labor", "China", "Recommendations"]
 title = "Best Movie to Stream in 2021"
 date = "2021-01-01"
 coverImage = "/img/factory.jpg"

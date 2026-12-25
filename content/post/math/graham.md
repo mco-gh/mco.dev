@@ -1,6 +1,6 @@
 +++
 categories = ["Math"]
-tags = ["Graham"]
+tags = ["Ron Graham", "Math", "Mathematicians", "Paul Erdos", "Bell Labs", "Tributes"]
 title = "Ron Graham (1935 – 2020)"
 date = "2020-07-14"
 coverImage = "/img/graham.jpg"

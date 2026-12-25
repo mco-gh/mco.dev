@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["reading"]
+tags = ["Reading", "Books", "Attention", "Habits"]
 title = "Make Time to Read"
 date = "2024-11-16"
 coverImage = "/img/reading.jpg"

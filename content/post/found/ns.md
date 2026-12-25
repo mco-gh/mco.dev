@@ -1,6 +1,6 @@
 +++
 categories = ["Productivity"]
-tags = ["Prioritization"]
+tags = ["Productivity", "Focus", "Email", "Writing", "Neal Stephenson"]
 title = "The Power of No"
 date = "2020-10-15"
 coverImage = "/img/ns.jpg"

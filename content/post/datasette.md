@@ -1,6 +1,6 @@
 +++
 description = ""
-tags = ["data"]
+tags = ["Datasette", "SQLite", "SQL", "Databases", "Open Source", "Cloud Run"]
 title = "Datasette"
 +++ 
 

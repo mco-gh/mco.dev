@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["puzzles"]
+tags = ["Rubik's Cube", "Inventions", "Math"]
 title = "Cubic Dude"
 date = "2020-09-17"
 coverImage = "/img/rubik.jpg"

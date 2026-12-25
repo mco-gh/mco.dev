@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["art"]
+tags = ["Art", "Dance", "Covid-19", "Journalism"]
 title= "We Were Born to be Kissed in the Dark"
 date = "2021-03-14"
 coverImage = "/img/kissed.jpg"

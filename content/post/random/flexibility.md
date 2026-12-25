@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["productivity"]
+tags = ["Communication", "Teamwork", "Decision Making", "Personal"]
 date = "2019-04-08"
 title = "On Flexibility"
 coverImage = "/img/flexibility.jpg"

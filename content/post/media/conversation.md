@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["journeys"]
+tags = ["Short Films", "Documentaries", "Snowboarding", "Diversity"]
 title= "A Conversation"
 date = "2021-09-19"
 coverImage = "/img/conversation.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Music"]
+tags = ["Ben Gibbard", "Tiny Desk", "Live Music", "Music"]
 title = "Black Sun"
 date = "2020-11-30"
 coverImage = "/img/blacksun.jpg"

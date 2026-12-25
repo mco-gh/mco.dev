@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["nature", "life"]
+tags = ["Short Films", "Documentaries", "Iceland", "Parenting", "Nature"]
 title = "The Choices We Make"
 date = "2020-11-08"
 coverImage = "/img/unnur.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Data"]
-tags = ["cloud"]
+tags = ["Google Cloud", "Cloud Run", "Firestore", "Serverless", "Programming", "Tutorials"]
 title = "Build Your Own bit.ly"
 subtitle = "with Cloud Run & Firestore"
 date = "2020-05-19"

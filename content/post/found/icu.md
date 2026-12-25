@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["covid"]
+tags = ["Covid-19", "Hospitals"]
 title= ""
 date = "2021-02-28"
 coverImage = "/img/icu.jpg"

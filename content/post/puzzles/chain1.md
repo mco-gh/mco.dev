@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Trivia", "Word Puzzles", "Pop Culture"]
 date = "2022-05-01"
 title = "Chain Gang 1"
 subtitle = "An original trivia quiz with a twist"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["nothing"]
+tags = ["Bell Labs", "Software Bugs", "Programming", "Technology", "History", "Personal"]
 title = "The Big Crash"
 date = "2020-11-19"
 coverImage = "/img/crash.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Music"]
+tags = ["Strand of Oaks", "Live Music", "Music"]
 title = "Bonfire"
 date = "2020-09-26"
 coverImage = "/img/oaks.jpg"

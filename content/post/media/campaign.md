@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["movie"]
+tags = ["Movie Reviews", "Documentaries", "Right to Die", "Booth Gardner", "Parkinson's Disease", "Washington State"]
 title = "The Last Campaign of Governor Booth Gardner"
 date = "2010-06-06"
 thumbnailImage = "/img/campaign.jpg"

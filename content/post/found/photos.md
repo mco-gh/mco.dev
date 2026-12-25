@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Photography"]
+tags = ["Photography", "Instagram", "Santorini"]
 title= "Breathtaking Photography"
 date = "2020-12-04"
 coverImage = "/img/photos.png"

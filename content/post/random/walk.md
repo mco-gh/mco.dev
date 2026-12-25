@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["overcoming adversity"]
+tags = ["Walking", "Creativity", "Research"]
 title = "Take a Walk"
 date = "2022-11-19"
 coverImage = "/img/walk.jpg"

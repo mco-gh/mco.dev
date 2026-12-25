@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["random"]
+tags = ["Internet", "Web Development", "Technology", "Tutorials"]
 title = "How the Web Works - In One Easy Lesson"
 date = "2023-03-18"
 coverImage = "/img/web.jpg"

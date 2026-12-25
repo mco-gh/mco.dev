@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "Loneliness"]
+tags = ["Loneliness", "Social Connection", "Health", "Happiness", "Aging"]
 title = "Loneliness may be killing you"
 date = "2025-07-05"
 coverImage = "/img/loneliness.png"

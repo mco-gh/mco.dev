@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Children", "War"]
 title= "Know Their Names"
 date = "2024-02-05"
 coverImage = "/img/names.png"

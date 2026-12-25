@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Judaism", "Empathy", "Social Connection"]
 title= "How many Palestinians do you know?"
 date = "2025-11-09"
 coverImage = "/img/know.jpg"

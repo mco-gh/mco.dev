@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Number Theory", "Numbers"]
 date = "2021-05-23"
 title = "An Open and Shut Case"
 coverImage = "/img/openandshut.jpg"

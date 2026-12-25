@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Video"]
+tags = ["Squirrels", "Engineering", "Humor", "YouTube"]
 title= "Squirrel Ninja Obstacle Course"
 date = "2020-12-05"
 coverImage = "/img/squirrel.jpg"

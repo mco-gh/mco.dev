@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Gambling"]
+tags = ["Gambling", "Horse Racing", "Algorithms", "Math"]
 title = "Beating the House"
 date = "2021-05-02"
 coverImage = "/img/gambling.png"

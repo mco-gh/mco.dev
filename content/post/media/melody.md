@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music", "Elton John"]
+tags = ["Elton John", "Songwriting", "Piano", "Music"]
 title = "Making Melody"
 date = "2026-09-27"
 coverImage = "/img/melody.jpg"

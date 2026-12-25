@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Antisemitism", "Free Speech", "Language", "Rashida Tlaib"]
 title= "From the River to the Sea"
 date = "2024-01-21"
 coverImage = "/img/palestine.jpg"

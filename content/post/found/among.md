@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Environment"]
+tags = ["Environment", "Trees", "Activism", "Short Films", "Documentaries"]
 title= "Among Giants"
 date = "2021-08-08"
 coverImage = "/img/among.jpg"

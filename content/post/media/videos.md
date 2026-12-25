@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["YouTube", "Recommendations", "Lists", "Talks", "Programming", "Math"]
 title = "My Favorite Videos"
 date = "2020-05-28"
 coverImage = "/img/videos.jpg"

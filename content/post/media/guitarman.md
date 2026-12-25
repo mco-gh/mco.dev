@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["book"]
+tags = ["Book Reviews", "Books", "Guitar", "Learning", "Rock Music"]
 title = "Guitar Man"
 date = "2010-01-02"
 thumbnailImage = "/img/guitarman.jpg"

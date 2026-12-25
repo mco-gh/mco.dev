@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Bob Dylan", "Lyrics", "Music"]
 title = "Tangled Up in Blue"
 date = "2018-12-29"
 coverImage = "/img/tangledup.jpg"

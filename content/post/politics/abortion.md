@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Abortion"]
+tags = ["Abortion", "Crime", "Supreme Court", "Statistics", "US Politics"]
 title= "I Predict a Crime Boom in 2040"
 date = "2022-06-26"
 coverImage = "/img/abortion.png"

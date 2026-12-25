@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Lists"]
+tags = ["Lists", "Wikipedia", "Books"]
 title= "List of Lists of Lists"
 date = "2021-10-02"
 coverImage = "/img/lists.jpg"

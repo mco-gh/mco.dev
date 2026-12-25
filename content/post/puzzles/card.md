@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Card Games"]
 date = "2022-05-07"
 title = "Card Detective"
 coverImage = "/img/cards.jpg"

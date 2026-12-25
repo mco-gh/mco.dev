@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["music", "Bob Dylan"]
+tags = ["Bob Dylan", "Live Music", "Music"]
 title = "A Concert for One"
 date = "2026-10-10"
 coverImage = "/img/dylan.jpg"

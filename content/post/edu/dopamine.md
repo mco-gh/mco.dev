@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["Focus"]
+tags = ["Motivation", "Productivity", "Inventions", "Focus"]
 title = "Dopamine Box"
 date = "2020-10-08"
 coverImage = "/img/dopamine.jpg"

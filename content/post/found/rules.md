@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Philosophy"]
+tags = ["Life Advice", "Philosophy", "Lists"]
 title = "Rules to Live By"
 date = "2020-09-27"
 coverImage = "/img/rules.jpg"

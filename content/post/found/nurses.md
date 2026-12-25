@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["2020"]
+tags = ["Covid-19", "Nurses", "Hospitals"]
 title= "Seven ICU Nurses Tell Their Stories"
 date = "2020-12-10"
 coverImage = "/img/nurses.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["PPE"]
+tags = ["Covid-19", "Humor", "Product Reviews"]
 title= "Dumbest PPE Ever"
 date = "2021-01-24"
 coverImage = "/img/ppe.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Facebook"]
+tags = ["Facebook", "Social Media", "Democracy", "Elections", "Regulation"]
 title= "Can We Please Regulate Facebook?"
 date = "2020-09-11"
 coverImage = "/img/fb.jpg"

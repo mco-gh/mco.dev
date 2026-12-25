@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = [""]
+tags = ["Facebook", "Social Media", "Attention", "Digital Minimalism", "Personal"]
 title = "Why I Quit Facebook"
 date = "2013-02-04"
 coverImage = "/img/facebook.png"

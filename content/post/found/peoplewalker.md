@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["health"]
+tags = ["Walking", "Social Connection", "Mental Health", "Health"]
 title = "The People Walker"
 date = "2020-10-30"
 coverImage = "/img/peoplewalker.jpg"

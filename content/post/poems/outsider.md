@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Original Poems", "Identity"]
 title = "Outsider"
 date = "2018-12-26"
 coverImage = "/img/outsider.jpg"

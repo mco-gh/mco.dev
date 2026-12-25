@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Stories"]
+tags = ["Rockets", "Space", "History"]
 title= "And I think it's gonna be a long, long time"
 date = "2020-08-27"
 coverImage = "/img/rocketman.png"

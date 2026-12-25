@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Protest", "Vietnam War", "Activism", "US Politics", "Bob Dylan"]
 title= "The Times Are A-Changing"
 date = "2024-02-09"
 coverImage = "/img/vietnam.jpg"

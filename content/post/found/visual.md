@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["design"]
+tags = ["Web Design", "AI", "Design"]
 title = "AI Tells You How Good Your Website Looks"
 date = "2020-09-19"
 coverImage = "/img/visual.jpg"

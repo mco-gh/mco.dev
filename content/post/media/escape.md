@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["journeys"]
+tags = ["Cycling", "Travel", "Short Films", "Documentaries", "UK"]
 title= "The Great Escape"
 date = "2021-09-24"
 coverImage = "/img/escape.png"

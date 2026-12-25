@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Portland", "Protest"]
+tags = ["Portland", "Protest", "Police Violence", "US Politics", "Journalism"]
 title= "Feds Stoking Violence in Portland"
 date = "2020-07-25"
 coverImage = "/img/portland.jpg"

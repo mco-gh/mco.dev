@@ -1,6 +1,6 @@
 +++
 description = ""
-tags = ["education"]
+tags = ["Courses", "Online Learning", "Teaching", "AI", "Programming", "Python"]
 title = "Online Courses"
 url = "/courses"
 showMeta = false

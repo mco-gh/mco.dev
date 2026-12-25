@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Comedy"]
+tags = ["Jerry Seinfeld", "Comedy", "Creativity", "Writing"]
 title = "This Changes Everything"
 date = "2020-10-22"
 coverImage = "/img/seinfeld.jpg"

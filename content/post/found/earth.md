@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["history"]
+tags = ["Geology", "Maps", "Data Visualization", "History", "Science"]
 title= "Go Back in Time"
 date = "2020-09-15"
 coverImage = "/img/earth.png"

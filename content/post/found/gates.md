@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["fathers"]
+tags = ["Bill Gates", "Fathers", "Tributes"]
 title = "The Original Bill Gates"
 date = "2020-09-16"
 coverImage = "/img/gates.jpg"

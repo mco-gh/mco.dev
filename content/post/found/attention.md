@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["internet"]
+tags = ["Attention", "Internet", "Social Media", "Technology"]
 title= "What's the Attention Economy Doing to Us?"
 date = "2021-02-07"
 coverImage = "/img/attention.jpg"

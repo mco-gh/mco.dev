@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Genocide", "War", "International Law"]
 title= "There's a word for what's happening in Gaza"
 date = "2023-12-26"
 coverImage = "/img/gaza2.jpg"

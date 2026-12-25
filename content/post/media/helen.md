@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Inspiring"]
+tags = ["Helen Keller", "Disability", "Blindness", "Teachers", "History"]
 title = "I am not dumb now"
 date = "2020-10-31"
 coverImage = "img/helen.jpg"

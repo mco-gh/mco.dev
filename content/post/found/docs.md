@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Documentaries"]
+tags = ["Documentaries", "Netflix", "Recommendations"]
 title = "Best Documentaries on Netflix"
 date = "2020-10-03"
 coverImage = "/img/docs.jpg"

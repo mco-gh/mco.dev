@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["QAanon"]
+tags = ["QAnon", "Conspiracy Theories", "Elections", "US Politics"]
 title= "Make America Hate Again"
 date = "2020-10-20"
 coverImage = "/img/qanon.png"

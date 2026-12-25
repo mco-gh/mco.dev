@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Animation"]
+tags = ["Animation", "Short Films"]
 title = "Why Are We Going Up?"
 date = "2020-09-20"
 coverImage = "/img/floaters.png"

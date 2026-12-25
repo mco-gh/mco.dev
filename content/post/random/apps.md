@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["Apps"]
+tags = ["Apps", "AI", "Claude Code", "Programming", "Software Engineering"]
 title = "14 Apps in 7 Days"
 aliases = ["/13-apps-in-7-days/"]   # the post went live under its first title
 date = "2026-11-22"

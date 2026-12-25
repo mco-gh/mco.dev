@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Job Interviews"]
 date = "2011-03-12"
 title = "Putting Your Cards on the Table"
 subtitle = "In front of you are four cards on a table. Each card has a letter on one side and a number on the other side."

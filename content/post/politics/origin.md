@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "History", "Zionism", "Genocide"]
 title= "Israel/Palestine: The origin story"
 date = "2024-10-21"
 coverImage = "/img/palestine.png"

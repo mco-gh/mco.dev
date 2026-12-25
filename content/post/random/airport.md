@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["personal"]
+tags = ["Airports", "Short Films", "Family", "Personal"]
 title = "Airport Reunion - A Short Film"
 date = "2011-02-02"
 coverImage = "/img/airport.jpg"

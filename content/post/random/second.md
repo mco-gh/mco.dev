@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["calendar"]
+tags = ["Time", "Calendars", "Leap Seconds", "Astronomy", "Science"]
 title = "2016 Was a Little Longer Than Usual"
 date = "2022-06-12"
 coverImage = "/img/second.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["art"]
+tags = ["Design", "Art", "Humor"]
 title = "Uncomfortable Things"
 date = "2020-09-24"
 coverImage = "/img/uncomf.png"

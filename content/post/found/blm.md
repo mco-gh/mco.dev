@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Civil Rights"]
+tags = ["Racism", "Black Lives Matter", "Civil Rights", "Journalism"]
 title= "America's Most Racist Town"
 date = "2020-07-31"
 coverImage = "/img/blm.png"

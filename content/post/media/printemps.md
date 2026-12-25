@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Movies"]
+tags = ["Animation", "Short Films"]
 title = "Latitude Du Printemps"
 date = "2022-04-03"
 coverImage = "/img/printemps.png"

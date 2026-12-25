@@ -1,6 +1,6 @@
 +++
 categories = ["Education"]
-tags = ["email", "gmail"]
+tags = ["Gmail", "Email", "Productivity", "Google"]
 title = "You're Doing Gmail Wrong!"
 date = "2021-05-30"
 coverImage = "/img/gmail.jpg"

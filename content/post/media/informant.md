@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["book"]
+tags = ["Book Reviews", "Books", "True Crime", "FBI", "Business"]
 title = "The Informant"
 date = "2009-10-15"
 thumbnailImage = "/img/informant.jpg"

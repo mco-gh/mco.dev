@@ -1,6 +1,6 @@
 +++
 categories = ["Data"]
-tags = ["cloud", "dataviz"]
+tags = ["Wikipedia", "Big Data", "Data Visualization", "BigQuery", "Google Cloud", "SQL", "Tutorials"]
 title = "Processing 10TB of Wikipedia Page Views - Part 2"
 subtitle = "Data Visualization"
 date = "2020-03-21"

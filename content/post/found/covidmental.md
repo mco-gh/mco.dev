@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Pandemic"]
+tags = ["Covid-19", "Mental Health", "Research"]
 title= "Mental Health Impact of Covid-19"
 date = "2020-08-19"
 coverImage = "/img/covid.jpg"

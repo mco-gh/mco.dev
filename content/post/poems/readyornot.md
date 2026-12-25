@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = []
+tags = ["Original Poems", "Love"]
 title = "Ready or Not"
 date = "2018-01-01"
 coverImage = "/img/readyornot.jpg"

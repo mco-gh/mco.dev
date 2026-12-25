@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["video"]
+tags = ["Reina del Cid", "Josh Turner", "Music"]
 title = "Morse Code"
 date = "2021-08-21"
 coverImage = "/img/morse.jpg"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Politics"]
+tags = ["Parental Leave", "Parenting", "Fathers", "France"]
 title = "France Mandates 28 Days of Paid Paternity Leave"
 date = "2020-09-28"
 coverImage = "/img/paternity.jpg"

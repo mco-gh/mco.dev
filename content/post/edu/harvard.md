@@ -1,6 +1,6 @@
 +++
 categories = ["education"]
-tags = ["Online Courses"]
+tags = ["Courses", "Online Learning", "Harvard"]
 title = "You've Been Accepted At Harvard"
 date = "2020-11-14"
 coverImage = "/img/harvard.jpg"

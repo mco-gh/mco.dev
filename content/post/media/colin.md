@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Videos"]
+tags = ["Colin Hay", "Live Music", "Guitar", "Music", "London"]
 title = "Colin Hay"
 date = "2023-02-05"
 coverImage = "/img/colin.jpg"

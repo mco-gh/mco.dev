@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Probability", "Family"]
 date = "2021-12-05"
 title = "Pink or Blue?"
 subtitle = "Predicting the gender distribution of your offspring"

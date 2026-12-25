@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["sound"]
+tags = ["Sound", "BBC"]
 title = "BBC Sound Effects Archive"
 date = "2020-09-25"
 coverImage = "/img/sound.jpg"

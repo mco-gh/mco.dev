@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags = ["Elections"]
+tags = ["Elections", "US Politics", "Trump", "Joe Biden", "Covid-19"]
 title = "What Happens if Trump Dies?"
 date = "2020-10-04"
 coverImage = "/img/presout.jpg"

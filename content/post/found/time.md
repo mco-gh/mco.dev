@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["time"]
+tags = ["Time", "Covid-19", "Memory", "Psychology"]
 title= "What day is today?"
 date = "2020-09-12"
 coverImage = "/img/time.jpg"

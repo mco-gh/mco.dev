@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Elections"]
+tags = ["Elections", "US Politics", "Trump", "Joe Biden"]
 title= "Trump Lost Bigly"
 date = "2020-11-17"
 coverImage = "/img/loss.jpg"

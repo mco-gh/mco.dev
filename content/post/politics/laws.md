@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Law"]
+tags = ["Israel", "Palestine", "Law", "Apartheid", "Death Penalty", "Human Rights", "Apps"]
 title= "Unequal by Law"
 date = "2026-12-17"
 coverImage = "/img/laws.jpg"

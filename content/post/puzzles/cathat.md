@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Logic Puzzles", "Cats"]
 date = "2020-11-29"
 title = "Cat in the Hat Puzzle"
 coverImage = "/img/cathat.jpg"

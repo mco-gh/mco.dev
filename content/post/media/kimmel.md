@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Video"]
+tags = ["Barack Obama", "Trump", "US Politics", "Comedy"]
 title = "Obama vs. Trump"
 date = "2020-10-13"
 coverImage = "img/kimmel.png"

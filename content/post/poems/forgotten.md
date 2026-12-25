@@ -1,6 +1,6 @@
 +++
 categories = ["Politics", "Poems"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Original Poems", "Israel", "Palestine", "Gaza", "Genocide", "Holocaust"]
 title= "Forgotten"
 date = "2024-01-20"
 coverImage = "/img/forgotten.jpg"

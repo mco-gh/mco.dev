@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Retirement"]
+tags = ["Retirement", "Poverty", "Aging", "Inequality", "US Politics"]
 title = "The End of Retirement"
 date = "2021-05-02"
 coverImage = "/img/retirement.png"

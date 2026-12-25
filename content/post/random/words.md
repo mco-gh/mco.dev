@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["One Great Thing", "words", "language", "English"]
+tags = ["Words", "Language", "English", "Etymology", "YouTube"]
 title = "No one knows where these common words came from"
 date = "2025-12-07"
 coverImage = "/img/words.png"

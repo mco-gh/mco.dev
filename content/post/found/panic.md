@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Panic"]
+tags = ["Panic", "Classical Music", "Piano", "Live Music"]
 title= "Managing Panic"
 date = "2021-06-06"
 coverImage = "/img/panic.jpg"

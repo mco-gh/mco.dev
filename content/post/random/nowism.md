@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["random"]
+tags = ["Twitter", "Math", "Language", "Humor"]
 title = "Are we running out of tweets?"
 date = "2021-06-13"
 coverImage = "/img/tweets.png"

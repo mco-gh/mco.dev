@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Comedy"]
+tags = ["Buster Keaton", "Comedy", "Silent Films", "Movies"]
 title= "Greatest Physical Comedian Ever?"
 date = "2020-08-22"
 coverImage = "/img/keaton.jpg"

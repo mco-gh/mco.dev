@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["Acceptance"]
+tags = ["Relationships", "Communication", "Religion", "Personal"]
 title = "On Accepting Differences"
 date = "2025-01-12"
 coverImage = "/img/acceptance.png"

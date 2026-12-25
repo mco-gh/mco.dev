@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Books"]
+tags = ["Books", "Reading", "Lists"]
 title = "Books Recently Enjoyed"
 date = "2020-09-22"
 coverImage = "/img/books.jpg"

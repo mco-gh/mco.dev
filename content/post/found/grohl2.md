@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Drumming"]
+tags = ["Dave Grohl", "Nandi Bushell", "Drums", "Music", "Rock Music"]
 title= "Dave Grohl's Epic Drum-Off with Ten-Year-Old Nandi Bushell"
 date = "2020-11-23"
 coverImage = "/img/grohl2.jpg"

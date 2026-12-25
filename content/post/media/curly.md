@@ -1,6 +1,6 @@
 +++
 categories = ["Media"]
-tags = ["Movies"]
+tags = ["Short Films", "Love"]
 title = "Your Curly Hair"
 date = "2022-03-19"
 coverImage = "/img/curly.png"

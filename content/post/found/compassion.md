@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["Lists"]
+tags = ["Death Penalty", "Criminal Justice", "Prisons", "Religion"]
 title= "Look at My Face"
 date = "2021-11-14"
 coverImage = "/img/compassion.jpg"

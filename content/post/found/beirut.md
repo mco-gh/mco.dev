@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["visualization"]
+tags = ["Beirut", "Data Visualization", "Disasters"]
 title= "Beirut Explosion Visualized"
 date = "2020-08-15"
 coverImage = "/img/beirut.png"

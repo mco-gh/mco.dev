@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["AOC"]
+tags = ["AOC", "US Politics", "Sexism", "Speeches"]
 title= "I am Someone's Daughter"
 date = "2020-07-24"
 coverImage = "/img/aoc.jpg"

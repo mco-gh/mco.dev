@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["America", "Israel", "Palestine", "Gaza"]
+tags = ["Original Poems", "Israel", "Palestine", "Gaza", "Family", "Holocaust"]
 title= "What do you do?"
 date = "2024-09-01"
 coverImage = "/img/what.jpg"

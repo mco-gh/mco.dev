@@ -1,6 +1,6 @@
 +++
 categories = ["Politics"]
-tags= ["Israel", "Palestine", "Gaza"]
+tags = ["Israel", "Palestine", "Gaza", "Judaism", "Indoctrination", "Racism", "Personal"]
 title= "I Call Bullshit"
 date = "2024-01-14"
 coverImage = "/img/bullshit.png"

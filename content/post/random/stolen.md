@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["crime"]
+tags = ["Smartphones", "Security", "Crime", "Travel"]
 title = "What happens to your smart phone when it gets stolen?"
 date = "2022-12-11"
 coverImage = "/img/stolen.jpg"

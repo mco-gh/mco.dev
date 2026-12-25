@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles"]
-tags = []
+tags = ["Math Puzzles", "Exponential Growth", "Money"]
 date = "2011-03-13"
 title = "Penny For Your Thoughts"
 subtitle = "The power of doubling"

@@ -1,6 +1,6 @@
 +++
 categories = ["Newsletter"]
-tags = ["history"]
+tags = ["Dementia", "Caregiving", "Marriage", "Health"]
 title= "I Am Mine"
 date = "2020-12-22"
 coverImage = "/img/iammine.png"

@@ -1,6 +1,6 @@
 +++
 categories = ["One Great Thing", "Random"]
-tags = ["Apps", "Amazon"]
+tags = ["Apps", "Amazon", "Search", "Product Reviews", "Chrome Extensions", "Claude Code", "AI"]
 title = "A better way to search Amazon"
 date = "2026-12-09"
 coverImage = "/img/starweight.jpg"

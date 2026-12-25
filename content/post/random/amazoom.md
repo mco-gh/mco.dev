@@ -1,6 +1,6 @@
 +++
 categories = ["Random"]
-tags = ["search"]
+tags = ["Amazon", "Search", "Product Reviews", "Statistics", "Apps", "Beatles"]
 title = "A Better Way to Search Amazon.com"
 date = "2010-06-29"
 thumbnailImage = "/img/amazoom.png"
