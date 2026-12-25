@@ -32,6 +32,12 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 /* Menu text: larger than the theme's 1.5rem. */
 #sidebar[data-behavior="2"] ul.sidebar-buttons li.sidebar-button .sidebar-button-link .sidebar-button-desc { font-size: 1.7rem; }
 
+/* Menu icons and text sit 3px further left than the theme puts them, except in the 75px icon strip,
+   where the icons are centered. */
+@media only screen and (min-width: 1024px), only screen and (max-width: 767px) {
+  #sidebar[data-behavior="2"] .sidebar-button-link { position: relative; left: -3px; }
+}
+
 /* Sidebar logo: the wide "mco" wordmark (static/img/mco-wordmark.png) instead of the theme's round
    picture, on a white card so the teal "m" stands out from the teal sidebar. */
 #sidebar[data-behavior] .sidebar-profile img.mco-wordmark {
