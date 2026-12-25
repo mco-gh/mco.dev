@@ -51,7 +51,7 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 .tag-count { margin-left: .3rem; color: #5b6873; }
 
 /* The search box on the home page and the 404 page (partials/site-search.html). The theme sets 1rem = 10px. */
-.site-search { display: block; box-sizing: border-box; max-width: 790px; margin: 0 auto; padding: 2rem; color: #2f3a44; font-family: "Open Sans", sans-serif; text-align: left; }
+.site-search { display: block; box-sizing: border-box; max-width: 790px; margin: 0 auto; padding: 2rem; color: #2f3a44; font-family: "Bricolage Grotesque", sans-serif; text-align: left; }
 .site-search :is(p, ul, li, form) { margin: 0; padding: 0; }
 /* The box lines up with the posts below it; on the 404 page, where everything is centered, so is the box. */
 .site-search form { max-width: 480px; }
@@ -60,7 +60,7 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 .site-box input::placeholder { color: #6b7780; opacity: 1; }
 .site-box { display: flex; }
 .site-box input { box-sizing: border-box; flex: 1; min-width: 0; height: 5rem; padding: 0 1.8rem; border: 2px solid #8fa3b0; border-right: 0;
-  border-radius: 14px 0 0 14px; background: #fff; color: inherit; font: 1.7rem "Open Sans", sans-serif; appearance: none; }
+  border-radius: 14px 0 0 14px; background: #fff; color: inherit; font: 1.7rem "Bricolage Grotesque", sans-serif; appearance: none; }
 .site-box button { width: 6rem; border: 0; border-radius: 0 14px 14px 0; background: linear-gradient(100deg, #1a7089, #2a3f8c); color: #fff; font-size: 1.8rem; cursor: pointer; }
 .site-search :is(a, button, input):focus-visible { outline: 3px solid #349ef3; outline-offset: 2px; }
 #site-status { color: #5b6873; font-size: 1.5rem; }
@@ -73,7 +73,7 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 #site-results .site-text { font-size: 1.6rem; line-height: 1.6; overflow-wrap: anywhere; }
 #site-results mark { padding: 0 .1em; border-radius: 3px; background: #ffec9e; color: inherit; }
 #site-results .site-more { border: 0; }
-.site-more button { min-height: 4rem; padding: 0 1.8rem; border: 0; border-radius: 999px; background: #eaf4f7; color: #1a7089; font: 700 1.5rem "Open Sans", sans-serif; cursor: pointer; }
+.site-more button { min-height: 4rem; padding: 0 1.8rem; border: 0; border-radius: 999px; background: #eaf4f7; color: #1a7089; font: 700 1.5rem "Bricolage Grotesque", sans-serif; cursor: pointer; }
 
 /* Text: looser letter spacing, larger post text and darker colors than the theme's, for easier reading. */
 :is(h1, h2, h3, h4, h5, h6) { letter-spacing: -.015em; }

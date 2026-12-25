@@ -50,13 +50,13 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-charity a, .post .post-content .bab-charity a:visited { color: #fff; text-decoration: underline; }
 @media (max-width: 560px) { .bab-hero { padding: 3rem 2.2rem 2.8rem; } .post .post-content .bab-hero p.bab-title { font-size: 3.8rem; } .post .post-content .bab-hero p.bab-lede { font-size: 2.1rem; } .bab-mark { width: 4.6rem; height: 4.6rem; margin-bottom: 1.6rem; } .post .post-content .bab-hero .bab-pills { gap: .7rem; } .post .post-content .bab-hero .bab-pills li { font-size: 1.5rem; padding: .5rem 1.3rem; } .post .post-content .bab-hero p.bab-charity { font-size: 1.65rem; } }
 .post .post-content .bab-pills li { margin: 0; padding: .8rem 2rem; border-radius: 999px; background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.45); font-family: var(--sys); font-size: 1.95rem; font-weight: 700; }
-.bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
+.bab a.bab-btn, .bab a.bab-btn:visited { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.6rem; font-weight: 700; text-decoration: none; }
 .bab a.bab-btn:hover { background: #f1edff; text-decoration: none; }
 
 /* Upcoming dates: a <details> whose summary is the banner button; the list opens inside the banner. */
 .bab-cal > summary { list-style: none; cursor: pointer; }
 .bab-cal > summary::-webkit-details-marker { display: none; }
-.bab .bab-cal > summary.bab-btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Open Sans", sans-serif; font-size: 1.75rem; font-weight: 700; }
+.bab .bab-cal > summary.bab-btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; padding: 1rem 2.4rem; line-height: 1.3; border-radius: 10px; background: #fff; color: #5b3fe0; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.75rem; font-weight: 700; }
 .bab .bab-hero .bab-cal > summary.bab-btn { font-family: var(--sys); }
 .bab .bab-cal > summary.bab-btn:hover { background: #f1edff; }
 .bab .bab-cal > summary.bab-btn::after { content: "▾"; margin-left: .8rem; transition: transform .2s; }
@@ -64,16 +64,16 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .bab-cal-panel { margin-top: 1.6rem; padding: .8rem 2rem 1.6rem; border-radius: 14px; background: #fff; color: var(--ink); box-shadow: 0 6px 20px rgba(40,20,120,.18); }
 .post .post-content .bab-cal-list { list-style: none; margin: 0; padding: 0; }
 .post .post-content .bab-cal-row { display: flex; align-items: center; gap: 1.6rem; margin: 0; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
-.bab-cal-date { flex: none; width: 5.6rem; border-radius: 10px; overflow: hidden; text-align: center; border: 1px solid var(--line); font-family: "Open Sans", sans-serif; }
+.bab-cal-date { flex: none; width: 5.6rem; border-radius: 10px; overflow: hidden; text-align: center; border: 1px solid var(--line); font-family: "Bricolage Grotesque", sans-serif; }
 .bab-cal-date span { display: block; padding: .2rem 0; background: var(--pink); color: #fff; font-size: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
 .bab-cal-date b { display: block; padding: .3rem 0 .4rem; font-size: 2.2rem; color: var(--ink); line-height: 1.2; }
 .bab-cal-info { flex: 1; min-width: 0; }
 .bab-cal-info strong { display: block; font-size: 1.6rem; }
 .bab-cal-info span { display: block; font-size: 1.4rem; color: var(--muted); }
 .bab-cal-sample { display: inline-block; margin-top: .3rem; padding: 0 .8rem; border-radius: 999px; background: #fff3d6; color: #9a6400; font-size: 1.2rem; font-style: normal; font-weight: 700; }
-.bab a.bab-cal-btn, .bab a.bab-cal-btn:visited { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.8rem; border-radius: 10px; background: #7c5cff; color: #fff; font-family: "Open Sans", sans-serif; font-size: 1.5rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.bab a.bab-cal-btn, .bab a.bab-cal-btn:visited { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.8rem; border-radius: 10px; background: #7c5cff; color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.5rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 .bab a.bab-cal-btn:hover { background: #5b3fe0; color: #fff; text-decoration: none; }
-.bab-cal-tag { flex: none; padding: .6rem 1.4rem; border-radius: 10px; background: #eef1f4; color: var(--muted); font-family: "Open Sans", sans-serif; font-size: 1.4rem; font-weight: 700; }
+.bab-cal-tag { flex: none; padding: .6rem 1.4rem; border-radius: 10px; background: #eef1f4; color: var(--muted); font-family: "Bricolage Grotesque", sans-serif; font-size: 1.4rem; font-weight: 700; }
 .post .post-content .bab-hero p.bab-cal-foot, .post .post-content .bab-hero p.bab-cal-empty { margin: 1.4rem 0 0; font-size: 1.4rem; line-height: 1.5; color: var(--muted); max-width: none; }
 .post .post-content .bab-cal-foot a { color: #5b3fe0; }
 @media (max-width: 560px) { .post .post-content .bab-cal-row { flex-wrap: wrap; } .bab a.bab-cal-btn, .bab-cal-tag { margin-left: 7.2rem; } .bab-cal-panel { padding: .4rem 1.4rem 1.4rem; } }
@@ -86,7 +86,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 
 .bab-weeks { list-style: none; margin: 2.4rem 0 4rem; padding: 0; counter-reset: wk; }
 .post .post-content .bab-weeks > li { position: relative; margin: 0 0 1.4rem; padding: 1.8rem 2.2rem 1.8rem 8.4rem; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
-.bab-weeks > li::before { counter-increment: wk; content: counter(wk); position: absolute; left: 2rem; top: 1.8rem; width: 4.4rem; height: 4.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-family: "Open Sans", sans-serif; font-size: 2rem; font-weight: 700; }
+.bab-weeks > li::before { counter-increment: wk; content: counter(wk); position: absolute; left: 2rem; top: 1.8rem; width: 4.4rem; height: 4.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-size: 2rem; font-weight: 700; }
 .bab-weeks strong { display: block; font-size: 1.8rem; color: var(--ink); }
 .bab-weeks span { display: block; margin-top: .3rem; font-size: 1.5rem; line-height: 1.55; color: var(--muted); }
 
@@ -96,7 +96,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 
 .bab-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.2rem; margin: 2.4rem 0 4rem; }
 .bab-fact { padding: 1.8rem; border-radius: 14px; text-align: center; background: color-mix(in srgb, var(--c) 10%, #fff); }
-.bab-fact b { display: block; font-family: "Open Sans", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
+.bab-fact b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
 /* The price fills its bubble: as big as the bubble allows, never bigger than the other numbers. */
 .bab-fact.bab-price { container-type: inline-size; padding-left: .8rem; padding-right: .8rem; }
 .bab-fact.bab-price b { white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 11.8cqi); }
