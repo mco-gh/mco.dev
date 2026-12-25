@@ -16,7 +16,9 @@ defaultContentLanguage = "en-us"
 title = "mco.dev"
 theme = "tranquilpeak"
 # apps/ holds the web apps: apps/chess is published at /chess/, as if it were in static/.
-staticDir = ["static", "apps"]
+# apps/proto/ holds the prototypes, published the same way: apps/proto/fb is at /fb/.
+# Hugo also copies them to /proto/fb/, as proto/ is inside apps/; netlify.toml deletes that copy.
+staticDir = ["static", "apps", "apps/proto"]
 #googleAnalytics = "G-YN0ZXJRY95"
 paginate = 30
 canonifyurls = true

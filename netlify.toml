@@ -1,11 +1,12 @@
 [build]
 publish = "public"
 # clean-removed-apps.sh clears what earlier builds left behind, so removed apps go away.
+# public/proto is a second copy of the prototypes, which are served at /<app>/ (see config.toml).
 # check-links.py fails the deploy if a short link (data/links.yaml)
 # clashes with a page or is malformed.
 # add-analytics.py puts the Plausible script on every page, apps included.
 # Previews and branch deploys have their own commands below, without it.
-command = "bash scripts/clean-removed-apps.sh && hugo && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo && rm -rf public/proto && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
 
 [context.production.environment]
 HUGO_VERSION = "0.69.2"
@@ -14,13 +15,13 @@ HUGO_ENABLEGITINFO = "true"
 PYTHON_VERSION = "3.8"
 
 [context.deploy-preview]
-command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm -rf public/proto && python3 scripts/check-links.py public"
 
 [context.deploy-preview.environment]
 HUGO_VERSION = "0.69.2"
 
 [context.branch-deploy]
-command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && python3 scripts/check-links.py public"
+command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm -rf public/proto && python3 scripts/check-links.py public"
 
 [context.branch-deploy.environment]
 HUGO_VERSION = "0.56.3"
@@ -155,8 +156,8 @@ status = 301
 force = true
 
 # Talk is switched off for now. To bring it back, delete these two rules and
-# add it to content/post/privacy.md (it uses Google's Gemini), and
-# unhide its card in content/post/apps.md and layouts/shortcodes/apps-carousel.html.
+# add it to content/post/privacy.md (it uses Google's Gemini). It's a prototype
+# (apps/proto/talk), so it has no card on the Apps page.
 # 302, not 301, so browsers don't remember the redirect.
 [[redirects]]
 from = "/talk/*"

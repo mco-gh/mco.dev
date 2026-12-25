@@ -68,11 +68,11 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">27</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
 <button type="button" data-filter="justice" aria-pressed="false"><span aria-hidden="true">🏛️</span>Justice <span class="app-cat-count">2</span></button>
-<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">9</span></button>
+<button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
+<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
 <button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
 </div>
 
@@ -153,24 +153,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 </div>
 
-<!-- Talk is switched off for now (see netlify.toml).
-<div class="app-card" data-tags="tools">
-<a href="/talk/"><img class="app-shot" src="/img/apps/talk.jpg" alt="The Talk landing page, with a language picker and a Start a call button" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="talk"><a href="/talk/"><img class="app-icon" src="/talk/icon.svg" alt="" width="32" height="32">Talk</a></h3>
-<p class="app-tagline">Video calls that translate your voice as you speak</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Video call a friend who speaks another language. Talk translates what each of you says as you speak, in a voice that sounds like yours, with captions on screen. It works in English, French, German and Spanish. Send your friend a link to start: the call runs directly between your two browsers. Translation uses Google's Gemini with your own API key, and only one of you needs one.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC (PeerJS), Google's Gemini 3.5 Live Translate over a WebSocket, Web Audio (AudioWorklet), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/talk/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/talk" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
--->
-
 <div class="app-card" data-tags="tools">
 <a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
 <div class="app-card-body">
@@ -197,36 +179,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/playlist/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/playlist" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/modelage/"><img class="app-shot" src="/img/apps/modelage.jpg" alt="The Modelage landing page in French, with a box for describing a sculpture, idea chips and a choice of clay" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="modelage"><a href="/modelage/"><img class="app-icon" src="/modelage/icons/icon.svg" alt="" width="32" height="32">Modelage</a></h3>
-<p class="app-tagline">From lump of clay to finished sculpture</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>A studio aid for sculpture students. Describe a sculpture, or show a reference image, and Modelage imagines the finished piece in clay, then works backwards to the stages of its making: the first rough mass, the blocked-in structure, the details emerging, and the finished work. Play the stages as a slideshow or export them as a PDF. It's in French by default, with English one tap away. Images are made by OpenAI's GPT Image (or Google's Gemini) with your own API key.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, OpenAI's GPT Image 2.6 Sunburst image generation and editing API (or Gemini 3 Pro Image) called from the browser with your key, jsPDF, IndexedDB</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/modelage/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/modelage" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="tools">
-<a href="/fb/"><img class="app-shot" src="/img/apps/fb.jpg" alt="The Fringe Benefits landing page, with genre chips, trip dates and a slider for watching demo sales" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="fb"><a href="/fb/"><img class="app-icon" src="/fb/icons/icon.svg" alt="" width="32" height="32">Fringe Benefits</a></h3>
-<p class="app-tagline">The Fringe shows everyone's booking</p>
-<p class="app-tags"><button type="button" data-filter="tools"><span aria-hidden="true">🧰</span>Tools</button></p>
-<p>Find the Edinburgh Festival Fringe shows that are selling out fastest. Pick the genres you like and the days you're there, and Fringe Benefits gives every show a heat score from how much of its run has sold out, how far ahead, how recently, whether it has added dates and whether the act has moved to a bigger room. It tells you which shows to book now, while there are still seats on your dates. This is a prototype: it runs on a made-up Fringe with simulated sales, and a slider lets you watch it sell out from June to the last night.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a demand simulation in Node for the demo data, the Edinburgh Festivals Listings API (signed with HMAC-SHA1) for real listings, localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/fb/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/fb" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>
@@ -347,21 +299,6 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/drum/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/drum" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
-</div>
-</div>
-</div>
-
-<div class="app-card" data-tags="music">
-<a href="/sheet/"><img class="app-shot" src="/img/apps/sheet.jpg" alt="The Sheet landing page, with a row of colorful instrument buttons, a song search box and suggested pieces to try" width="1280" height="860" loading="lazy"></a>
-<div class="app-card-body">
-<h3 id="sheet"><a href="/sheet/"><img class="app-icon" src="/sheet/icons/icon.svg" alt="" width="32" height="32">Sheet</a></h3>
-<p class="app-tagline">Free sheet music for the instrument you play</p>
-<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button></p>
-<p>Pick your instrument, type the name of a song or piece, and Sheet searches IMSLP, the Mutopia Project and the Internet Archive's sheet music scans all at once. Scores written for your instrument come first, then pieces where it plays with others and pages with an arrangement for it, with every other version a click away. Mutopia's typeset editions open straight to a PDF or MIDI file, and for recent songs that are still under copyright Sheet points you to MuseScore and 8notes, where players share their own arrangements. Links are shareable, and it installs on your phone like a native app.</p>
-<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, a Netlify function that searches IMSLP's MediaWiki API and Mutopia's catalog and is cached at the CDN, the Internet Archive's search API called from the browser, oklch() colors derived from each instrument's hue, the URL as app state, an installable web app (service worker), localStorage</div>
-<div class="app-actions">
-<a class="app-btn app-btn-primary" href="/sheet/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/sheet" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

@@ -54,6 +54,9 @@ header.nav.scrolled{background:rgba(15,13,12,.78);backdrop-filter:blur(14px);bor
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;text-decoration:none;font-size:18px}
 .logo-disc{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,var(--hot) 0 22%,#111 23% 26%,#222 27% 100%);box-shadow:inset 0 0 0 1px #333;animation:spin 3s linear infinite}
+.logo-name{display:flex;align-items:center;gap:4px 10px}
+@media (max-width:640px){.logo-name{flex-direction:column;align-items:flex-start;line-height:1.1}}
+.proto-tag{padding:3px 9px;border-radius:99px;background:rgba(242,182,50,.18);color:var(--gold);font:500 12px/1.3 var(--mono);letter-spacing:0;white-space:nowrap}
 .nav-links{display:flex;gap:30px;font-size:15px}
 .nav-links a{text-decoration:none;color:var(--paper-dim);transition:color .2s}
 .nav-links a:hover{color:var(--paper)}
@@ -270,7 +273,7 @@ dialog .btn-hot{justify-content:center}
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#top"><span class="logo-disc" aria-hidden="true"></span>London Music Tours</a>
+    <a class="logo" href="#top"><span class="logo-disc" aria-hidden="true"></span><span class="logo-name">London Music Tours <span class="proto-tag">Prototype</span></span></a>
     <nav class="nav-links" aria-label="Main">
       <a href="#tours">Tours</a><a href="#dates">Dates</a><a href="#guide">Your guide</a><a href="#private">Private &amp; gifts</a><a href="#club">Music club</a>
     </nav>

@@ -80,6 +80,7 @@ a { color: inherit; }
   color: var(--paper);
 }
 .nav__logo b { color: var(--blood); font-weight: 400; }
+.proto-tag { flex: none; padding: .2rem .5rem; border: 1px solid var(--blood); color: var(--bone); font: .75rem/1.2 var(--f-type); white-space: nowrap; }
 .nav nav { display: flex; gap: 1.25rem; margin-left: auto; }
 .nav nav a {
   font: .8rem/1 var(--f-type);

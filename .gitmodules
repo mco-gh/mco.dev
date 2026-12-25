@@ -2,7 +2,7 @@
 	path = apps/chess
 	url = https://github.com/mco-gh/chess.git
 [submodule "static/talk"]
-	path = apps/talk
+	path = apps/proto/talk
 	url = https://github.com/mco-gh/talk.git
 [submodule "static/bg"]
 	path = apps/bg
@@ -26,7 +26,7 @@
 	path = apps/gin
 	url = https://github.com/mco-gh/gin.git
 [submodule "static/sheet"]
-	path = apps/sheet
+	path = apps/proto/sheet
 	url = https://github.com/mco-gh/sheet.git
 [submodule "static/geo"]
 	path = apps/geo
@@ -38,16 +38,16 @@
 	path = apps/analyze
 	url = https://github.com/mco-gh/analyze.git
 [submodule "static/fb"]
-	path = apps/fb
+	path = apps/proto/fb
 	url = https://github.com/mco-gh/fb.git
 [submodule "static/modelage"]
-	path = apps/modelage
+	path = apps/proto/modelage
 	url = https://github.com/mco-gh/modelage.git
 [submodule "static/frets"]
 	path = apps/frets
 	url = https://github.com/mco-gh/frets.git
 [submodule "static/mpsg"]
-	path = apps/mpsg
+	path = apps/proto/mpsg
 	url = https://github.com/mco-gh/mpsg.git
 [submodule "static/turntable"]
 	path = apps/turntable
@@ -89,5 +89,5 @@
 	path = apps/progress
 	url = https://github.com/mco-gh/progress.git
 [submodule "static/mcd"]
-	path = apps/mcd
+	path = apps/proto/mcd
 	url = https://github.com/mco-gh/mcd.git

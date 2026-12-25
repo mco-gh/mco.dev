@@ -43,6 +43,8 @@ header.top{position:fixed;inset:0 0 auto;z-index:50;mix-blend-mode:difference;co
 .menu{display:flex;gap:34px;align-items:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 .menu a{text-decoration:none;opacity:.8}
 .menu a:hover{opacity:1}
+.sig-wrap{display:flex;align-items:center;gap:12px}
+.proto-tag{padding:4px 11px;border:1px solid currentColor;border-radius:999px;font-size:12px;line-height:1.3;white-space:nowrap}
 .lang{display:flex;gap:2px;border:1px solid currentColor;border-radius:999px;padding:3px}
 .lang button{padding:4px 11px;border-radius:999px;font-size:12px;letter-spacing:.1em}
 .lang button[aria-pressed="true"]{background:#fff;color:#000}
@@ -165,7 +167,7 @@ dialog[open]{display:grid;grid-template-columns:1.4fr 1fr}
 
 <header class="top">
   <div class="wrap top-in">
-    <a class="sig" href="#top">Migal</a>
+    <div class="sig-wrap"><a class="sig" href="#top">Migal</a><span class="proto-tag">Prototype</span></div>
     <nav class="menu" aria-label="Menu">
       <a href="#oeuvres" data-i18n="nav.works">Œuvres</a>
       <a href="#atelier" data-i18n="nav.studio">Atelier</a>

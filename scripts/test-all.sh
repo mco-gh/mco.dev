@@ -11,14 +11,19 @@
 cd "$(dirname "$0")/.." || exit 1
 
 if [ $# -eq 0 ]; then
-  for config in apps/*/playwright.config.js; do
+  for config in apps/*/playwright.config.js apps/proto/*/playwright.config.js; do
     set -- "$@" "$(basename "$(dirname "$config")")"
   done
 fi
 
+# Prototypes are in apps/proto/.
+folder() {
+  if [ -d "apps/proto/$1" ]; then echo "apps/proto/$1"; else echo "apps/$1"; fi
+}
+
 for app in "$@"; do
-  if [ ! -f "apps/$app/playwright.config.js" ]; then
-    echo "No tests found for \"$app\" (looked in apps/$app)" >&2
+  if [ ! -f "$(folder "$app")/playwright.config.js" ]; then
+    echo "No tests found for \"$app\" (looked in $(folder "$app"))" >&2
     exit 1
   fi
 done
@@ -31,10 +36,11 @@ start=$SECONDS
 for app in "$@"; do
   printf '%-12s' "$app"
   began=$SECONDS
-  if [ ! -d "apps/$app/node_modules" ]; then
-    echo "FAIL  not installed: run npm install in apps/$app"
+  dir=$(folder "$app")
+  if [ ! -d "$dir/node_modules" ]; then
+    echo "FAIL  not installed: run npm install in $dir"
     failed="$failed $app"
-  elif (cd "apps/$app" && npm test -- --workers=2) > "$logs/$app.txt" 2>&1 < /dev/null; then
+  elif (cd "$dir" && npm test -- --workers=2) > "$logs/$app.txt" 2>&1 < /dev/null; then
     echo "pass  $((SECONDS - began))s"
   else
     echo "FAIL  $((SECONDS - began))s"

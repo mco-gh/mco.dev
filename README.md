@@ -9,6 +9,8 @@ collection of small, free [web apps](https://mco.dev/apps) I've built.
 
 - `content/post/`: the blog posts and pages, in Markdown
 - `apps/<app>/`: the apps, served at `mco.dev/<app>/`. Each one is a git submodule with its own repo.
+- `apps/proto/<app>/`: prototypes, also served at `mco.dev/<app>/` but not listed on the Apps page.
+  Three of them (`djam`, `lmt`, `migal`) are plain folders in this repo, not submodules.
 - `static/`: images, styles and other files, copied to the site as they are
 - `data/links.yaml`: the short links listed at [mco.dev/links](https://mco.dev/links)
 - `layouts/`, `themes/tranquilpeak/`: the site's templates and theme
