@@ -1,7 +1,7 @@
 +++
 categories = ["Science and Health"]
 tags = ["Covid-19", "Hospitals"]
-title= ""
+title = "ICU"
 date = "2021-02-28"
 coverImage = "/img/icu.jpg"
 draft = true
