@@ -1,4 +1,4 @@
-# Moves the static/aipac submodule to the latest commit of mco-gh/aipac, whose own
+# Moves the apps/aipac submodule to the latest commit of mco-gh/aipac, whose own
 # nightly workflow rebuilds the FEC data. Pushing here makes Netlify redeploy.
 name: Update AIPAC Money in Congress
 
@@ -17,17 +17,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Move static/aipac to the latest commit
+      - name: Move apps/aipac to the latest commit
         run: |
-          git submodule update --init static/aipac
-          git -C static/aipac fetch --depth=1 origin main
-          git -C static/aipac checkout --detach FETCH_HEAD
-          if git diff --quiet -- static/aipac; then
-            echo "static/aipac is already up to date."
+          git submodule update --init apps/aipac
+          git -C apps/aipac fetch --depth=1 origin main
+          git -C apps/aipac checkout --detach FETCH_HEAD
+          if git diff --quiet -- apps/aipac; then
+            echo "apps/aipac is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add static/aipac
+          git add apps/aipac
           git commit -m "Update AIPAC Money in Congress data"
           git push

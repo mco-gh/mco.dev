@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "static",
+      "name": "apps",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "4174", "--directory", "/Users/mco/p/mco.dev/static"],
+      "runtimeArgs": ["-m", "http.server", "4174", "--directory", "/Users/mco/p/mco.dev/apps"],
       "port": 4174
     },
     {

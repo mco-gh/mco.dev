@@ -1,93 +1,93 @@
 [submodule "static/chess"]
-	path = static/chess
+	path = apps/chess
 	url = https://github.com/mco-gh/chess.git
 [submodule "static/talk"]
-	path = static/talk
+	path = apps/talk
 	url = https://github.com/mco-gh/talk.git
 [submodule "static/bg"]
-	path = static/bg
+	path = apps/bg
 	url = https://github.com/mco-gh/bg.git
 [submodule "static/words"]
-	path = static/words
+	path = apps/words
 	url = https://github.com/mco-gh/words.git
 [submodule "static/bookshelf"]
-	path = static/bookshelf
+	path = apps/bookshelf
 	url = https://github.com/mco-gh/bookshelf.git
 [submodule "static/riffle"]
-	path = static/riffle
+	path = apps/riffle
 	url = https://github.com/mco-gh/riffle.git
 [submodule "static/code"]
-	path = static/code
+	path = apps/code
 	url = https://github.com/mco-gh/code.git
 [submodule "static/four"]
-	path = static/four
+	path = apps/four
 	url = https://github.com/mco-gh/four.git
 [submodule "static/gin"]
-	path = static/gin
+	path = apps/gin
 	url = https://github.com/mco-gh/gin.git
 [submodule "static/sheet"]
-	path = static/sheet
+	path = apps/sheet
 	url = https://github.com/mco-gh/sheet.git
 [submodule "static/geo"]
-	path = static/geo
+	path = apps/geo
 	url = https://github.com/mco-gh/geo.git
 [submodule "static/quiz"]
-	path = static/quiz
+	path = apps/quiz
 	url = https://github.com/mco-gh/quiz.git
 [submodule "static/analyze"]
-	path = static/analyze
+	path = apps/analyze
 	url = https://github.com/mco-gh/analyze.git
 [submodule "static/fb"]
-	path = static/fb
+	path = apps/fb
 	url = https://github.com/mco-gh/fb.git
 [submodule "static/modelage"]
-	path = static/modelage
+	path = apps/modelage
 	url = https://github.com/mco-gh/modelage.git
 [submodule "static/frets"]
-	path = static/frets
+	path = apps/frets
 	url = https://github.com/mco-gh/frets.git
 [submodule "static/mpsg"]
-	path = static/mpsg
+	path = apps/mpsg
 	url = https://github.com/mco-gh/mpsg.git
 [submodule "static/turntable"]
-	path = static/turntable
+	path = apps/turntable
 	url = https://github.com/mco-gh/turntable.git
 [submodule "static/pomo"]
-	path = static/pomo
+	path = apps/pomo
 	url = https://github.com/mco-gh/pomo.git
 [submodule "static/bridge"]
-	path = static/bridge
+	path = apps/bridge
 	url = https://github.com/mco-gh/bridge.git
 [submodule "static/ai"]
-	path = static/ai
+	path = apps/ai
 	url = https://github.com/mco-gh/ai.git
 [submodule "static/drum"]
-	path = static/drum
+	path = apps/drum
 	url = https://github.com/mco-gh/drum.git
 [submodule "static/aipac"]
-	path = static/aipac
+	path = apps/aipac
 	url = https://github.com/mco-gh/aipac.git
 [submodule "static/starweight"]
-	path = static/starweight
+	path = apps/starweight
 	url = https://github.com/mco-gh/starweight.git
 [submodule "static/playlist"]
-	path = static/playlist
+	path = apps/playlist
 	url = https://github.com/mco-gh/playlist.git
 [submodule "static/memex"]
-	path = static/memex
+	path = apps/memex
 	url = https://github.com/mco-gh/memex
 [submodule "static/laws"]
-	path = static/laws
+	path = apps/laws
 	url = https://github.com/mco-gh/laws.git
 [submodule "static/delay"]
-	path = static/delay
+	path = apps/delay
 	url = https://github.com/mco-gh/delay.git
 [submodule "static/hush"]
-	path = static/hush
+	path = apps/hush
 	url = https://github.com/mco-gh/hush.git
 [submodule "static/progress"]
-	path = static/progress
+	path = apps/progress
 	url = https://github.com/mco-gh/progress.git
 [submodule "static/mcd"]
-	path = static/mcd
+	path = apps/mcd
 	url = https://github.com/mco-gh/mcd.git

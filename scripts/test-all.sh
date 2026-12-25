@@ -11,14 +11,14 @@
 cd "$(dirname "$0")/.." || exit 1
 
 if [ $# -eq 0 ]; then
-  for config in static/*/playwright.config.js; do
+  for config in apps/*/playwright.config.js; do
     set -- "$@" "$(basename "$(dirname "$config")")"
   done
 fi
 
 for app in "$@"; do
-  if [ ! -f "static/$app/playwright.config.js" ]; then
-    echo "No tests found for \"$app\" (looked in static/$app)" >&2
+  if [ ! -f "apps/$app/playwright.config.js" ]; then
+    echo "No tests found for \"$app\" (looked in apps/$app)" >&2
     exit 1
   fi
 done
@@ -31,10 +31,10 @@ start=$SECONDS
 for app in "$@"; do
   printf '%-12s' "$app"
   began=$SECONDS
-  if [ ! -d "static/$app/node_modules" ]; then
-    echo "FAIL  not installed: run npm install in static/$app"
+  if [ ! -d "apps/$app/node_modules" ]; then
+    echo "FAIL  not installed: run npm install in apps/$app"
     failed="$failed $app"
-  elif (cd "static/$app" && npm test -- --workers=2) > "$logs/$app.txt" 2>&1 < /dev/null; then
+  elif (cd "apps/$app" && npm test -- --workers=2) > "$logs/$app.txt" 2>&1 < /dev/null; then
     echo "pass  $((SECONDS - began))s"
   else
     echo "FAIL  $((SECONDS - began))s"
