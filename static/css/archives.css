@@ -1,0 +1,53 @@
+/* The Archives page (layouts/taxonomy/archive.terms.html). The theme sets 1rem = 10px.
+   The colors are the sidebar's: teal fading into navy. */
+.arc { --teal: #1a7089; --navy: #2a3f8c; --tint: #eaf4f7; --line: #e3e9ee; --soft: #5b6873;
+  max-width: 86rem; margin: 0 auto; padding: 4rem 2.4rem 8rem; color: #2f3a44; font-family: "Open Sans", sans-serif; }
+.arc :is(h1, h2, h3, p, ul) { margin: 0; padding: 0; }
+.arc :is(a, button, input):focus-visible { outline: 3px solid #349ef3; outline-offset: 2px; }
+
+.arc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.6rem; margin-bottom: 2.4rem; }
+.arc-head h1 { font-size: 4rem; line-height: 1.2; }
+.arc-head p { color: var(--soft); font-size: 1.6rem; }
+
+.arc-tools label { display: block; margin-bottom: .6rem; font-size: 1.4rem; font-weight: 700; }
+.arc-tools input { box-sizing: border-box; width: 100%; height: 5rem; padding: 0 1.8rem; border: 2px solid #8fa3b0; border-radius: 14px;
+  background: #fff; color: inherit; font: 1.7rem "Open Sans", sans-serif; }
+.arc-tools input::placeholder { color: #6b7780; opacity: 1; }
+.arc-topics { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; }
+.arc-topics button { min-height: 3.6rem; padding: 0 1.4rem; border: 0; border-radius: 999px; background: var(--tint); color: var(--teal);
+  font: 700 1.4rem "Open Sans", sans-serif; cursor: pointer; }
+.arc-topics button:hover { background: #d5e9ef; }
+.arc-topics button[aria-pressed="true"] { background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; }
+.arc-topics button span { margin-left: .5rem; font-weight: 400; }
+
+.arc-years { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; margin-top: 2.4rem; padding: 1.2rem 0; border-block: 1px solid var(--line); }
+.arc-years a { padding: .4rem 0; color: var(--soft); font-size: 1.5rem; font-weight: 600; }
+.arc-years a:hover { color: var(--navy); text-decoration: underline; }
+.arc-status { font-size: 1.5rem; color: var(--soft); }
+.arc .arc-status:not(:empty) { padding-top: 2rem; }
+
+.arc-year { margin-top: 2.8rem; }
+.arc-year h2 { display: flex; align-items: baseline; gap: 1.4rem; margin-bottom: 1.2rem; font-size: 4.4rem; font-weight: 700; line-height: 1.2;
+  letter-spacing: -.02em; color: var(--teal); scroll-margin-top: 7rem; }
+.arc-year h2 span { font-size: 1.4rem; font-weight: 400; letter-spacing: 0; color: var(--soft); }
+.arc-month { display: grid; grid-template-columns: 11rem minmax(0, 1fr); padding: 1rem 0; border-top: 1px solid var(--line); }
+.arc-month h3 { padding-top: .8rem; font-size: 1.5rem; font-weight: 700; line-height: 1.5; color: var(--navy); }
+.arc-month ul { list-style: none; }
+.arc-month li { margin: 0; }
+.arc-month li a { display: flex; align-items: baseline; gap: 1.4rem; padding: .8rem 1.2rem; border-radius: 10px; color: inherit; font-size: 1.6rem;
+  line-height: 1.5; text-decoration: none; }
+.arc-month li a:hover { background: var(--tint); color: var(--navy); }
+.arc-month time { flex: none; width: 2.2rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--soft); }
+.arc-title { overflow-wrap: anywhere; }
+.arc [hidden], .arc-years:not(:has(a:not([hidden]))) { display: none; }
+
+@media (max-width: 600px) {
+  .arc { padding: 1.6rem 1.6rem 6rem; }
+  .arc-month { display: block; }
+  .arc-month h3 { padding: .4rem 0; }
+  .arc-month li a { padding-inline: 0; }
+  .arc-years a { padding: .7rem 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .arc-month li a, .arc-topics button { transition: background-color .15s, color .15s; }
+}

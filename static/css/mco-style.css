@@ -38,7 +38,7 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
   #sidebar[data-behavior] .sidebar-profile img.mco-wordmark { width: 62px; border-radius: 4px; }
 }
 
-/* Menu spacing: no extra gap between the main menu (ending at Archives) and the next group
+/* Menu spacing: no extra gap between the main menu (ending at GitHub) and the next group
    (Newsletter, RSS), so every item is spaced alike; a bit more room above the Palestine banner. */
 #sidebar ul.sidebar-buttons.sidebar-main-menu { margin-bottom: 0; }
 #sidebar ul.sidebar-buttons.sidebar-banner { margin-top: 35px; }

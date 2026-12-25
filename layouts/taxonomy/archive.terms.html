@@ -1,0 +1,67 @@
+{{- /* The Archives page (/archives/), used instead of the theme's version. Its styles are in
+       static/css/archives.css; static/js/archives.js adds the search box and topic buttons.
+       Pages with no date (About, Apps...) come out of Hugo as year 1, and are listed at the end. */ -}}
+{{ partial "head.html" . }}
+  <body>
+    <link rel="stylesheet" href="/css/archives.css">
+    <div id="blog">
+      {{ partial "header.html" . }}
+      {{ partial "sidebar.html" . }}
+      <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+        {{- $years := (where .Site.RegularPages "Type" "post").GroupByDate "2006" -}}
+        {{- range $years }}{{ if ne .Key "0001" }}{{ $.Scratch.Add "posts" (len .Pages) }}{{ $.Scratch.Set "first" .Key }}{{ end }}{{ end }}
+        <main class="arc">
+          <header class="arc-head">
+            <h1>Archives</h1>
+            <p>{{ $.Scratch.Get "posts" }} posts since {{ $.Scratch.Get "first" }}</p>
+          </header>
+
+          <form class="arc-tools" id="arc-tools" role="search" action="/archives/" hidden>
+            <label for="arc-q">Search titles and dates</label>
+            <input id="arc-q" name="q" type="search" placeholder="chess, or March 2020" autocomplete="off" enterkeyhint="search">
+            <div class="arc-topics" id="arc-topics" role="group" aria-label="Show posts by topic"></div>
+          </form>
+
+          <nav class="arc-years" aria-label="Jump to a year">
+            {{- range $years }}{{ if ne .Key "0001" }}
+            <a href="#y{{ .Key }}">{{ .Key }}</a>
+            {{- end }}{{ end }}
+          </nav>
+          <p class="arc-status" id="arc-status" role="status"></p>
+
+          {{ range $years }}{{ if ne .Key "0001" }}
+          <section class="arc-year">
+            <h2 id="y{{ .Key }}">{{ .Key }} <span>{{ len .Pages }} {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span></h2>
+            {{ range .Pages.GroupByDate "January" }}
+            <div class="arc-month">
+              <h3>{{ .Key }}</h3>
+              <ul>
+                {{- range .Pages }}
+                <li data-topics="{{ with .Params.categories }}{{ delimit . "|" }}{{ end }}" data-date="{{ .Date.Format "January 2 2006 2006-01-02 2006/01/02" }}">
+                  <a href="{{ .Permalink }}"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2" }}</time><span class="arc-title">{{ .Title }}</span></a>
+                </li>
+                {{- end }}
+              </ul>
+            </div>
+            {{ end }}
+          </section>
+          {{ end }}{{ end }}
+
+          {{ range $years }}{{ if eq .Key "0001" }}
+          <section class="arc-year">
+            <h2 id="pages">Pages</h2>
+            <div class="arc-month">
+              <h3>No date</h3>
+              <ul>
+                {{- range .Pages }}
+                <li data-topics="" data-date=""><a href="{{ .Permalink }}"><span class="arc-title">{{ .Title }}</span></a></li>
+                {{- end }}
+              </ul>
+            </div>
+          </section>
+          {{ end }}{{ end }}
+        </main>
+      </div>
+    </div>
+    <script src="/js/archives.js" defer></script>
+{{ partial "foot.html" . }}
