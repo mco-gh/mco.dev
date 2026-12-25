@@ -74,3 +74,16 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 #site-results mark { padding: 0 .1em; border-radius: 3px; background: #ffec9e; color: inherit; }
 #site-results .site-more { border: 0; }
 .site-more button { min-height: 4rem; padding: 0 1.8rem; border: 0; border-radius: 999px; background: #eaf4f7; color: #1a7089; font: 700 1.5rem "Open Sans", sans-serif; cursor: pointer; }
+
+/* Text: looser letter spacing, larger post text and darker colors than the theme's, for easier reading. */
+:is(h1, h2, h3, h4, h5, h6) { letter-spacing: -.015em; }
+.post .post-content, .postShorten :is(.postShorten-content, .postShorten-excerpt) { letter-spacing: normal; color: #3a4247; }
+@media only screen and (min-width: 768px) { .post-content { font-size: 1.8rem; } }
+.post .post-meta, .postShorten .postShorten-meta { font-size: 1.4rem; }
+.post .post-meta, .post .post-meta a, .postShorten .postShorten-meta, .postShorten .postShorten-meta a, .caption { color: #5b6873; }
+.post-footer .text-color-light { color: #5b6873 !important; }
+
+/* Links. :where() adds no weight, so a page's own link styles (app cards, buttons) still win. */
+:is(.post-content, .post-footer, .postShorten-excerpt, .postShorten-content) a:where(:not(.btn, .tag)) { color: #0b6bb8; }
+:is(.post-content, .post-footer, .postShorten-excerpt, .postShorten-content) a:where(:not(.btn, .tag, .postShorten-excerpt_link)) { text-decoration: underline; text-underline-offset: .15em; }
+.tag--primary, a.tag--primary { color: #0b6bb8 !important; border-color: #0b6bb8; }

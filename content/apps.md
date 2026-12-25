@@ -43,6 +43,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 .app-card-body { flex: 1; display: flex; flex-direction: column; padding: 2.4rem 2.8rem 2.8rem; }
 .app-card h3 { margin: 0; font-size: 2.6rem; line-height: 1.3; }
 .app-card h3 a, .app-card h3 a:visited { color: #349ef3; }
+.app-card h3 a:not(:hover) { text-decoration: none; }
 .app-card h3 a { display: inline-flex; align-items: center; gap: .9rem; }
 .post .post-content .app-card h3 img.app-icon { display: block; flex: none; width: 3.2rem; height: 3.2rem; margin: 0; border: 0; box-shadow: none; }
 /* Scoped under .post .post-content to outrank the theme's paragraph spacing. */
