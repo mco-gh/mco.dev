@@ -1,3 +1,7 @@
+/* The page background and layout, kept from the old countdown's stylesheet. */
+html { height: 100%; }
+body { min-height: 100%; display: flex; justify-content: center; align-items: center; background: #EEE; }
+
 /* mco.dev overrides, loaded after the Tranquilpeak theme CSS. */
 
 /* Left sidebar: 180px instead of the theme's 250px on screens 1024px and wider
