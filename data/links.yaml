@@ -78,7 +78,7 @@
   url: "https://docs.google.com/presentation/d/e/2PACX-1vSWwKWYtt78Yxyrlzl3-NdQ9-kJDa2Ew3CNyfRBi5oHkieerM1WRoGfrFjRqPloP2XPrXqByZynEdGw/pub?start=false&loop=false&delayms=3000"
   desc: "Deploying Python Apps in the Cloud the Easy Way"
 - key: pytour
-  url: "https://www.oreilly.com/programming/free/files/a-whirlwind-tour-of-python.pdf"
+  url: "https://jakevdp.github.io/WhirlwindTourOfPython/"
   desc: "Jake's Whirlwind Tour of Python"
 - key: run
   url: "https://codelabs.developers.google.com/codelabs/cloud-run-dev2prod#0"

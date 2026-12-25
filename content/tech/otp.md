@@ -16,8 +16,8 @@ Have you ever wondered how this works? The article linked below provides a simpl
 
 <br>
 
-<blockquote class="quoteback" darkmode="" data-title="How%20does%20the%20Time-Based%20One-Time%20Password%20(TOTP)%20algorithm%20work%3F%20-%20Digital%20Bunker" data-author="" cite="https://blog.digitalbunker.dev/2020/08/27/how-do-time-based-one-time-password-totp-services-work/">
+<blockquote class="quoteback" darkmode="" data-title="How%20does%20the%20Time-Based%20One-Time%20Password%20(TOTP)%20algorithm%20work%3F%20-%20Digital%20Bunker" data-author="" cite="https://digitalbunker.dev/how-do-time-based-one-time-password-totp-services-work/">
                       How does the Time-Based One-Time Password (TOTP) algorithm work?
-                      <footer> <cite><a href="https://blog.digitalbunker.dev/2020/08/27/how-do-time-based-one-time-password-totp-services-work/">https://blog.digitalbunker.dev/2020/08/27/how-do-time-based-one-time-password-totp-services-work/</a></cite></footer>
+                      <footer> <cite><a href="https://digitalbunker.dev/how-do-time-based-one-time-password-totp-services-work/">https://digitalbunker.dev/how-do-time-based-one-time-password-totp-services-work/</a></cite></footer>
                       </blockquote>
                       <script note="" src="https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js"></script>

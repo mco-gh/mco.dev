@@ -20,8 +20,8 @@ This is a case where the current trend toward "Explainable AI" would come in han
 
 <br>
 
-<blockquote class="quoteback" darkmode="" data-title="How%20beautiful%20is%20your%20website%20%3F%20%7C%20Myraah%20Visual%20Mind%20AI%20-%20Free%20Tool%20To%20Analyse%20Visual%20Quality%20Of%20your%20Website" data-author="" cite="https://myraah.io/index.php/visualmind">
+<blockquote class="quoteback" darkmode="" data-title="How%20beautiful%20is%20your%20website%20%3F%20%7C%20Myraah%20Visual%20Mind%20AI%20-%20Free%20Tool%20To%20Analyse%20Visual%20Quality%20Of%20your%20Website%20(archived)" data-author="" cite="https://web.archive.org/web/20250916193531/https://myraah.io/index.php/visualmind">
                       How attractive is your website?
-                      <footer> <cite><a href="https://myraah.io/index.php/visualmind">https://myraah.io/index.php/visualmind</a></cite></footer>
+                      <footer> <cite><a href="https://web.archive.org/web/20250916193531/https://myraah.io/index.php/visualmind">https://myraah.io/index.php/visualmind</a> (archived)</cite></footer>
                       </blockquote>
                       <script note="" src="https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js"></script>

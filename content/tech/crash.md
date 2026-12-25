@@ -24,10 +24,10 @@ Read the whole amazing story in the article linked below.
 
 <br>
 
-<blockquote class="quoteback" darkmode="" data-title="PART%20ONE%3A%20Crashing%20the%20System%20" data-author="" cite="http://www.mit.edu/hacker/part1.html">
+<blockquote class="quoteback" darkmode="" data-title="PART%20ONE%3A%20Crashing%20the%20System%20(archived)" data-author="" cite="https://web.archive.org/web/20260208204042/http://www.mit.edu/hacker/part1.html">
                       On January 15, 1990, AT&amp;T's long-distance 
 telephone switching system crashed.
-                      <footer> <cite><a href="http://www.mit.edu/hacker/part1.html">http://www.mit.edu/hacker/part1.html</a></cite></footer>
+                      <footer> <cite><a href="https://web.archive.org/web/20260208204042/http://www.mit.edu/hacker/part1.html">http://www.mit.edu/hacker/part1.html</a> (archived)</cite></footer>
                       </blockquote>
                       <script note="" src="https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js"></script>
 

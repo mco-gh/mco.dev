@@ -32,7 +32,7 @@ Click through to read this brief and valuable resource for yourself. It might ju
 
 <br>
 
-<blockquote class="quoteback" darkmode="" data-title="How%20to%20write%20in%20plain%20English" data-author="Super User" cite="http://www.plainenglish.co.uk/how-to-write-in-plain-english.html">
+<blockquote class="quoteback" darkmode="" data-title="How%20to%20write%20in%20plain%20English" data-author="Super User" cite="https://www.plainenglish.co.uk/free-guides/how-to-write-in-plain-english">
 If you spend more than an hour a day writing, you are to an extent a professional writer. So it's vital that you get it right.
-<footer>Super User<cite> <a href="http://www.plainenglish.co.uk/how-to-write-in-plain-english.html">http://www.plainenglish.co.uk/how-to-write-in-plain-english.html</a></cite></footer>
+<footer>Super User<cite> <a href="https://www.plainenglish.co.uk/free-guides/how-to-write-in-plain-english">https://www.plainenglish.co.uk/free-guides/how-to-write-in-plain-english</a></cite></footer>
 </blockquote><script note="" src="https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js"></script>

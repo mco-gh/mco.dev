@@ -10,11 +10,11 @@ I'm often asked to recommend a book to help students get started learning Python
 
 <!--more-->
 
-Jake VanderPlas' <a target="_blank" href="https://mco.fyi/pytour">A Whirlwind Tour of Python</a> provides a quick guided tour of essential things you should know in order to get started using Python, in less than 100 pages. The price is right too: it's free.
+Jake VanderPlas' <a target="_blank" href="https://jakevdp.github.io/WhirlwindTourOfPython/">A Whirlwind Tour of Python</a> provides a quick guided tour of essential things you should know in order to get started using Python, in less than 100 pages. The price is right too: it's free.
 
 <br>
 
-<a target="_blank" href="https://mco.fyi/pytour">
+<a target="_blank" href="https://jakevdp.github.io/WhirlwindTourOfPython/">
 <img height="400" src="/img/pytour.gif">
 </a>
 
@@ -23,7 +23,7 @@ For those who prefer a more comprehensive, tutorial style, I highly recommend Al
 <br>
 
 <a target="blank" href="https://automatetheboringstuff.com/">
-<img height="400" src="https://automatetheboringstuff.com/images/automate_2e_cover.png">
+<img height="400" src="/img/automate.png">
 </a>
 
 <br>
@@ -33,7 +33,7 @@ For those who prefer a more comprehensive, tutorial style, I highly recommend Al
 - <a target="_blank" href="https://codingbat.com/python">CodingBat for Python</a> - Coding Practice Exercises
 - <a target="_blank" href="https://www.greenteapress.com/thinkpython/thinkpython.pdf">Think Python</a>, by Allen Downey
 - <a target="_blank" href="https://learnpythonthehardway.org/">Learn Python the Hard Way</a>, by Zed Shaw
-- <a target="_blank" href="https://dabeaz-course.github.io/practical-python/Notes/Contents.html">Practical Python Programming</a>, by David Beazley
+- <a target="_blank" href="https://web.archive.org/web/20261011000814/https://dabeaz-course.github.io/practical-python/Notes/Contents.html">Practical Python Programming</a> (archived), by David Beazley
 - <a target="_blank" href="https://www.amazon.com/Programming-Puzzled-Program-Solving-Puzzles/dp/0262534304">
   Programming for the Puzzled:</a>
   Learn to Program While Solving Puzzles, by Srini Devadas

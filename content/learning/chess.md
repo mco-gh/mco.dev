@@ -20,8 +20,8 @@ This article reminded me of my own experience teaching my daughter the game of c
 
 <br>
 
-<blockquote class="quoteback" darkmode="" data-title="Learning%20Chess%20at%2040" data-author="@NautilusMag" cite="http://nautil.us/issue/36/aging/learning-chess-at-40">
+<blockquote class="quoteback" darkmode="" data-title="Learning%20Chess%20at%2040" data-author="@NautilusMag" cite="https://nautil.us/learning-chess-at-40-235919">
                       What I learned trying to keep up with my 4-year-old daughter at the royal game.
-                      <footer>@NautilusMag <cite><a href="http://nautil.us/issue/36/aging/learning-chess-at-40">http://nautil.us/issue/36/aging/learning-chess-at-40</a></cite></footer>
+                      <footer>@NautilusMag <cite><a href="https://nautil.us/learning-chess-at-40-235919">https://nautil.us/learning-chess-at-40-235919</a></cite></footer>
                       </blockquote>
                       <script note="" src="https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js"></script>

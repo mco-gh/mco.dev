@@ -14,4 +14,4 @@ One part of the story here is that we don't have one big presential election in 
 
 <br>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TambSayfCOE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+*The video, "What Happened To The Polls In 2016 — And What You Should Know About Them In 2020", is no longer available.*

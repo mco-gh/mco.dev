@@ -16,7 +16,7 @@ The interesting back story on this study is how it was conducted. Participation 
 
 Another innovative feature: based on your response, the survey predicts your dialect of English. This incentive, combined with easy access worldwide and the fact that the survey went viral on Reddit and Facebook, led to unheard of participation levels.
 
-You can take the test yourself at <a href="http://archive.gameswithwords.org/WhichEnglish/" target="_blank">Which Engish?</a>.
+You can take the test yourself at <a href="https://web.archive.org/web/20260829060229/http://archive.gameswithwords.org/WhichEnglish/" target="_blank">Which English?</a> (archived).
 
 <br>
 
