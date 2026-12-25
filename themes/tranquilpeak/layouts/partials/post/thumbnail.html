@@ -1,0 +1,12 @@
+{{/* The small picture beside a post in a list. The theme shows it at 140x140, so this makes a 280x280
+     copy (sharp on high-density screens) of the post's full-size picture in static/img, which config.toml
+     mounts as assets/img. WebP pictures are used as they are: Hugo 0.69, on Netlify, can't read them.
+     Call it with the picture's address, e.g. "https://mco.dev/img/cube.jpg". */}}
+{{- $src := . -}}
+{{- $path := strings.TrimPrefix "/" (replace . ("/" | absURL) "") -}}
+{{- if findRE `(?i)^img/.+\.(jpe?g|png)$` $path -}}
+  {{- with resources.Get $path -}}
+    {{- $src = (.Fill "280x280 Center q80 jpg").Permalink -}}
+  {{- end -}}
+{{- end -}}
+<img alt="" itemprop="image" loading="lazy" width="140" height="140" src="{{ $src }}"/>
