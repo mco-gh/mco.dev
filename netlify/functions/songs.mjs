@@ -57,8 +57,15 @@ const plays = (v) => {
     && long >= SHORTEST && long <= LONGEST;
 };
 
-// The same song often turns up as the video, the audio and the lyric video.
-const sameSong = (title) => title.toLowerCase().replace(/[([].*?[)\]]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// The same song often turns up as the video, the audio and the lyric video, or with and
+// without the artist: "Take Five" and "Dave Brubeck - Take Five". One-word titles
+// have to match exactly, as they're too likely to be part of another song's.
+const plain = (title) => title.toLowerCase().replace(/[([].*?[)\]]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const within = (short, long) => short.includes(' ') && ` ${long} `.includes(` ${short} `);
+export const sameSong = (a, b) => {
+  const [x, y] = [plain(a), plain(b)];
+  return Boolean(x && y) && (x === y || within(x, y) || within(y, x));
+};
 
 async function findSongs(q) {
   const lists = await youtube('search', { part: 'snippet', type: 'playlist', q: `${q} songs`, maxResults: PLAYLISTS, safeSearch: 'moderate' });
@@ -83,13 +90,11 @@ async function findSongs(q) {
   for (let i = 0; i < ids.length; i += 50) batches.push(ids.slice(i, i + 50));
   const videos = (await Promise.all(batches.map((b) => youtube('videos', { part: 'snippet,contentDetails,status', id: b.join(','), maxResults: 50 })))).flat();
 
-  const songs = [], titles = new Set();
+  const songs = [];
   for (const v of videos) {
     if (songs.length === MOST) break;
     if (!plays(v)) continue;
-    const key = sameSong(v.snippet.title) || v.id;
-    if (titles.has(key)) continue;
-    titles.add(key);
+    if (songs.some((s) => sameSong(s.title, v.snippet.title))) continue;
     songs.push({ id: v.id, title: v.snippet.title, artist: v.snippet.channelTitle.replace(/VEVO$| - Topic$/, '') });
   }
   return songs;
