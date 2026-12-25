@@ -20,8 +20,8 @@ import pathlib
 import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-# Words' own notes folder, where the notes already were. Words needs no setting.
-PROJECT = str(ROOT / "static/words").replace("/", "-").replace(".", "-")
+# The notes folder Claude makes for mco.dev itself.
+PROJECT = str(ROOT).replace("/", "-").replace(".", "-")
 NOTES = f"~/.claude/projects/{PROJECT}/memory"
 LOCAL_FILES = [".claude/settings.local.json", ".claude/launch.json"]
 
@@ -60,7 +60,7 @@ launch = (ROOT / ".claude/launch.json").read_text()
 done = []
 for line in git(ROOT, "config", "-f", ".gitmodules", "--get-regexp", r"\.path$").splitlines():
     app = ROOT / line.split(" ", 1)[1]
-    if app.name == "words" or not (app / ".git").exists():
+    if not (app / ".git").exists():
         continue
     keep_out_of_git(app, LOCAL_FILES)
     share_notes(app)
