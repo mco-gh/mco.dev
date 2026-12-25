@@ -51,10 +51,13 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 .tag-count { margin-left: .3rem; color: #5b6873; }
 
 /* The search box on the home page and the 404 page (partials/site-search.html). The theme sets 1rem = 10px. */
-.site-search { display: block; box-sizing: border-box; max-width: 1100px; margin: 0 auto; padding: 2rem; color: #2f3a44; font-family: "Open Sans", sans-serif; text-align: left; }
+.site-search { display: block; box-sizing: border-box; max-width: 790px; margin: 0 auto; padding: 2rem; color: #2f3a44; font-family: "Open Sans", sans-serif; text-align: left; }
 .site-search :is(p, ul, li, form) { margin: 0; padding: 0; }
+/* The box lines up with the posts below it; on the 404 page, where everything is centered, so is the box. */
+.site-search form { max-width: 480px; }
+.site-search:not(:has(#site-results)) form { margin-inline: auto; }
 .site-search [hidden], .postShorten-group[hidden] { display: none; }
-.site-search label { display: block; margin-bottom: .6rem; font-size: 1.5rem; font-weight: 700; }
+.site-box input::placeholder { color: #6b7780; opacity: 1; }
 .site-box { display: flex; }
 .site-box input { box-sizing: border-box; flex: 1; min-width: 0; height: 5rem; padding: 0 1.8rem; border: 2px solid #8fa3b0; border-right: 0;
   border-radius: 14px 0 0 14px; background: #fff; color: inherit; font: 1.7rem "Open Sans", sans-serif; appearance: none; }
