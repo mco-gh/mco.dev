@@ -22,6 +22,8 @@ staticDir = ["static", "apps", "apps/proto"]
 #googleAnalytics = "G-YN0ZXJRY95"
 paginate = 30
 canonifyurls = true
+# Show tag names as the posts write them ("Reina del Cid", not "Reina Del Cid").
+titleCaseStyle = "firstupper"
 
 # The posts and pages are directly in content/, but Hugo treats them as if they were in
 # content/post/: the templates list pages of type "post", which Hugo takes from that folder.

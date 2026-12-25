@@ -16,4 +16,4 @@ Solution: Today’s problem illustrates the power of a geometric series. It star
 
 
 
-On the last day of January you would receive 2**(N-1) = 2**30 or 1,073,741,824 (over one billion) pennies, which is more than 10 million dollars! But it gets even better because we have to sum the pennies received throughout the entire month of January. The sum of all pennies received through day N is given by (2**N) – 1, which, in our case, would be (2**31)-1. That comes to 2,147,483,647 cents or, roughly, 21.5 million dollars.
+On the last day of January you would receive 2\*\*(N-1) = 2\*\*30 or 1,073,741,824 (over one billion) pennies, which is more than 10 million dollars! But it gets even better because we have to sum the pennies received throughout the entire month of January. The sum of all pennies received through day N is given by (2**N) – 1, which, in our case, would be (2**31)-1. That comes to 2,147,483,647 cents or, roughly, 21.5 million dollars.
