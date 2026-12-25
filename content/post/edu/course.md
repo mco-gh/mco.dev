@@ -62,7 +62,7 @@ Anyone interested in learning Python programming in a practical, supportive, and
 
 ### Who will be teaching?
 
-You can find out more about me [here](/about-marc).
+You can find out more about me [here](/about/).
 
 ### Are the classes free?
 

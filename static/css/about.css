@@ -1,0 +1,46 @@
+/* The About page (layouts/_default/about.html). The theme sets 1rem = 10px.
+   Same colors as the Archives page and the sidebar: teal fading into navy. */
+.abt { --teal: #1a7089; --navy: #2a3f8c; --tint: #eaf4f7; --line: #e3e9ee; --soft: #5b6873;
+  max-width: 92rem; margin: 0 auto; padding: 4rem 2.4rem 8rem; color: #2f3a44; font: 1.6rem/1.65 "Open Sans", sans-serif; }
+.abt :is(h1, h2, p, ul, li) { margin: 0; padding: 0; }
+.abt ul { list-style: none; }
+.abt img { display: block; height: auto; }
+.abt h2 { font-size: 2rem; line-height: 1.3; color: var(--teal); }
+.abt a:focus-visible { outline: 3px solid #349ef3; outline-offset: 2px; }
+
+.abt-hero { display: flex; align-items: center; gap: 3.6rem; padding: 3.6rem; border-radius: 24px;
+  background: linear-gradient(110deg, var(--teal), var(--navy)); color: #fff; }
+.abt-hero img { flex: none; width: 20rem; aspect-ratio: 1; object-fit: cover; border: 5px solid #fff; border-radius: 50%; }
+.abt-hero h1 { margin-bottom: 1rem; font-size: 4rem; line-height: 1.2; color: #fff; }
+.abt-hero div { font-size: 1.8rem; }
+
+.abt-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 2.8rem 4rem; margin: 4rem 0; }
+.abt-facts section { padding-top: 1.4rem; border-top: 3px solid var(--teal); }
+.abt-facts p { margin-top: .6rem; }
+
+.abt .abt-photo { width: 100%; border-radius: 18px; }
+
+.abt-likes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 3.2rem 4rem; margin: 4rem 0; }
+.abt-pills { display: flex; flex-wrap: wrap; gap: .8rem; }
+.abt .abt-pills { margin-top: 1.4rem; }
+.abt .abt-pills li { padding: .6rem 1.5rem; border-radius: 18px; background: var(--tint); color: #1a5f75; font-size: 1.5rem; font-weight: 600; line-height: 1.5; }
+
+.abt-more { padding-top: 3.2rem; border-top: 1px solid var(--line); }
+.abt .abt-more ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; margin-top: 1.6rem; }
+.abt-more a { display: block; box-sizing: border-box; height: 100%; padding: 1.6rem 1.8rem; border: 1px solid #c5d3dc; border-radius: 14px; color: inherit; text-decoration: none; }
+.abt-more a:hover { border-color: var(--teal); background: var(--tint); }
+.abt-more strong { display: block; font-size: 1.7rem; color: var(--navy); }
+.abt-more span { display: block; font-size: 1.4rem; line-height: 1.5; color: var(--soft); }
+
+@media (max-width: 1000px) { .abt .abt-more ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) {
+  .abt .abt-more ul { grid-template-columns: 1fr; }
+  .abt { padding: 1.6rem 1.6rem 6rem; }
+  .abt-hero { flex-direction: column; gap: 2rem; padding: 2.8rem 2.2rem; text-align: center; }
+  .abt-hero img { width: 16rem; }
+  .abt-hero h1 { font-size: 3.4rem; }
+  .abt-hero div { font-size: 1.7rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .abt-more a { transition: background-color .15s, border-color .15s; }
+}

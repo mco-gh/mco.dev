@@ -22,7 +22,7 @@ The goal is to demystify technology, to make it more accessible and more inclusi
 
 ## Who will be teaching?
 
-You can find out more about me [here](/about-marc). Modern computing tools have never been more powerful and accessible, but it still helps to have a friendly tour guide. 
+You can find out more about me [here](/about/). Modern computing tools have never been more powerful and accessible, but it still helps to have a friendly tour guide. 
 
 ## Are the classes free?
 

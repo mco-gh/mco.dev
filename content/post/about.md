@@ -1,34 +1,65 @@
 +++
 description = ""
+summary = "I'm an American software engineer based in London. My mission is building tools, tutorials, and online courses to help make computing, mathematics, and data science more accessible and more inclusive."
 tags = ["me"]
 title = "About Marc"
 url = "/about"
+layout = "about"
 thumbnailImage = "img/talks.jpg"
 showMeta = false
 showActions = false
 +++
 
-<img style="margin-right: 20px" height="200" align="left" src="/img/mco.png" />
-<p> 
-I'm an American software engineer based in London.
-My mission is building tools, tutorials, and online courses to help make computing, mathematics, and data science more accessible and more inclusive.
-<br>
-</p>
+<div class="abt-facts">
+<section>
+<h2>Experience</h2>
+<p>Over 40 years as a software developer and engineering manager at Bell Labs, Lucent Technologies, and Google.</p>
+</section>
+<section>
+<h2>Education</h2>
+<p>An MEng degree in Computer Science from Cornell University and a BA in Mathematics from Rutgers University.</p>
+</section>
+<section>
+<h2>Teaching</h2>
+<p>Instructor or guest lecturer at numerous universities in the US and UK.</p>
+</section>
+<section>
+<h2>Writing and patents</h2>
+<p>Co-author of an O'Reilly book on Google Compute Engine, and holder of three patents.</p>
+</section>
+</div>
 
-<!--more-->
+<img class="abt-photo" src="/img/talks.jpg" width="992" height="417" loading="lazy" alt="Marc on stage, giving a talk to a full auditorium">
 
-I have an MEng degree in Computer Science from Cornell University, a BA in Mathematics from Rutgers University, and over 40 years of experience as a software developer and engineering manager at Bell Labs, Lucent Technologies, and Google.
+<div class="abt-likes">
+<section>
+<h2>Professional interests</h2>
+<ul class="abt-pills">
+<li>Python Programming</li>
+<li>Applied Mathematics</li>
+<li>Web Development</li>
+<li>Machine Learning/AI</li>
+<li>Data Science</li>
+<li>Cloud Computing</li>
+</ul>
+</section>
+<section>
+<h2>Other things I'm interested in</h2>
+<ul class="abt-pills">
+<li>Productivity and study hacks</li>
+<li>Playing guitar</li>
+<li>Puzzles, chess, and bridge</li>
+<li>Great books, music, theater, and films (especially documentaries)</li>
+</ul>
+</section>
+</div>
 
-I've taught as an instructor or guest lecturer at numerous universities in the US and UK. I have three patents and co-authored an O'Reilly book on Google Compute Engine. My primary professional interests are Python Programming, Applied Mathematics, Web Development, Machine Learning/AI, Data Science, and Cloud Computing.
-
-Other things I'm interested in:
-
-* productivity and study hacks
-* playing guitar
-* puzzles, chess, and bridge
-* great books, music, theater, and films (especially documentaries)
-
-<br>
-<img style="margin:10px; width:auto; height:auto; max-width:calc(100% - 20px); max-height:300px" src="/img/talks.jpg">
-<br>
-
+<section class="abt-more">
+<h2>See what I'm up to</h2>
+<ul>
+<li><a href="/apps/"><strong>Apps</strong> <span>Small, free web apps I've built</span></a></li>
+<li><a href="/build/"><strong>Course</strong> <span>Build an app with AI</span></a></li>
+<li><a href="/archives/"><strong>Archives</strong> <span>Everything I've posted since 2009</span></a></li>
+<li><a href="https://buttondown.com/mco/"><strong>Newsletter</strong> <span>One Great Thing, by email</span></a></li>
+</ul>
+</section>
