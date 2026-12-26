@@ -14,7 +14,7 @@ In this article, I'm going to explain the fundamental concept behind machine lea
 
 There will be no math or programming. There will be no scary diagrams. You won't need a background in computer science or engineering. All you need is the ability to read and think, which you obviously already have if you've made it this far. 
 
-### Foxes and Dogs
+### Foxes and Dogs {aria-level=2}
 
 There's a cute sentence that is famous for containing every letter in the English language in one short sentence. Have you seen it?
 
@@ -47,7 +47,7 @@ How did you come to know things that you don't even know you know? You've been e
 
 **Observation one:** Thanks to repetition of examples, you know some things (actually lots of things) you didn't even know you know.
 
-### My Friend Hal
+### My Friend Hal {aria-level=2}
 
 I have a friend named Hal. Hal grew up in a non-English speaking household and, at the ripe old age of 30, Hal begins studying English. Hal asks me about this phrase, why "quick brown fox" is fine but "brown quick fox" is incorrect. I do some research and I share with Hal the adjective ordering list above. Hal studies the list exhaustively and whenever he's about to utter a phrase, he mentally checks his formulation against the list.
 
@@ -61,7 +61,7 @@ This works ok but there are several problems:
 
 **Observation two:** You can compensate for the lack of an automatic detection mechanism by internalizing a set of rules (a computer scientist would call this an algorithm) but the rule-based engine is likely to be less efficient, less accurate, and slower than the experience-based engine.
 
-### How Babies Learn
+### How Babies Learn {aria-level=2}
 
 The difference between the two examples above is basically the difference between how a baby acquires language and how an adult acquires language. A baby learns a language by listening to millions of examples, over and over, for many years, most of which come from their personal language tutor (which is why your native language is called your "mother tongue").
 
@@ -73,7 +73,7 @@ This explains why, sadly, after several years of study and pratice, I speak Fren
 
 **Observation three:**  Experience based learning leads to entities that "know" things more deeply, and more intutively than rule based learning.
 
-### So, what is machine learning? 
+### So, what is machine learning? {aria-level=2}
 
 Rather than trying to encode a definitive set of rules, which is the method used by previous generations of artificial intelligence research (and which largely failed), machine learning is the process of training a computer to learn something the same way a child acquires language, by repeated exposure to examples and experience, and fine tuning their understanding based on direct feedback.
 

@@ -45,5 +45,5 @@ is coming to the Google office in London to give a talk. He's one of my heroes. 
 hope to meet him, shake his hand, maybe even have my photo taken with him, if I'm lucky.
 I doubt I'll be saying that about a computer any time soon.
 
-<blockquote class="embedly-card"><h4><a href="https://reallifemag.com/computer-moves/">Computer Moves - Real Life</a></h4><p>About a month ago, I took a part-time job teaching chess to middle schoolers on Manhattan's Lower East Side. I am merely competent at chess and not highly experienced at teaching either. But a friend of mine who runs an after-school program had been looking for someone to fill this position for a long time.</p></blockquote>
+<blockquote class="embedly-card"><h4 aria-level="2"><a href="https://reallifemag.com/computer-moves/">Computer Moves - Real Life</a></h4><p>About a month ago, I took a part-time job teaching chess to middle schoolers on Manhattan's Lower East Side. I am merely competent at chess and not highly experienced at teaching either. But a friend of mine who runs an after-school program had been looking for someone to fill this position for a long time.</p></blockquote>
 <script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>

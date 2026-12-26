@@ -12,7 +12,7 @@ Imagine tossing a coin repeatedly until you get a certain pattern, let’s say H
 
 For example, in this sequence of outcomes:
 
-> **HHTHHTH<span style="color:red">HTT</span>**
+> **HHTHHTH<span style="color:#c00">HTT</span>**
 
 the desired pattern was reached after the 10th toss (highlighted in red).
 
@@ -45,7 +45,7 @@ function display(pattern) {
   subseq = data[pattern].seq.slice(-10);
   first = subseq.substr(0, subseq.length - 3);
   last = subseq.slice(-3);
-  seq.innerHTML = first + "<span style=\"color:red\">" + last + "</span>"
+  seq.innerHTML = first + "<span style=\"color:#c00\">" + last + "</span>"
 }
 
 function refresh() {

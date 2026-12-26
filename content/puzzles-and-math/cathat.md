@@ -21,7 +21,7 @@ It's easier if you use a pencil and paper to keep things straight. If you don't 
   - Hat 2's label says "The cat is not in this hat".
   - Hat 3's label says "The cat is not in hat 1".
 
-<h4>Your challenge is to tell me which hat contains the cat.</h4>
+<h4 aria-level="2">Your challenge is to tell me which hat contains the cat.</h4>
 
 No matter what you do, don't watch this spoiler video. :)
 

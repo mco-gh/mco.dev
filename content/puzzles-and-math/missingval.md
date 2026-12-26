@@ -23,5 +23,5 @@ Today's puzzle was created by Japanese puzzle wizard
 
 <br>
 
-<blockquote class="embedly-card" data-card-controls="0"><h4><a href="https://www.amazon.com/gp/product/161519388X/ref=as_li_tl?ie=UTF8&tag=amafinthebesr-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=161519388X&linkId=47d82eb6fb883a081edaec2a1aeecfa5">Can You Solve My Problems?: Ingenious, Perplexing, and Totally Satisfying Math and Logic Puzzles</a></h4><p>null</p></blockquote>
+<blockquote class="embedly-card" data-card-controls="0"><h4 aria-level="2"><a href="https://www.amazon.com/gp/product/161519388X/ref=as_li_tl?ie=UTF8&tag=amafinthebesr-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=161519388X&linkId=47d82eb6fb883a081edaec2a1aeecfa5">Can You Solve My Problems?: Ingenious, Perplexing, and Totally Satisfying Math and Logic Puzzles</a></h4><p>null</p></blockquote>
 <script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>

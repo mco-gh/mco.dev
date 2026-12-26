@@ -24,5 +24,5 @@ is one of the co-creators of an amazing new learning tool, which provides a seem
 the ability to pause a running video and play with the code in progress.
 Check it out at <a href="https://scrimba.com" target="blank">scrimba.com</a>.
 
-<blockquote class="embedly-card" data-card-controls="0"><h4><a href="https://medium.com/learning-new-stuff/a-simple-technique-to-learn-hard-stuff-ffaa7879bf7c">The Easy Way To Learn Hard Stuff - Learning New Stuff</a></h4><p>The last couple of years I've spent a lot of time teaching myself web development and machine learning. While the subjects have differed a lot - from Javascript, Node and React to Python, Scikit Learn and neural networks - my approach to learning has stayed the same.</p></blockquote>
+<blockquote class="embedly-card" data-card-controls="0"><h4 aria-level="2"><a href="https://medium.com/learning-new-stuff/a-simple-technique-to-learn-hard-stuff-ffaa7879bf7c">The Easy Way To Learn Hard Stuff - Learning New Stuff</a></h4><p>The last couple of years I've spent a lot of time teaching myself web development and machine learning. While the subjects have differed a lot - from Javascript, Node and React to Python, Scikit Learn and neural networks - my approach to learning has stayed the same.</p></blockquote>
 <script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>

@@ -2,7 +2,8 @@
        Pictures are taken to fill the 750px text column, or their own width if that's less; one shown
        at another size can say so with its own sizes="..." attribute, as the Apps page's do.
        Also names embedded players that have no title, for screen readers, and swaps the Quotebacks script
-       for the copy in static/js, which screen readers can follow. */ -}}
+       for the copy in static/js, which screen readers can follow. Darkens the faint colors in code samples,
+       lets the keyboard scroll plain ones, and names the players TikTok and Instagram add. */ -}}
 {{- $html := . -}}
 {{- range (findRE `<img\s[^>]*>` $html | uniq) -}}
   {{- $tag := . -}}
@@ -35,4 +36,20 @@
   {{- end -}}
 {{- end -}}
 {{- $html = replace $html "https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js" "/js/quoteback.js" -}}
+{{- if in $html `class="highlight"` -}}
+  {{- range $faint, $dark := dict "#00a8c8" "#007a93" "#75af00" "#4c7800" "#d88200" "#a05f00" "#f92672" "#d1105a" "#7f7f7f" "#6b6b6b" "#ae81ff" "#7a48d8" "#75715e" "#6b6756" -}}
+    {{- $html = replace $html (print "color:" $faint) (print "color:" $dark) -}}
+  {{- end -}}
+{{- end -}}
+{{- $html = replace $html "<pre><code>" `<pre><code tabindex="0">` -}}
+{{- if or (in $html "tiktok-embed") (in $html "instagram-media") -}}
+  {{- $html = print $html `<script>
+new MutationObserver(function () {
+  document.querySelectorAll('iframe:not([title])').forEach(function (f) {
+    if (/tiktok/.test(f.src)) f.title = 'TikTok video';
+    if (/instagram/.test(f.src)) f.title = 'Instagram post';
+  });
+}).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
+</script>` -}}
+{{- end -}}
 {{- return $html -}}
