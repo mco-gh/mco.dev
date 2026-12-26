@@ -4,6 +4,7 @@ tags = ["Original Poems", "Parenting", "Seattle", "Love"]
 title = "My Morning Sun"
 date = "2021-09-12"
 coverImage = "/img/morningsun.jpg"
+description = "A poem by Marc Cohen: Morning quietly arrives. A bird sings us awake."
 +++
 
 <!--more-->

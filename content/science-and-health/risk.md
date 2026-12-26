@@ -12,4 +12,4 @@ Check out this brilliant new xkcd comic. Make sure to avoid the activity in the 
 
 <br>
 
-<img src="https://imgs.xkcd.com/comics/covid_risk_chart.png">
+<img src="https://imgs.xkcd.com/comics/covid_risk_chart.png" alt="An xkcd chart of activities by Covid risk and non-Covid risk, from staying home (low on both) to winning a test-tube-eating contest at a Covid testing lab (high on both)">

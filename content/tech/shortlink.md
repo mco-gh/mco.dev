@@ -16,7 +16,7 @@ In this article we'll build a simple yet powerful short link service using two o
 
 I love building demos but sometimes they can feel a bit artificial, like you're building a program that no one would actually want to use, just to illustrate some capability or technique. But if you choose carefully, you can find demos that are both simple and useful, which for me is the best possible vehicle for learning.
 
-<img src="/img/SweetSpot.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/SweetSpot.png" alt="The sweet spot: two overlapping circles, one labelled simple and the other useful" width="400" height="400" style="display:block; margin:auto">
 
 ## What problem are we trying to solve?
 
@@ -25,7 +25,7 @@ I always like to start any work with a problem statement because, as Lewis Carro
 I want to share my teaching artifacts but I hate long, hard to remember URLs. In the past I've used a short link service, like `bit.ly`, but there are some problems with that approach:
 
 <br>
-<img src="/img/namespace.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/namespace.png" alt="Bitly refusing the custom link bit.ly/short, with the message This Custom Bitlink is taken" width="400" height="400" style="display:block; margin:auto">
 
 - **globally shared namespace** - Good luck getting your hands on `bit.ly/cloud`. Like the Internet Domain Name System, the gold rush is over and all the nice short names are gone.
 - **trust** - Links you publicize can have a life of their own so you're trusting this service to be a responsible, reliable, and secure custodian of your data.
@@ -52,7 +52,7 @@ Thanks to my last requirement, this program is so simple it hardly warrants a de
 
 <br>
 
-<img src="/img/sldesign.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/sldesign.png" alt="The design: the mco.fyi web page talks to Cloud Run, which talks to Firestore" width="400" height="400" style="display:block; margin:auto">
 
 ## Database - Cloud Firestore
 
@@ -70,7 +70,7 @@ Here's the data model in action as seen in the Google Cloud Console:
 
 <br>
 
-<img src="/img/firestore-console.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/firestore-console.png" alt="The Firestore console, showing the count, description and URL stored for each short link" width="400" height="400" style="display:block; margin:auto">
 
 <br>
 
@@ -381,13 +381,13 @@ Here's what the Cloud Run console looks like after deploying my service:
 
 <br>
 
-<img src="/img/cloud-run.png" width="400" height="200" style="display:block; margin:auto">
+<img src="/img/cloud-run.png" alt="The Cloud Run console, listing the mco-fyi service" width="400" height="200" style="display:block; margin:auto">
 
 One thing I'm quite happy with is the size of this app:
 
 <br>
 
-<img src="/img/small-is-beautiful.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/small-is-beautiful.png" alt="Small is beautiful: a line count of the code, with 114 lines in main.go, 30 in deploy.sh, 63 in 404.html and 86 in home.html, 293 in all" width="400" height="400" style="display:block; margin:auto">
 
 ## Conclusion
 
@@ -395,6 +395,6 @@ Here's the final version of my site in all it's glory:
 
 <br>
 
-<img src="/img/mco.fyi.png" width="400" height="400" style="display:block; margin:auto">
+<img src="/img/mco.fyi.png" alt="The mco.fyi home page: a photo of Meiko the dog beside a table of short links, with how often each was used" width="400" height="400" style="display:block; margin:auto">
 
 That cute guy you see on the home page is Meiko. Whenever you visit a short link at `mco.fyi/something`, his job is to go fetch the long version and return it to your browser. Thanks to Meiko (and Google), my short link service is SIMPLE (Scalable, Intuitive, Managed, Pay-as-you-go, Language-agnostic, and Economical) _and_ useful. If you'd like to try this code for yourself, it's available on [Github](https://github.com/marcacohen/mco.fyi) and here's a [slide version](https://mco.fyi/links) of this story.

@@ -10,7 +10,7 @@ When I interviewed for my job at Google, I got asked all the usual questions abo
 <!--more-->
 I even got slammed with one of those old-school brain teasers straight out of [How Would You Move Mount Fuji?](https://www.amazon.com/How-Would-Move-Mount-Fuji-ebook/dp/B000Q67H6I). But six years later, one question stands out above all the others I was asked that day.
 
-<img src="/img/grace.jpg" align="left" style="margin: 15px">
+<img src="/img/grace.jpg" alt="Grace Hopper in her Navy uniform, in front of the notebook page with the famous computer moth" align="left" style="margin: 15px">
 
 My interviewer was a wise and witty brit named Simon, who would become my
 first manager at Google. Here's what he asked me: "How would you explain cloud computing to your grandmother?".

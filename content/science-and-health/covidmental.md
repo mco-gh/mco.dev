@@ -23,7 +23,7 @@ This image summarizes the results graphically:
 
 <br>
 
-<img src="/img/covidmental.png">
+<img src="/img/covidmental.png" alt="CDC chart: in late June 2020, 40% of US adults reported struggling with mental health or substance use. 31% had anxiety or depression symptoms, 26% trauma or stress-related symptoms, 13% started or increased substance use, and 11% seriously considered suicide">
 
 <br>
 

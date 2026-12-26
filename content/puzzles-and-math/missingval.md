@@ -14,7 +14,7 @@ The numbers in the following graph are arranged logically, according to a simple
 
 <br>
 
-<img src="/img/missingval2.png">
+<img src="/img/missingval2.png" alt="A chain of numbered circles, where each pair has arrows leading to the next number: 72 and 99 lead to 27, 27 and 45 to 18, 18 and 39 to 21, 21 and 36 to a question mark, the question mark and 28 to 13, and 13 and 21 to 7">
 
 If you get the answer quickly, it's probably wrong - check your work on the whole graph. If you don't get it right away, let it roll around your mind for a while and come back to it every so often. When you least expect it, the answer will come to you, bringing with it the joy of discovery.
 

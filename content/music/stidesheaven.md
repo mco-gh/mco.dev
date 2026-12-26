@@ -4,6 +4,7 @@ tags = ["Elliott Smith", "Lyrics", "Music"]
 title = "St. Ides Heaven"
 date = "2018-12-29"
 coverImage = "/img/stidesheaven.jpg"
+description = "The words to Elliott Smith’s song St. Ides Heaven, with a video."
 +++
 
 <!--more-->

@@ -10,7 +10,7 @@ I have a treat for you today. NPR’s Tiny Desk Concerts regularly hosts a diver
 
 <!--more-->
 
-If this is your thing, go explore the archives here: <a target="_blank" href="https://www.npr.org/series/tiny-desk-concerts/">www.npr.org/series/tiny-desk-concerts</a>.
+If this is your thing, go explore the archives here: <a target="_blank" href="https://www.npr.org/series/tiny-desk-concerts/">www&#46;npr.org/series/tiny-desk-concerts</a>.
 
 Today I’m sharing one song that I particularly love from this series. Watch Alicia Keys perform an acoustic version of Underdog, featuring rich vocals, a powerful message, and a beautiful vibe overall. Enjoy!
 

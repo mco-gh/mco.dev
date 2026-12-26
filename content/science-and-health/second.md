@@ -10,7 +10,7 @@ By one second. On December 31, 2016, at 11:59:59pm UTC, one second was added to 
 This was done to make a minor adjustment for the slowing of Earth’s rotation. The end of 2016 was the most recent occasion, and the 26th time since 1972, when we added a "leap second".
 
 <br>
-<img src="/img/why.gif">
+<img src="/img/why.gif" alt="A man in surgical scrubs pulls down his mask, looking puzzled">
 
 The Moon's gravitational force is the single strongest influence on Earth's rotation, slowing it by an average of 2 milliseconds per century. Since Earth’s rotation rate varies, so would the value of one second, when defined as a fraction of the time it takes to complete one full rotation.
 

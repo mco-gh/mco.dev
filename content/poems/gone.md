@@ -4,6 +4,7 @@ tags = ["Original Poems", "Mothers", "Mental Illness", "Grief"]
 title = "Gone"
 date = "2018-01-28"
 coverImage = "/img/gone.jpg"
+description = "A poem by Marc Cohen: You can’t tell by looking at her, but she’s gone."
 +++
 
 <!--more-->

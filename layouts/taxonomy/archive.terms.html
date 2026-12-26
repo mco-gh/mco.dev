@@ -16,12 +16,17 @@
             <p>{{ $.Scratch.Get "posts" }} posts since {{ $.Scratch.Get "first" }}</p>
           </header>
 
-          <form class="arc-tools" id="arc-tools" role="search" action="/archives/" hidden>
+          {{- /* The buttons are here to hold their place; the script makes them again, working. */ -}}
+          {{- range $years }}{{ range .Pages }}{{ range .Params.categories }}{{ $.Scratch.SetInMap "topics" . (add 1 (index ($.Scratch.Get "topics" | default dict) . | default 0)) }}{{ end }}{{ end }}{{ end }}
+          {{- $topics := slice }}{{ range $name, $n := $.Scratch.Get "topics" }}{{ $topics = $topics | append (dict "name" $name "n" $n) }}{{ end }}
+          <noscript><style>.arc-tools { display: none }</style></noscript>
+          <form class="arc-tools" id="arc-tools" role="search" action="/archives/">
             <label for="arc-q">Search titles, tags and dates</label>
             <input id="arc-q" name="q" type="search" placeholder="chess, or March 2020" autocomplete="off" enterkeyhint="search">
-            <div class="arc-topics" id="arc-topics" role="group" aria-label="Show posts by topic"></div>
+            <div class="arc-topics" id="arc-topics" role="group" aria-label="Show posts by topic"><button type="button">All</button>{{ range sort $topics "n" "desc" }}<button type="button">{{ .name | strings.FirstUpper }}<span>{{ .n }}</span></button>{{ end }}</div>
           </form>
 
+          <script>if (/[?&](q|topic)=./.test(location.search)) document.documentElement.classList.add('arc-wait');</script>
           <nav class="arc-years" aria-label="Jump to a year">
             {{- range $years }}{{ if ne .Key "0001" }}
             <a href="#y{{ .Key }}">{{ .Key }}</a>

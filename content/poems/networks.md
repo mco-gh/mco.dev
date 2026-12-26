@@ -4,6 +4,7 @@ tags = ["Original Poems", "Memory", "Neuroscience", "Identity"]
 title = "Networks"
 date = "2018-12-29"
 coverImage = "/img/networks.jpg"
+description = "A poem by Marc Cohen: Bit by bit, year by year, we weave spider webs out of neurons."
 +++
 
 <!--more-->

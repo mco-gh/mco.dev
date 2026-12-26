@@ -4,6 +4,7 @@ tags = ["Original Poems", "Science", "Physics", "Math", "Religion"]
 title = "Structure"
 date = "2018-12-29"
 coverImage = "/img/structure.jpg"
+description = "A poem by Marc Cohen: And yet, everywhere we look we see structure."
 +++
 
 <!--more-->

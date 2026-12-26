@@ -4,6 +4,7 @@ tags = ["Original Poems", "Identity"]
 title = "Self Destructor"
 date = "2018-12-29"
 coverImage = "/img/selfdestructor.jpg"
+description = "A poem by Marc Cohen: A part of me wants to destroy everything I am."
 +++
 
 <!--more-->

@@ -14,7 +14,7 @@ still can't do something every four year old can do -
 tell a cat from a dog.
 
 <div style="margin: 0 auto; width:60%">
-<img src="/img/maya-chess.png" height="300">
+<img src="/img/maya-chess.png" alt="A small girl reaching for a piece on a chessboard" height="300">
 <figcaption>
 A state of the art four year old dog/cat detector, circa 2002.
 </figcaption>

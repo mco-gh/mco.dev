@@ -19,6 +19,7 @@
   });
 
   var topic = '';
+  topicBar.textContent = '';
   var buttons = [''].concat(Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; })).map(function (t) {
     var b = document.createElement('button'), n = document.createElement('span');
     b.type = 'button';
@@ -58,6 +59,6 @@
   if (counts[start.get('topic')]) topic = start.get('topic');
   input.addEventListener('input', update);
   form.addEventListener('submit', function (e) { e.preventDefault(); });
-  form.hidden = false;
   update();
+  document.documentElement.classList.remove('arc-wait');
 })();

@@ -4,6 +4,7 @@ tags = ["Original Poems", "Mental Health"]
 title = "The Hole"
 date = "2018-12-29"
 coverImage = "/img/thehole.jpg"
+description = "A poem by Marc Cohen: Once I got distracted by the neon lights, and I fell into a deep, dark hole."
 +++
 
 <!--more-->

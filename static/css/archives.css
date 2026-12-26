@@ -40,6 +40,8 @@
 .arc-month time { flex: none; width: 2.2rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--soft); }
 .arc-title { overflow-wrap: anywhere; }
 .arc [hidden], .arc-years:not(:has(a:not([hidden]))) { display: none; }
+/* Opened with a search in the address: the list waits until it has been narrowed. */
+.arc-wait :is(.arc-year, .arc-years) { display: none; }
 
 @media (max-width: 600px) {
   .arc { padding: 1.6rem 1.6rem 6rem; }

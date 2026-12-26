@@ -4,6 +4,7 @@ tags = ["Original Poems", "New York City"]
 title = "New York"
 date = "2018-12-29"
 coverImage = "/img/newyork.jpg"
+description = "A poem by Marc Cohen: Washington Square Park, on a warm summer night, in this city that dares you to dream big."
 +++
 
 <!--more-->

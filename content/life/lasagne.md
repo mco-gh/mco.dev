@@ -4,6 +4,7 @@ tags = ["Food", "Cooking"]
 title= "One Hundred Hour Lasagne"
 date = "2020-11-30"
 coverImage = "/img/lasagne.png"
+description = "A video of Alvin Zhou making a lasagne that takes a hundred hours."
 +++
 
 

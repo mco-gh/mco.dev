@@ -4,6 +4,7 @@ tags = ["Original Poems", "Dogs"]
 title = "Doc"  
 date = "2020-03-13"  
 coverImage = "/img/doc.jpg"  
+description = "A poem by Marc Cohen: I loved his calm, quiet demeanor."
 +++  
   
 <!--more-->  

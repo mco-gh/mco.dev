@@ -15,7 +15,7 @@ Jake VanderPlas' <a target="_blank" href="https://jakevdp.github.io/WhirlwindTou
 <br>
 
 <a target="_blank" href="https://jakevdp.github.io/WhirlwindTourOfPython/">
-<img height="400" src="/img/pytour.gif">
+<img height="400" src="/img/pytour.gif" alt="Book cover: A Whirlwind Tour of Python, by Jake VanderPlas">
 </a>
 
 For those who prefer a more comprehensive, tutorial style, I highly recommend Al Sweigart's <a target="_blank" href="https://automatetheboringstuff.com/">Automate the Boring Stuff with Python, 2nd Edition</a>. This book is very practical and full of fun and interesting examples of real world problem solving with Python. It's also available to read online for free.
@@ -23,7 +23,7 @@ For those who prefer a more comprehensive, tutorial style, I highly recommend Al
 <br>
 
 <a target="blank" href="https://automatetheboringstuff.com/">
-<img height="400" src="/img/automate.png">
+<img height="400" src="/img/automate.png" alt="Book cover: Automate the Boring Stuff with Python, 2nd Edition, by Al Sweigart">
 </a>
 
 <br>

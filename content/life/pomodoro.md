@@ -23,7 +23,7 @@ Here's how it works:
 Pomodoro is Italian for Tomato. You can actually get a physical timer that look like a tomato, but I like using an app. The app I use is called <a target="_blank" href="https://tomighty.org/">Tomighty</a>. It's free, open source, and works on Mac, Windows, and the Web. I love how the Mac version embeds itself into my laptop's task bar, so it's always there, ready for me to use:
 
 <br>
-<img src="/img/taskbar.png">
+<img src="/img/taskbar.png" alt="The Tomighty menu open in the Mac menu bar, with choices for a pomodoro, a short break or a long break">
 
 Next, I was going to give you some tips and techniques for getting the most out of this method but someone has already done that for me, so <a target="_blank" href="https://calmcode.io/course/pomodoro/introduction">here's a link</a> to Vincent Warmerdam's excellent short video series on getting the most out of the Pomodoro method, which I highly recommend.
 

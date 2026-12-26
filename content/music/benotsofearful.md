@@ -4,6 +4,7 @@ tags = ["Bill Fay", "Lyrics", "Music"]
 title = "Be Not So Fearful"  
 date = "2019-01-17"  
 coverImage = "img/benotsofearful.jpg"
+description = "The words to Bill Fay’s song Be Not So Fearful, with a video."
 +++  
   
 <!--more-->

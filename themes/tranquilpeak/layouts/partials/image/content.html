@@ -1,7 +1,8 @@
 {{- /* Gives the pictures in a page's text (its HTML is the argument) smaller copies to choose from.
        Pictures are taken to fill the 750px text column, or their own width if that's less; one shown
        at another size can say so with its own sizes="..." attribute, as the Apps page's do.
-       Also names embedded players that have no title, for screen readers. */ -}}
+       Also names embedded players that have no title, for screen readers, and swaps the Quotebacks script
+       for the copy in static/js, which screen readers can follow. */ -}}
 {{- $html := . -}}
 {{- range (findRE `<img\s[^>]*>` $html | uniq) -}}
   {{- $tag := . -}}
@@ -33,4 +34,5 @@
     {{- $html = replace $html . (replaceRE `^<iframe` (printf `<iframe title="%s"` $title) .) -}}
   {{- end -}}
 {{- end -}}
+{{- $html = replace $html "https://cdn.jsdelivr.net/gh/Blogger-Peer-Review/quotebacks@1/quoteback.js" "/js/quoteback.js" -}}
 {{- return $html -}}
