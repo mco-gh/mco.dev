@@ -33,7 +33,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 
 <style>
 /* The theme sets 1rem = 10px. */
-.bab { --sys: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", system-ui, sans-serif; --blue:#349ef3; --violet:#7c5cff; --pink:#e84c8a; --orange:#f59e0b; --green:#10b981; --teal:#06b6d4; --ink:#2f3a44; --muted:#6b7780; --line:#e3e7ea; }
+.bab { --sys: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", system-ui, sans-serif; --blue:#349ef3; --violet:#7c5cff; --pink:#e84c8a; --orange:#f59e0b; --green:#10b981; --teal:#06b6d4; --ink:#2f3a44; --muted:#5b6873; --line:#e3e7ea; }
 /* The theme's page title is hidden visually (kept for search and screen readers); the banner shows it instead, styled like the link-preview image. */
 .post-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .bab-hero { position: relative; overflow: hidden; overflow: clip; isolation: isolate; scroll-margin-top: 2rem; margin: 0 0 4rem; padding: 4.4rem 4.4rem 3.6rem; border-radius: 22px; color: #fff; background: linear-gradient(125deg, #349ef3 0%, #7c5cff 55%, #e84c8a 100%); box-shadow: 0 10px 30px rgba(124,92,255,.25); }
@@ -99,7 +99,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .bab-fact b { display: block; font-family: "Open Sans", sans-serif; font-size: 2.6rem; color: var(--c); line-height: 1.2; }
 /* The price fills its bubble: as big as the bubble allows, never bigger than the other numbers. */
 .bab-fact.bab-price { container-type: inline-size; padding-left: .8rem; padding-right: .8rem; }
-.bab-fact.bab-price b { white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 11.8cqi); }
+.bab-fact.bab-price b { color: #067a55; white-space: nowrap; font-size: 2rem; font-size: min(2.6rem, 11.8cqi); }
 .bab-fact small { font-size: 1.4rem; color: var(--muted); }
 .bab-note { display: flex; gap: 1.4rem; align-items: flex-start; margin: -2.4rem 0 4rem; padding: 1.8rem 2.2rem; border-radius: 14px; background: #fff8eb; border-left: 5px solid var(--orange); }
 .bab-note > span { font-size: 2.6rem; line-height: 1.2; }
@@ -118,7 +118,7 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-faq p { margin: 1.2rem 0 1.6rem; font-size: 1.6rem; line-height: 1.6; color: var(--muted); }
 .bab-cta { margin: 4rem 0 2rem; padding: 3.2rem; border-radius: 18px; text-align: center; background: linear-gradient(125deg, #e8f3fe, #f1edff 60%, #fde8f1); }
 .post .post-content .bab-cta p { margin: 0 0 2rem; font-size: 1.8rem; color: var(--ink); }
-.bab-cta a.bab-btn, .bab-cta a.bab-btn:visited { background: #7c5cff; color: #fff; }
+.bab-cta a.bab-btn, .bab-cta a.bab-btn:visited { background: #6d4bf5; color: #fff; }
 .bab-cta a.bab-btn:hover { background: #5b3fe0; color: #fff; }
 </style>
 

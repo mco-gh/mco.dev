@@ -4,7 +4,7 @@
       {{ partial "header.html" . }}
       {{ partial "sidebar.html" . }}
       {{ partial "post/header-cover.html" . }}
-      <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}"
+      <div id="main" role="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}"
         class="{{ with .Params.coverimage }}hasCover{{ end }}
                {{ if eq .Params.covermeta "out" }}hasCoverMetaOut{{ else }}hasCoverMetaIn{{ end }}
                {{ with .Params.coverCaption }}hasCoverCaption{{ end }}">
@@ -23,19 +23,19 @@
           </div>
           <div id="post-footer" class="post-footer main-content-wrap">
             {{ if ne .RelPermalink "/rss/" }}
-            <h3>Like this? Subscribe to my <a href="https://buttondown.com/mco/">newsletter</a> or my <a href="/rss">RSS feed</a>.
+            <h3 aria-level="2">Like this? Subscribe to my <a href="https://buttondown.com/mco/">newsletter</a> or my <a href="/rss">RSS feed</a>.
             </h3>
             {{ end }}
             {{ if (not (eq .Params.showTags false)) }}
               {{ partial "post/tag.html" . }}
             {{ end }}
-            {{ partial "post/actions.html" . }}
+            {{ .Scratch.Set "actionsLabel" "Previous and next post" }}{{ partial "post/actions.html" . }}
           </div>
         </article>
         {{ partial "footer.html" . }}
       </div>
       <div id="bottom-bar" class="post-bottom-bar" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
-        {{ partial "post/actions.html" . }}
+        {{ .Scratch.Set "actionsLabel" "Previous and next post, bottom bar" }}{{ partial "post/actions.html" . }}
       </div>
       {{ partial "post/share-options.html" . }}
     </div>

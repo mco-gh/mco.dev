@@ -1,4 +1,4 @@
-<nav id="sidebar" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+<nav id="sidebar" aria-label="Site" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
   <div class="sidebar-container">
     {{ with ($.Scratch.Get "authorPicture") }}
       <div class="sidebar-profile">
@@ -26,9 +26,9 @@
       {{ partial "menu.html" (dict "menu" .Site.Menus.misc "root" $) }}
     </ul>
     <ul class="sidebar-buttons sidebar-banner">
-      <a href="https://palestinelegal.org/" target="_blank" rel="noopener" title="Palestine Legal">
+      <li><a href="https://palestinelegal.org/" target="_blank" rel="noopener" title="Palestine Legal">
         <img style="width: 50%; height: auto; margin: auto; display: block" src="{{ with resources.Get "img/FreePalestine.png" }}{{ (.Resize "260x webp q85").Permalink }}{{ end }}" width="260" height="148" loading="lazy" fetchpriority="low" alt="Free Palestine – Palestine Legal">
-      </a>
+      </a></li>
     </ul>
   </div>
 </nav>

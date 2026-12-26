@@ -1,6 +1,7 @@
 {{- /* Gives the pictures in a page's text (its HTML is the argument) smaller copies to choose from.
        Pictures are taken to fill the 750px text column, or their own width if that's less; one shown
-       at another size can say so with its own sizes="..." attribute, as the Apps page's do. */ -}}
+       at another size can say so with its own sizes="..." attribute, as the Apps page's do.
+       Also names embedded players that have no title, for screen readers. */ -}}
 {{- $html := . -}}
 {{- range (findRE `<img\s[^>]*>` $html | uniq) -}}
   {{- $tag := . -}}
@@ -20,6 +21,16 @@
       {{- end -}}
       {{- $html = replace $html $tag (replace $tag (printf `src="%s"` $src) $new) -}}
     {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range (findRE `<iframe\s[^>]*>` $html | uniq) -}}
+  {{- $tag := . -}}
+  {{- if not (findRE `\stitle=` .) -}}
+    {{- $title := "Embedded content" -}}
+    {{- range $site, $name := dict "youtu" "YouTube video" "vimeo.com" "Vimeo video" "spotify.com" "Spotify player" -}}
+      {{- if in $tag $site -}}{{- $title = $name -}}{{- end -}}
+    {{- end -}}
+    {{- $html = replace $html . (replaceRE `^<iframe` (printf `<iframe title="%s"` $title) .) -}}
   {{- end -}}
 {{- end -}}
 {{- return $html -}}

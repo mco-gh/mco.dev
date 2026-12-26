@@ -96,3 +96,21 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
 :is(.post-content, .post-footer, .postShorten-excerpt, .postShorten-content) a:where(:not(.btn, .tag)) { color: #0b6bb8; }
 :is(.post-content, .post-footer, .postShorten-excerpt, .postShorten-content) a:where(:not(.btn, .tag, .postShorten-excerpt_link)) { text-decoration: underline; text-underline-offset: .15em; }
 .tag--primary, a.tag--primary { color: #0b6bb8 !important; border-color: #0b6bb8; }
+
+/* The theme's pale blue and grey are too faint on white to read easily (WCAG asks for a
+   contrast of 4.5), so these use the darker shades above. */
+a, a:active, a:hover, a:visited { color: #0b6bb8; }
+.btn--primary, .text-color-link { color: #0b6bb8 !important; }
+.btn--primary { border-color: #0b6bb8; }
+.btn--default, .tag--default, a.tag--default, .text-color-light { color: #5b6873 !important; }
+.btn--default:hover { color: #3a4247 !important; border-color: #3a4247; }
+#header .header-title .header-title-link, #header .header-right-icon, #header #btn-open-sidebar, #footer,
+.pagination-bar .pagination .pagination-number, .archive .archive-posts .archive-post .archive-post-date, .media-meta,
+.postShorten .postShorten-readingtime { color: #5b6873; }
+
+/* The menu and close icons are buttons, so they work from the keyboard. */
+#btn-open-sidebar, #btn-close-shareoptions { padding: 0; border: 0; background: none; }
+#header .header-right-picture .header-picture { object-fit: cover; }
+
+/* For screen readers only. */
+.visually-hidden { position: absolute; inline-size: 1px; block-size: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

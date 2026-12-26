@@ -22,9 +22,9 @@ Short, easy-to-remember addresses for my talks, labs, notebooks and courses.
 #links-view td:first-child b { font-weight: 600; }
 .lk-foot { text-align: right; margin-top: 1.6rem; }
 .lk-bar { display: flex; justify-content: space-between; align-items: center; margin: 1.6rem 0 0.8rem; }
-#links-count { font-size: 1.4rem; color: #777; }
-.lk-edit-btn { font: inherit; font-size: 1.4rem; padding: 0.6rem 1.4rem; border: 1px solid #2a7ae2; border-radius: 6px; background: #fff; color: #2a7ae2; cursor: pointer; }
-.lk-edit-btn:hover { background: #2a7ae2; color: #fff; }
+#links-count { font-size: 1.4rem; color: #5b6873; }
+.lk-edit-btn { font: inherit; font-size: 1.4rem; padding: 0.6rem 1.4rem; border: 1px solid #0b6bb8; border-radius: 6px; background: #fff; color: #0b6bb8; cursor: pointer; }
+.lk-edit-btn:hover { background: #0b6bb8; color: #fff; }
 .lk-edit-btn:disabled { opacity: 0.5; cursor: default; }
 .lk-quiet { background: none; border: 0; padding: 0; color: #999; font-size: 1.3rem; text-decoration: underline; cursor: pointer; }
 .lk-quiet:hover { color: #555; }
@@ -37,7 +37,7 @@ Short, easy-to-remember addresses for my talks, labs, notebooks and courses.
 @media (min-width: 1024px) { .lk-editor { inline-size: min(calc(100vw - 180px - 4rem), 120rem); } }
 .lk-editor button, .lk-dialog button { font: inherit; font-size: 1.4rem; padding: 0.6rem 1.2rem; border: 1px solid #ccc; border-radius: 6px; background: #fff; cursor: pointer; }
 .lk-editor button:hover, .lk-dialog button:hover { background: #f3f3f3; }
-.lk-editor .lk-primary, .lk-dialog .lk-primary { background: #2a7ae2; border-color: #2a7ae2; color: #fff; }
+.lk-editor .lk-primary, .lk-dialog .lk-primary { background: #0b6bb8; border-color: #0b6bb8; color: #fff; }
 .lk-editor .lk-primary:hover, .lk-dialog .lk-primary:hover { background: #1f66c4; }
 .lk-editor button:disabled { opacity: 0.45; cursor: default; }
 .lk-editor .lk-quiet { border: 0; padding: 0; background: none; font-size: 1.3rem; }
@@ -56,7 +56,7 @@ Short, easy-to-remember addresses for my talks, labs, notebooks and courses.
 .lk-edit-table td.lk-actions button { padding: 0.4rem 0.9rem; margin-left: 0.3rem; }
 .lk-edit-table input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.4rem; padding: 0.5rem 0.7rem; border: 1px solid transparent; border-radius: 4px; background: transparent; }
 .lk-edit-table input:hover { border-color: #ddd; }
-.lk-edit-table input:focus { border-color: #2a7ae2; background: #fff; outline: none; }
+.lk-edit-table input:focus { border-color: #0b6bb8; background: #fff; outline: none; }
 .lk-edit-table td.lk-key input { font-family: Menlo, Consolas, monospace; font-size: 1.3rem; }
 .lk-edit-table tr.lk-new td { background: #eefbf0; }
 .lk-edit-table tr.lk-changed td { background: #fff8e1; }

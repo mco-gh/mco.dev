@@ -1,5 +1,5 @@
 <header id="header" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
-  <i id="btn-open-sidebar" class="fa fa-lg fa-bars"></i>
+  <button type="button" id="btn-open-sidebar" class="fa fa-lg fa-bars" aria-label="Menu"></button>
   <div class="header-title">
     <a class="header-title-link" href="{{ "/" | relLangURL }}">{{ .Site.Title }}</a>
   </div>
@@ -16,7 +16,7 @@
     {{ end }}
     {{ if not $.Site.Params.header.rightLink.icon }}
       {{ with ($.Scratch.Get "authorPicture") }}
-        <img class="header-picture" src="{{ . }}{{ if in . "//www.gravatar.com/avatar/" }}?s=90{{ end }}" alt="{{ i18n "global.author_picture" }}" />
+        <img class="header-picture" src="{{ . }}{{ if in . "//www.gravatar.com/avatar/" }}?s=90{{ end }}" alt="About Marc" />
       {{ end }}
     {{ end }}
     </a>

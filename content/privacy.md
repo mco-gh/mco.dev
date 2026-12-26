@@ -11,14 +11,14 @@ This page covers mco.dev: the blog, the course pages and all the apps. *Last upd
 
 <!--more-->
 
-### The short version
+## The short version
 
 * There are no accounts and no ads, and I don't sell or share anything about you.
 * What you do in the apps (your progress, settings, history and files) is kept **in your own browser**. I can't see it.
 * A few apps need another service to do their job, such as Spotify or an AI model. They're listed [below](#apps).
 * I count visits, without cookies, to see which pages people use.
 
-### Counting visits {#visits}
+## Counting visits {#visits}
 
 I use [Plausible](https://plausible.io/data-policy), a privacy-friendly analytics service based in the EU. It sets no cookies, stores nothing on your device and doesn't follow you from one day to the next or to other sites. For each visit, it's told:
 
@@ -32,7 +32,7 @@ Page addresses are trimmed before they're sent, so searches, game codes and sign
 
 **Don't want to be counted?** Open [mco.dev/?ignore-me](https://mco.dev/?ignore-me) once in each browser you use. To undo it, open [mco.dev/?count-me](https://mco.dev/?count-me).
 
-### The website {#website}
+## The website {#website}
 
 * **Hosting:** the site is hosted by [Netlify](https://www.netlify.com/privacy/). Like any web host, it sees your IP address when it sends you a page.
 * **Fonts and code:** blog pages load some standard code from public libraries such as Cloudflare's cdnjs, so those services see your IP address too. Of the apps, only Modelage and Riffle load fonts from Google.
@@ -40,17 +40,17 @@ Page addresses are trimmed before they're sent, so searches, game codes and sign
 * **Embeds:** some posts include videos, music or posts from sites like YouTube, Vimeo, Spotify and Twitter. Those sites may set cookies and count your visit under their own policies.
 * **Newsletter and course:** these are handled by [Buttondown](https://buttondown.com/legal/privacy) and [Stripe](https://stripe.com/privacy). If you sign up, they pass me what I need to run them, such as your email address. I never see your card number.
 
-### The apps {#apps}
+## The apps {#apps}
 
 The apps keep their data in your browser's storage for mco.dev. Clearing your browser's data for this site deletes it. (Memex also keeps your articles in your own GitHub repository.)
 
-#### Nothing you do leaves your browser {#local}
+### Nothing you do leaves your browser {#local}
 
 <span id="laws"></span><span id="delay"></span><span id="drum"></span><span id="fb"></span><span id="frets"></span><span id="geo"></span><span id="hush"></span><span id="mpsg"></span><span id="pomo"></span><span id="progress"></span><span id="riffle"></span><span id="words"></span><span id="ai"></span>
 
 AI Progress, Delay, Drum, Frets, Fringe Benefits, Geo, Hush, MPSG, Pomo, Riffle, Unequal by Law, Words and the course's student site. The only thing sent is the [visit count](#visits). Delay uses your microphone to play your own voice back to you, and doesn't record it.
 
-#### Games and quizzes with other people {#games}
+### Games and quizzes with other people {#games}
 
 <span id="bg"></span><span id="bridge"></span><span id="chess"></span><span id="code"></span><span id="four"></span><span id="gin"></span><span id="quiz"></span>
 
@@ -64,7 +64,7 @@ BG, Bridge, Chess, Code, Four, Gin and Quiz connect players' browsers directly t
 
 In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anthropic](https://www.anthropic.com/legal/privacy), using the host's own key.
 
-#### Apps that use another service {#services}
+### Apps that use another service {#services}
 
 * <span id="aipac"></span>**AIPAC Money in Congress** loads photos of members of Congress from GitHub.
 * <span id="analyze"></span>**Analyze** runs its chess engine in your browser. If you give it a Lichess link, it fetches that game from Lichess. If you ask it to read a picture of a board, the picture goes to [Anthropic](https://www.anthropic.com/legal/privacy).
@@ -77,10 +77,10 @@ In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anth
 * <span id="starweight"></span>**Starweight** is a browser extension that collects nothing. It has its own [privacy policy](https://mco.dev/starweight/privacy.html).
 * <span id="turntable"></span>**Turntable** plays music through [Spotify](https://www.spotify.com/legal/privacy-policy/). It looks up lyrics at LRCLIB, and record labels at MusicBrainz and the Cover Art Archive.
 
-#### Your keys and sign-ins {#keys}
+### Your keys and sign-ins {#keys}
 
 Some apps ask for your own API key, or a Spotify or Google sign-in. These are kept in your browser and sent only to the service they belong to, never to me.
 
-### Questions and changes {#questions}
+## Questions and changes {#questions}
 
 If this page changes, the date at the top will too. If you have a question or spot a mistake, please [open an issue on GitHub](https://github.com/mco-gh/mco.dev/issues).
