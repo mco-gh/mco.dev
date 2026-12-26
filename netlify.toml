@@ -171,6 +171,17 @@ to = "/apps/"
 status = 302
 force = true
 
+# Fonts and the combined stylesheet get a new name when they change, so browsers can keep them for a year.
+[[headers]]
+for = "/fonts/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+for = "/bundle/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
+
 # Sites made for other people: keep them out of search engines, images and all.
 # Don't block them in a robots.txt as well: Google has to fetch a page to see this.
 [[headers]]

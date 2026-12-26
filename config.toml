@@ -34,6 +34,10 @@ titleCaseStyle = "firstupper"
 [[module.mounts]]
   source = "static/img"
   target = "assets/img"
+# The site's own styles, which the theme's head.html joins with the rest into one file.
+[[module.mounts]]
+  source = "static/css"
+  target = "assets/css"
 
 # Short links (data/links.yaml) become public/_redirects, made from
 # layouts/index.redirects alongside the home page.
