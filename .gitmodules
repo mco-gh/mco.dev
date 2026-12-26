@@ -92,5 +92,5 @@
 	path = apps/proto/mcd
 	url = https://github.com/mco-gh/mcd.git
 [submodule "static/snippet"]
-	path = apps/proto/snippet
+	path = apps/snippet
 	url = https://github.com/mco-gh/snippet.git

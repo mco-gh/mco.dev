@@ -70,12 +70,12 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </style>
 
 <div class="app-cats" role="group" aria-label="Show apps by tag">
-<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">24</span></button>
+<button type="button" data-filter="all" aria-pressed="true">All <span class="app-cat-count">25</span></button>
 <button type="button" data-filter="justice" aria-pressed="false"><span aria-hidden="true">🏛️</span>Justice <span class="app-cat-count">2</span></button>
 <button type="button" data-filter="tools" aria-pressed="false"><span aria-hidden="true">🧰</span>Tools <span class="app-cat-count">7</span></button>
 <button type="button" data-filter="learning" aria-pressed="false"><span aria-hidden="true">🧠</span>Learning <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">4</span></button>
-<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">9</span></button>
+<button type="button" data-filter="music" aria-pressed="false"><span aria-hidden="true">🎸</span>Music <span class="app-cat-count">5</span></button>
+<button type="button" data-filter="games" aria-pressed="false"><span aria-hidden="true">🎲</span>Games <span class="app-cat-count">10</span></button>
 </div>
 
 <div class="app-grid">
@@ -301,6 +301,21 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-actions">
 <a class="app-btn app-btn-primary" href="/drum/"><span aria-hidden="true">🚀</span>Live app</a>
 <a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/drum" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+</div>
+</div>
+</div>
+
+<div class="app-card" data-tags="music games">
+<a href="/snippet/"><img class="app-shot" src="/img/apps/snippet.jpg" alt="The end of a Snippet game: Maya wins, with 2 points to Priya’s and Leo’s 1 each, above the list of songs, who guessed each one and how many seconds they needed" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
+<div class="app-card-body">
+<h3 id="snippet"><a href="/snippet/"><img class="app-icon" src="/snippet/icon.svg" alt="" width="32" height="32">Snippet</a></h3>
+<p class="app-tagline">How little of a song do you need?</p>
+<p class="app-tags"><button type="button" data-filter="music"><span aria-hidden="true">🎸</span>Music</button><button type="button" data-filter="games"><span aria-hidden="true">🎲</span>Games</button></p>
+<p>A song-guessing game for a room full of people. One person hosts and plays the first second of a song, or even a tenth of one. If nobody can name it, the host adds a little more and plays it again. Choose from nine genres, search for any other, or bring your own YouTube playlist. Add everyone's names to keep score, with a running scoreboard and a winner at the end. Snippet skips the talking and story scenes that open many music videos, when it knows where the music starts. Songs play in YouTube's own player, which shows the answer, so turn the screen away from the players. YouTube may show ads.</p>
+<div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, the YouTube player and Data API, a small Netlify function for song searches, SponsorBlock data for where the music starts, tab capture and Web Audio for ignoring silence, localStorage</div>
+<div class="app-actions">
+<a class="app-btn app-btn-primary" href="/snippet/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/snippet" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

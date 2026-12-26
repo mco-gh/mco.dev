@@ -159,6 +159,15 @@
       </a>
     </li>
     {{- end }}
+    {{- if not (in $skip "snippet") }}
+    <li class="ac-app">
+      <a href="/snippet/" target="_blank">
+        <img src="/img/apps/snippet.jpg" alt="The end of a Snippet game: Maya wins, with 2 points to Priya’s and Leo’s 1 each, above the list of songs, who guessed each one and how many seconds they needed" width="1280" height="860" sizes="260px" loading="lazy">
+        <strong>Snippet</strong>
+        <span>How little of a song do you need?</span>
+      </a>
+    </li>
+    {{- end }}
     {{- if not (in $skip "quiz") }}
     <li class="ac-app">
       <a href="/quiz/" target="_blank">
