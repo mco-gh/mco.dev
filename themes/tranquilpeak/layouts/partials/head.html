@@ -20,6 +20,10 @@
   {{- .Scratch.Set "authorPicture" (printf "https://www.gravatar.com/avatar/%s" (urlize (md5 (.Scratch.Get "gravatarEmail")))) -}}
 {{- else if .Site.Params.author.picture -}}
   {{- .Scratch.Set "authorPicture" (absURL .Site.Params.author.picture) -}}
+  {{- /* It's shown at 110px at most, so use a small copy. */ -}}
+  {{- with resources.Get (strings.TrimPrefix "/" .Site.Params.author.picture) -}}
+    {{- $.Scratch.Set "authorPicture" (.Resize "320x webp q80").Permalink -}}
+  {{- end -}}
 {{- end -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">

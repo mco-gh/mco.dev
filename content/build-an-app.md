@@ -223,7 +223,7 @@ Each class features a lecture, a live demo, and time to work on your own project
 ## Your teacher
 
 <div class="bab-me">
-  <img src="/img/mco.png" alt="Marc Cohen">
+  <img src="/img/mco.png" sizes="110px" alt="Marc Cohen">
   <p>I’m Marc Cohen, an American software engineer based in London. I’ve spent over 40 years as a developer and engineering manager at Bell Labs, Lucent, and Google, and I now build tools, tutorials, and courses that make computing more accessible to everyone. I built the <a href="/apps">free apps on this site</a> with the same AI tools and techniques you’ll learn in this course.</p>
 </div>
 

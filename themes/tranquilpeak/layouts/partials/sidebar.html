@@ -3,7 +3,7 @@
     {{ with ($.Scratch.Get "authorPicture") }}
       <div class="sidebar-profile">
         <a href="{{ if $.Site.Params.sidebar.profile.url }}{{ $.Site.Params.sidebar.profile.url }}{{ else }}{{ "/" }}{{ end }}">
-          <img class="sidebar-profile-picture mco-wordmark" src="{{ "img/mco-wordmark.png" | absURL }}" alt="mco.dev home" />
+          <img class="sidebar-profile-picture mco-wordmark" src="{{ with resources.Get "img/mco-wordmark.png" }}{{ (.Resize "300x webp q90").Permalink }}{{ end }}" width="300" height="119" alt="mco.dev home" />
         </a>
 <!--
         <h4 class="sidebar-profile-name">
@@ -27,7 +27,7 @@
     </ul>
     <ul class="sidebar-buttons sidebar-banner">
       <a href="https://palestinelegal.org/" target="_blank" rel="noopener" title="Palestine Legal">
-        <img style="width: 50%; margin: auto; display: block" src="{{ "img/FreePalestine.png" | absURL }}" alt="Free Palestine – Palestine Legal">
+        <img style="width: 50%; height: auto; margin: auto; display: block" src="{{ with resources.Get "img/FreePalestine.png" }}{{ (.Resize "260x webp q85").Permalink }}{{ end }}" width="260" height="148" loading="lazy" fetchpriority="low" alt="Free Palestine – Palestine Legal">
       </a>
     </ul>
   </div>

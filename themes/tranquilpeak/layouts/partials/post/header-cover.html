@@ -1,8 +1,16 @@
 {{ if .Params.coverimage }}
+  {{/* The picture fills the top of the page, so phones get a smaller copy than wide windows. */}}
+  {{ $copies := partial "image/copies.html" (dict "src" .Params.coverimage "widths" (slice 1280 2000)) }}
+  {{ with $copies }}
+    <style>
+      .post-header-cover { background-image: url('{{ (index . 0).url }}'); }
+      {{ if gt (len .) 1 }}@media (min-width: 1024px) { .post-header-cover { background-image: url('{{ (index . 1).url }}'); } }{{ end }}
+    </style>
+  {{ end }}
   <div class="post-header-cover
               {{ if .Params.metaalignment }}text-{{ .Params.metaalignment }}{{ else }}text-left{{ end }}
               {{ with .Params.coversize }}post-header-cover--{{ . }}{{ end }}"
-       style="background-image:url('{{ .Params.coverimage | relURL }}')"
+       {{ if not $copies }}style="background-image:url('{{ .Params.coverimage | relURL }}')"{{ end }}
        data-behavior="{{ $.Scratch.Get "sidebarBehavior" }}">
     {{ if or (eq .Params.covermeta "in") (not .Params.covermeta) }}
       {{ partial "post/header.html" . }}

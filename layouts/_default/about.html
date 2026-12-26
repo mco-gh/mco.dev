@@ -15,7 +15,7 @@
               {{ .RawSummary | markdownify }}
             </div>
           </header>
-          {{ .Content }}
+          {{ partial "image/content.html" .Content | safeHTML }}
         </main>
       </div>
     </div>

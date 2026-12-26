@@ -1,0 +1,25 @@
+{{- /* Gives the pictures in a page's text (its HTML is the argument) smaller copies to choose from.
+       Pictures are taken to fill the 750px text column, or their own width if that's less; one shown
+       at another size can say so with its own sizes="..." attribute, as the Apps page's do. */ -}}
+{{- $html := . -}}
+{{- range (findRE `<img\s[^>]*>` $html | uniq) -}}
+  {{- $tag := . -}}
+  {{- $src := index (findRESubmatch `\ssrc="([^"]+)"` $tag) 0 -}}
+  {{- if and $src (not (in $tag "srcset=")) -}}
+    {{- $src = index $src 1 -}}
+    {{- $copies := partialCached "image/copies.html" (dict "src" $src "widths" (slice 480 800 1280 1600)) $src "content" -}}
+    {{- if $copies -}}
+      {{- $srcset := slice -}}
+      {{- range $copies -}}{{- $srcset = $srcset | append (printf "%s %dw" .url .width) -}}{{- end -}}
+      {{- $largest := index (last 1 $copies) 0 -}}
+      {{- $new := printf `src="%s" srcset="%s"` $largest.url (delimit $srcset ", ") -}}
+      {{- if not (findRE `\ssizes=` $tag) -}}
+        {{- $shown := math.Min 750 $largest.width | int -}}
+        {{- with findRESubmatch `\swidth="(\d+)"` $tag -}}{{- $shown = math.Min $shown (int (index . 0 1)) | int -}}{{- end -}}
+        {{- $new = printf `%s sizes="min(100vw, %dpx)"` $new $shown -}}
+      {{- end -}}
+      {{- $html = replace $html $tag (replace $tag (printf `src="%s"` $src) $new) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $html -}}

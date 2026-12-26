@@ -1,0 +1,29 @@
+{{- /* Smaller WebP copies of a picture in static/img (which config.toml mounts as assets/img).
+       Call it with (dict "src" "/img/cube.jpg" "widths" (slice 480 800 1280)).
+       It returns a list of (dict "url" "width"), smallest first, never wider than the original. A copy
+       that isn't a smaller file is left out, and if that's the widest one, the original takes its place.
+       The list is empty for pictures it leaves alone: GIFs (they may move), WebPs and other sites'. */ -}}
+{{- $copies := slice -}}
+{{- $path := strings.TrimPrefix "/" (replace .src ("/" | absURL) "") -}}
+{{- if findRE `(?i)^img/.+\.(jpe?g|png)$` $path -}}
+  {{- $original := resources.Get $path -}}
+  {{- /* A JPEG misnamed .png (or the reverse) reports a width of 0: leave it alone. */ -}}
+  {{- if and $original (gt $original.Width 0) -}}
+    {{- $widths := slice -}}
+    {{- range $.widths -}}{{- if lt . $original.Width -}}{{- $widths = $widths | append . -}}{{- end -}}{{- end -}}
+    {{- /* A picture narrower than the widest copy is also offered at its own width. */ -}}
+    {{- if le $original.Width (index (last 1 $.widths) 0) -}}{{- $widths = $widths | append $original.Width -}}{{- end -}}
+    {{- $widest := 0 -}}
+    {{- range $widths -}}
+      {{- $copy := $original.Resize (printf "%dx webp q80" .) -}}
+      {{- if lt (len $copy.Content) (len $original.Content) -}}
+        {{- $copies = $copies | append (dict "url" $copy.RelPermalink "width" .) -}}
+        {{- $widest = . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if and $copies (ne $widest (index (last 1 $widths) 0)) -}}
+      {{- $copies = $copies | append (dict "url" (printf "/%s" $path) "width" $original.Width) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $copies -}}

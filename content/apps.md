@@ -81,7 +81,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 <div class="app-grid">
 
 <div class="app-card" data-tags="justice">
-<a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" loading="lazy"></a>
+<a href="/laws/"><img class="app-shot" src="/img/apps/laws.jpg" alt="The Unequal by Law home page: the headline How Israeli law treats Palestinians differently, with the last word highlighted in yellow, above three counts: 14 laws that discriminate in their text, 16 by design and 19 in practice" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" fetchpriority="high"></a>
 <div class="app-card-body">
 <h3 id="laws"><a href="/laws/"><img class="app-icon" src="/laws/icons/icon.svg" alt="" width="32" height="32">Unequal by Law</a></h3>
 <p class="app-tagline">How Israeli law treats Palestinians differently</p>
@@ -96,7 +96,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="justice">
-<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" loading="lazy"></a>
+<a href="/aipac/"><img class="app-shot" src="/img/apps/aipac.jpg" alt="The AIPAC Money in Congress home page: totals for AIPAC PAC gifts, earmarked donations and super PAC spending for and against candidates in four colored cards, above search and filter controls" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="aipac"><a href="/aipac/"><img class="app-icon" src="/aipac/icons/icon.svg" alt="" width="32" height="32">AIPAC Money in Congress</a></h3>
 <p class="app-tagline">What AIPAC spent on each member of Congress</p>
@@ -111,7 +111,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" loading="lazy"></a>
+<a href="/memex/"><img class="app-shot" src="/img/apps/memex.jpg" alt="The Memex app with sample articles: a search box, tag filters like food, science and cities, and saved articles with notes and tags, above tabs for Discover and Watching" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="memex"><a href="/memex/"><img class="app-icon" src="/memex/icons/icon.svg" alt="" width="32" height="32">Memex</a></h3>
 <p class="app-tagline">Save what you read, find more like it</p>
@@ -126,7 +126,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" loading="lazy"></a>
+<a href="/starweight/"><img class="app-shot" src="/img/apps/starweight.jpg" alt="The Starweight demo: made-up cordless phone search results re-ranked by best reviewed, each with a badge showing its rank, score, star rating and how far it moved from Amazon's order, such as Amazon #22 up 21" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="starweight"><a href="/starweight/"><img class="app-icon" src="/starweight/site/icon.svg" alt="" width="32" height="32">Starweight</a></h3>
 <p class="app-tagline">The best-reviewed product in any Amazon search</p>
@@ -141,7 +141,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" loading="lazy"></a>
+<a href="/pomo/"><img class="app-shot" src="/img/apps/pomo.jpg" alt="The Pomo timer mid-way through a focus session: a smiling tomato inside a coral and gold progress ring at 17:39, with three tomatoes in today's harvest" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="pomo"><a href="/pomo/"><img class="app-icon" src="/pomo/icons/icon.svg" alt="" width="32" height="32">Pomo</a></h3>
 <p class="app-tagline">A cheerful Pomodoro timer</p>
@@ -156,7 +156,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" loading="lazy"></a>
+<a href="/bookshelf/"><img class="app-shot" src="/img/apps/bookshelf.jpg" alt="The Bookshelf landing page, showing a photo of a shelf of games and puzzle books" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bookshelf"><a href="/bookshelf/"><img class="app-icon" src="/bookshelf/icons/icon.svg" alt="" width="32" height="32">Bookshelf</a></h3>
 <p class="app-tagline">Turn a photo of your shelf into a clickable catalogue</p>
@@ -171,7 +171,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools music">
-<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" loading="lazy"></a>
+<a href="/playlist/"><img class="app-shot" src="/img/apps/playlist.jpg" alt="The Playlist app with sample data: colorful stat tiles above a big 29, a slider over a chart of how many songs were played at least that often, 102 songs found and a Make the playlist button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="playlist"><a href="/playlist/"><img class="app-icon" src="/playlist/icons/icon.svg" alt="" width="32" height="32">Playlist</a></h3>
 <p class="app-tagline">Every song you've played N times or more</p>
@@ -186,7 +186,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/hush/"><img class="app-shot" src="/img/apps/hush.jpg" alt="The Hush home page: the question What do you need?, with choices such as sleep, focus and relax, six ready-made mixes including Rainy night and Beach house, and a player bar with a volume slider and a timer" width="1280" height="860" loading="lazy"></a>
+<a href="/hush/"><img class="app-shot" src="/img/apps/hush.jpg" alt="The Hush home page: the question What do you need?, with choices such as sleep, focus and relax, six ready-made mixes including Rainy night and Beach house, and a player bar with a volume slider and a timer" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="hush"><a href="/hush/"><img class="app-icon" src="/hush/icons/icon.svg" alt="" width="32" height="32">Hush</a></h3>
 <p class="app-tagline">A white noise machine</p>
@@ -201,7 +201,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="tools">
-<a href="/progress/"><img class="app-shot" src="/img/apps/progress.jpg" alt="The AI Progress home page: the headline How fast is AI improving?, above four figures for the highest score, the pace of progress, the longest task AI can do and how far open models trail, and the top of a chart of model scores over time" width="1280" height="860" loading="lazy"></a>
+<a href="/progress/"><img class="app-shot" src="/img/apps/progress.jpg" alt="The AI Progress home page: the headline How fast is AI improving?, above four figures for the highest score, the pace of progress, the longest task AI can do and how far open models trail, and the top of a chart of model scores over time" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="progress"><a href="/progress/"><img class="app-icon" src="/progress/icons/icon.svg" alt="" width="32" height="32">AI Progress</a></h3>
 <p class="app-tagline">How fast is AI improving?</p>
@@ -216,7 +216,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
-<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" loading="lazy"></a>
+<a href="/delay/"><img class="app-shot" src="/img/apps/delay.jpg" alt="The Delay home page: the headline Hear yourself late, try to keep talking, above a diagram of someone counting to six, hearing 3 just as they say 4, with a slider that sets the delay" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="delay"><a href="/delay/"><img class="app-icon" src="/delay/icons/icon.svg" alt="" width="32" height="32">Delay</a></h3>
 <p class="app-tagline">Try talking while you hear yourself late</p>
@@ -231,7 +231,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
-<a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" loading="lazy"></a>
+<a href="/words/"><img class="app-shot" src="/img/apps/words.jpg" alt="The Words landing page, showing a flashcard for the word 'ball'" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="words"><a href="/words/"><img class="app-icon" src="/words/icons/icon.svg" alt="" width="32" height="32">Words</a></h3>
 <p class="app-tagline">Daily flashcards for the words you'll use most</p>
@@ -246,7 +246,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning">
-<a href="/geo/"><img class="app-shot" src="/img/apps/geo.jpg" alt="The Geo landing page, showing a map flashcard with France highlighted and the prompt Name this country" width="1280" height="860" loading="lazy"></a>
+<a href="/geo/"><img class="app-shot" src="/img/apps/geo.jpg" alt="The Geo landing page, showing a map flashcard with France highlighted and the prompt Name this country" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="geo"><a href="/geo/"><img class="app-icon" src="/geo/icons/icon.svg" alt="" width="32" height="32">Geo</a></h3>
 <p class="app-tagline">Know your way around the world</p>
@@ -261,7 +261,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="learning music">
-<a href="/frets/"><img class="app-shot" src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" loading="lazy"></a>
+<a href="/frets/"><img class="app-shot" src="/img/apps/frets.jpg" alt="The Frets landing page, showing an electric guitar fretboard flashcard with one note highlighted, the prompt Name this note, and note keys from C to B" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="frets"><a href="/frets/"><img class="app-icon" src="/frets/icons/icon.svg" alt="" width="32" height="32">Frets</a></h3>
 <p class="app-tagline">Know your way around the neck</p>
@@ -276,7 +276,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="music">
-<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" loading="lazy"></a>
+<a href="/turntable/"><img class="app-shot" src="/img/apps/turntable.jpg" alt="The Turntable app: a walnut record player between two speakers on a striped 1970s wall, playing a demo record, with the album's track list below and a crate of records to choose from" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="turntable"><a href="/turntable/"><img class="app-icon" src="/turntable/icons/icon.svg" alt="" width="32" height="32">Turntable</a></h3>
 <p class="app-tagline">Any album on Spotify, played the old way</p>
@@ -291,7 +291,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="music">
-<a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" loading="lazy"></a>
+<a href="/drum/"><img class="app-shot" src="/img/apps/drum.jpg" alt="The Drum app: a big play button and tempo control, a grid of colorful style buttons from Rock to Waltz, Feel sliders for energy, complexity, swing and humanize, and eight colored drum pads" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="drum"><a href="/drum/"><img class="app-icon" src="/drum/icons/icon.svg" alt="" width="32" height="32">Drum</a></h3>
 <p class="app-tagline">A drummer for your songs</p>
@@ -306,7 +306,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/quiz/"><img class="app-shot" src="/img/apps/quiz.jpg" alt="The Quiz landing page, with boxes to join a game with a code or to host a quiz" width="1280" height="860" loading="lazy"></a>
+<a href="/quiz/"><img class="app-shot" src="/img/apps/quiz.jpg" alt="The Quiz landing page, with boxes to join a game with a code or to host a quiz" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="quiz"><a href="/quiz/"><img class="app-icon" src="/quiz/icon.svg" alt="" width="32" height="32">Quiz</a></h3>
 <p class="app-tagline">Trivia night for everyone in the room</p>
@@ -321,7 +321,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/chess/"><img class="app-shot" src="/img/apps/chess.jpg" alt="The Chess landing page, with a colorful chess board mid-game, a color picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
+<a href="/chess/"><img class="app-shot" src="/img/apps/chess.jpg" alt="The Chess landing page, with a colorful chess board mid-game, a color picker and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="chess"><a href="/chess/"><img class="app-icon" src="/chess/icon.svg" alt="" width="32" height="32">Chess</a></h3>
 <p class="app-tagline">Your move, wherever you are</p>
@@ -336,7 +336,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/analyze/"><img class="app-shot" src="/img/apps/analyze.jpg" alt="Analyze reviewing Morphy's Opera Game, with an evaluation bar, a great-move badge on the board, accuracy for each player and the engine's top lines" width="1280" height="860" loading="lazy"></a>
+<a href="/analyze/"><img class="app-shot" src="/img/apps/analyze.jpg" alt="Analyze reviewing Morphy's Opera Game, with an evaluation bar, a great-move badge on the board, accuracy for each player and the engine's top lines" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="analyze"><a href="/analyze/"><img class="app-icon" src="/analyze/icon.svg" alt="" width="32" height="32">Analyze</a></h3>
 <p class="app-tagline">Every chess move, explained</p>
@@ -351,7 +351,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/bg/"><img class="app-shot" src="/img/apps/bg.jpg" alt="The BG landing page, with a colorful backgammon board, a color picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
+<a href="/bg/"><img class="app-shot" src="/img/apps/bg.jpg" alt="The BG landing page, with a colorful backgammon board, a color picker and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bg"><a href="/bg/"><img class="app-icon" src="/bg/icon.svg" alt="" width="32" height="32">BG</a></h3>
 <p class="app-tagline">Backgammon with a friend, anywhere</p>
@@ -366,7 +366,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/four/"><img class="app-shot" src="/img/apps/four.jpg" alt="The Four landing page, with a blue board of red and yellow discs mid-game, a choice of who goes first and a Start a game button" width="1280" height="860" loading="lazy"></a>
+<a href="/four/"><img class="app-shot" src="/img/apps/four.jpg" alt="The Four landing page, with a blue board of red and yellow discs mid-game, a choice of who goes first and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="four"><a href="/four/"><img class="app-icon" src="/four/icon.svg" alt="" width="32" height="32">Four</a></h3>
 <p class="app-tagline">Four in a row, wherever you are</p>
@@ -381,7 +381,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/code/"><img class="app-shot" src="/img/apps/code.jpg" alt="The Code landing page, with a board of colored guesses and scoring pegs below a hidden code, a level picker and a Start a game button" width="1280" height="860" loading="lazy"></a>
+<a href="/code/"><img class="app-shot" src="/img/apps/code.jpg" alt="The Code landing page, with a board of colored guesses and scoring pegs below a hidden code, a level picker and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="code"><a href="/code/"><img class="app-icon" src="/code/icon.svg" alt="" width="32" height="32">Code</a></h3>
 <p class="app-tagline">Crack the code, wherever you are</p>
@@ -396,7 +396,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/gin/"><img class="app-shot" src="/img/apps/gin.jpg" alt="The Gin landing page, with a fanned hand of cards grouped into colored melds, a choice of how many points to play to and a Start a game button" width="1280" height="860" loading="lazy"></a>
+<a href="/gin/"><img class="app-shot" src="/img/apps/gin.jpg" alt="The Gin landing page, with a fanned hand of cards grouped into colored melds, a choice of how many points to play to and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="gin"><a href="/gin/"><img class="app-icon" src="/gin/icon.svg" alt="" width="32" height="32">Gin</a></h3>
 <p class="app-tagline">Gin rummy with a friend, anywhere</p>
@@ -411,7 +411,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/bridge/"><img class="app-shot" src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a name box, Chicago or rubber scoring, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" loading="lazy"></a>
+<a href="/bridge/"><img class="app-shot" src="/img/apps/bridge.jpg" alt="The Bridge landing page, with a fanned bridge hand, a name box, Chicago or rubber scoring, a Learning mode switch and buttons to play with the computer or start a table" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="bridge"><a href="/bridge/"><img class="app-icon" src="/bridge/icon.svg" alt="" width="32" height="32">Bridge</a></h3>
 <p class="app-tagline">Contract bridge with friends, anywhere</p>
@@ -426,7 +426,7 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/riffle/"><img class="app-shot" src="/img/apps/riffle.jpg" alt="A solved Riffle puzzle: the letter strip coloured by word, CONTAIN, FALSE and UPPER found, and a Perfect riffle result with a colour barcode to share" width="1280" height="860" loading="lazy"></a>
+<a href="/riffle/"><img class="app-shot" src="/img/apps/riffle.jpg" alt="A solved Riffle puzzle: the letter strip coloured by word, CONTAIN, FALSE and UPPER found, and a Perfect riffle result with a colour barcode to share" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
 <h3 id="riffle"><a href="/riffle/"><img class="app-icon" src="/riffle/icons/icon.svg" alt="" width="32" height="32">Riffle</a></h3>
 <p class="app-tagline">Three words, shuffled like cards. Pull them apart.</p>
