@@ -36,6 +36,8 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
    where the icons are centered. */
 @media only screen and (min-width: 1024px), only screen and (max-width: 767px) {
   #sidebar[data-behavior="2"] .sidebar-button-link { position: relative; left: -3px; }
+  /* Text 8px closer to its icon, so "Newsletter" isn't too near the right edge. */
+  #sidebar[data-behavior="2"] .sidebar-button-link .sidebar-button-desc { margin-left: -8px; }
 }
 
 /* Sidebar logo: the wide "mco" wordmark (static/img/mco-wordmark.png) instead of the theme's round
