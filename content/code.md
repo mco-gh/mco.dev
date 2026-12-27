@@ -1,5 +1,5 @@
 +++
-description = "Marc Cohen's open source projects: a lock for the whole internet, a chat that translates, a link shortener, and more."
+description = "Marc Cohen's open source projects: a lock for the whole internet, a link shortener, and more."
 title = "Open Source"
 url = "/code"
 showMeta = false
@@ -28,11 +28,6 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 <h3>gcslock</h3>
 <p>A lock that programs anywhere on the internet can share, so only one of them does a job at a time. It grew out of a grad school homework problem, and it's my most popular project.</p>
 <p class="gh-meta"><span>Go</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
-</section>
-<section class="gh-card">
-<h3>polychat</h3>
-<p>A chat that runs directly between people's browsers and translates the messages, so everyone can use their own language.</p>
-<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/polychat">Code<i> for polychat</i></a></p>
 </section>
 <section class="gh-card">
 <h3>mco.fyi</h3>
