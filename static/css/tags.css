@@ -1,4 +1,5 @@
-/* The Tags page (layouts/taxonomy/tag.terms.html), on top of archives.css. 1rem = 10px. */
+/* The Tags and Categories pages (layouts/taxonomy/tag.terms.html, category.terms.html), on top of archives.css.
+   1rem = 10px. */
 .tag-cloud, .tag-related div { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
 .tag-cloud { margin-top: 2.4rem; padding-top: 2.4rem; border-top: 1px solid var(--line); }
 .tags .arc-status:not(:empty) { padding-top: 2.4rem; }
@@ -35,6 +36,19 @@
 .tag-posts li time { flex: none; color: var(--soft); font-size: 1.4rem; line-height: 2.4rem; }
 .tag-related { padding-top: 1.6rem; border-top: 1px solid var(--line); }
 .tag-related h3 { margin-bottom: 1rem; color: var(--soft); font-size: 1.4rem; }
+
+/* Categories: the buttons, then a card for each category with its latest posts */
+.tags .cat-cloud { margin-top: 0; }
+.cat-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 1.6rem; margin-top: 3.2rem; }
+.tag-wait .cat-cards { display: none; }
+.cat-card { display: flex; flex-direction: column; padding: 1.8rem 2rem 1.4rem; border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: 14px; background: #fff; }
+.cat-card h2 { margin-bottom: .6rem; color: var(--navy); font-size: 2rem; line-height: 1.3; }
+.cat-card ul { flex: 1; list-style: none; }
+.cat-card li { margin: 0; }
+.cat-card li a { display: block; padding: .6rem 0; color: #2f3a44; font-size: 1.5rem; line-height: 1.45; text-decoration: none; }
+.cat-card li a:hover { color: var(--navy); text-decoration: underline; }
+.tags .cat-all { align-self: flex-start; margin-top: .6rem; padding: .9rem 0; color: var(--teal); font-size: 1.4rem; font-weight: 700; }
+.cat-all i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 @media (max-width: 600px) {
   .tag-posts { margin-inline: -.6rem; padding: 1.6rem; }

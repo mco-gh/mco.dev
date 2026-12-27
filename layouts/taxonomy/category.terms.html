@@ -1,0 +1,72 @@
+{{- /* The Categories page (/categories/), used instead of the theme's version. It shares the Tags page's
+       styles (static/css/tags.css); static/js/categories.js lists a category's posts in place.
+       Without the script, each category is a plain link to its own page. */ -}}
+{{ partial "head.html" . }}
+  <body>
+    <link rel="stylesheet" href="/css/archives.css">
+    <link rel="stylesheet" href="/css/tags.css">
+    <div id="blog">
+      {{ partial "header.html" . }}
+      {{ partial "sidebar.html" . }}
+      <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+        {{- $cats := slice -}}
+        {{- $total := 0 -}}
+        {{- range .Data.Terms.ByCount -}}
+          {{- $slug := .Name | urlize -}}
+          {{- $name := .Name -}}
+          {{- /* Hugo lists categories in lower case, so take the spelling from a post */ -}}
+          {{- range (index .Pages 0).Params.categories -}}{{- if eq (. | urlize) $slug -}}{{- $name = . -}}{{- end -}}{{- end -}}
+          {{- $cats = $cats | append (dict "name" $name "slug" $slug "n" .Count "pages" .Pages.ByDate.Reverse) -}}
+          {{- $total = add $total .Count -}}
+        {{- end }}
+        <main class="arc tags">
+          <header class="arc-head">
+            <h1>Categories</h1>
+            <p>{{ len $cats }} topics, {{ $total }} posts</p>
+          </header>
+
+          <script>if (/[?&]category=./.test(location.search)) document.documentElement.classList.add('tag-wait');</script>
+          <nav class="tag-cloud cat-cloud" id="cat-cloud" aria-label="Categories">
+            {{- range $cats }}
+            <a class="big" href="/categories/{{ .slug }}/" data-slug="{{ .slug }}">{{ .name }}<span>{{ .n }}<i> posts</i></span></a>
+            {{- end }}
+          </nav>
+
+          <section class="tag-posts" id="cat-posts" aria-labelledby="cat-posts-name" hidden>
+            <div class="tag-posts-head">
+              <h2 id="cat-posts-name" tabindex="-1"></h2>
+              <button type="button" id="tag-close">Close</button>
+            </div>
+            <ul id="cat-posts-list"></ul>
+            <div class="tag-related" id="cat-related"><h3>Common tags</h3><div></div></div>
+          </section>
+
+          <div class="cat-cards">
+            {{- range $cats }}
+            <section class="cat-card">
+              <h2>{{ .name }}</h2>
+              <ul>
+                {{- range first 3 .pages }}
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                {{- end }}
+              </ul>
+              <a class="cat-all" href="/categories/{{ .slug }}/" data-slug="{{ .slug }}">See all {{ .n }}<i> posts in {{ .name }}</i></a>
+            </section>
+            {{- end }}
+          </div>
+
+          {{- $data := slice -}}
+          {{- range $cats -}}
+            {{- $posts := slice -}}
+            {{- range .pages -}}
+              {{- $date := "" -}}{{- if gt .Date.Year 1 -}}{{- $date = .Date.Format "Jan 2, 2006" -}}{{- end -}}
+              {{- $posts = $posts | append (dict "t" .Title "u" .RelPermalink "d" $date "g" (.Params.tags | default slice)) -}}
+            {{- end -}}
+            {{- $data = $data | append (dict "name" .name "slug" .slug "posts" $posts) -}}
+          {{- end }}
+          <script type="application/json" id="cat-data">{{ $data | jsonify | safeJS }}</script>
+        </main>
+      </div>
+    </div>
+    <script src="/js/categories.js" defer></script>
+{{ partial "foot.html" . }}

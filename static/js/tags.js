@@ -105,8 +105,8 @@
     // Opening a tag in a new tab goes to its own page, as any link would
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
-    chosen = bySlug[a.dataset.slug];
-    show(); save(true);
+    var next = bySlug[a.dataset.slug];
+    if (next !== chosen) { chosen = next; show(); save(true); }
     $('tag-posts-name').focus({ preventScroll: true });
     panel.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   });
