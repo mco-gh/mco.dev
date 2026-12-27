@@ -18,7 +18,7 @@
 .tag-cloud h2:first-child { margin-top: 0; }
 .tags [hidden], .tag-cloud:not(.all) .rare, .tag-wait .tag-cloud, .tag-wait .tag-more { display: none !important; }
 
-.tag-more { padding-top: 2.4rem; }
+.arc .tag-more { padding-top: 2.4rem; }
 .tag-more button, #tag-close { min-height: 4.4rem; padding: 0 1.8rem; border: 2px solid var(--teal); border-radius: 999px; background: #fff; color: var(--teal);
   font: 700 1.4rem "Open Sans", sans-serif; cursor: pointer; }
 .tag-more button:hover, #tag-close:hover { background: var(--tint); }

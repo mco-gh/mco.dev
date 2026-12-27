@@ -22,7 +22,7 @@
           {{- $date := "" -}}{{- if gt .Date.Year 1 -}}{{- $date = .Date.Format "Jan 2, 2006" -}}{{- end -}}
           {{- $posts = $posts | append (dict "t" .Title "u" .RelPermalink "d" $date "g" $slugs) -}}
         {{- end -}}
-        {{- $rare := 0 -}}{{- range .Data.Terms.ByCount -}}{{- if lt .Count 4 -}}{{- $rare = add $rare 1 -}}{{- end -}}{{- end }}
+        {{- $rare := 0 -}}{{- range .Data.Terms.ByCount -}}{{- if lt .Count 7 -}}{{- $rare = add $rare 1 -}}{{- end -}}{{- end }}
         <main class="arc tags">
           <header class="arc-head">
             <h1>Tags</h1>
@@ -50,10 +50,10 @@
           <div class="tag-cloud" id="tag-cloud">
             {{- range .Data.Terms.ByCount }}
             {{- $slug := .Name | urlize }}
-            <a class="{{ if ge .Count 15 }}big{{ else if ge .Count 8 }}mid{{ else if lt .Count 4 }}rare{{ end }}" href="/tags/{{ $slug }}/" data-slug="{{ $slug }}">{{ index $names $slug | default .Name }}<span>{{ .Count }}<i> {{ if eq .Count 1 }}post{{ else }}posts{{ end }}</i></span></a>
+            <a class="{{ if ge .Count 15 }}big{{ else if ge .Count 8 }}mid{{ end }}{{ if lt .Count 7 }} rare{{ end }}" href="/tags/{{ $slug }}/" data-slug="{{ $slug }}">{{ index $names $slug | default .Name }}<span>{{ .Count }}<i> {{ if eq .Count 1 }}post{{ else }}posts{{ end }}</i></span></a>
             {{- end }}
           </div>
-          <p class="tag-more"><button type="button" id="tag-more" aria-expanded="false" aria-controls="tag-cloud">Show {{ $rare }} more tags, used three times or less</button></p>
+          <p class="tag-more"><button type="button" id="tag-more" aria-expanded="false" aria-controls="tag-cloud">Show {{ $rare }} more tags, used fewer than 7 times</button></p>
           <script type="application/json" id="tag-data">{{ $posts | jsonify | safeJS }}</script>
         </main>
       </div>
