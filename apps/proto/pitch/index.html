@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Pitch — see how in tune your violin playing is</title>
+  <meta name="description" content="Play your violin and see how close each note is to where it should be, as you play it.">
+  <meta name="color-scheme" content="light">
+  <script>
+    try { document.querySelector('meta[name="color-scheme"]').content = JSON.parse(localStorage.getItem('pitch:settings'))?.scheme ?? 'light'; } catch {}
+  </script>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <a class="brand" href="./"><img src="./icon.svg" alt="" width="32" height="32"><span translate="no">Pitch</span> <span class="tag">Prototype</span></a>
+      <p class="credit">Made with ❤️ by <a href="https://mco.dev/about">Marc</a><br><a href="https://mco.dev/apps/">⊞ All apps</a> · <a href="https://mco.dev/privacy/#pitch" target="_blank" rel="noopener">Privacy</a></p>
+    </div>
+    <button type="button" class="soft" id="back" hidden>Change notes</button>
+  </header>
+
+  <main>
+    <form id="start">
+      <h1>See how in tune you are</h1>
+      <p class="lead">Play your violin. Each note shows how close you are, and which way to move your finger.</p>
+
+      <fieldset class="modes">
+        <legend>What will you play?</legend>
+        <label><input type="radio" name="mode" value="scale" checked><span><b>A scale</b> or arpeggio</span></label>
+        <label><input type="radio" name="mode" value="own"><span><b>Your own notes</b> typed in</span></label>
+        <label><input type="radio" name="mode" value="free"><span><b>Anything</b> you like</span></label>
+        <label><input type="radio" name="mode" value="tune"><span><b>Open strings</b> to tune up</span></label>
+      </fieldset>
+
+      <div class="fields" data-for="scale">
+        <label>Key <select name="tonic"></select></label>
+        <label>Type <select name="kind"></select></label>
+        <label>Octaves <select name="octaves"><option>1</option><option>2</option></select></label>
+      </div>
+      <div class="fields" data-for="own" hidden>
+        <label class="wide">Notes, in order
+          <input name="own" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="own-help own-error" placeholder="D E F# G A">
+        </label>
+        <p class="help" id="own-help">Use # for sharp and b for flat. Add a number to choose the octave: A4 is the open A string.</p>
+        <p class="error" id="own-error" role="alert"></p>
+      </div>
+      <p class="help" data-for="free" hidden>Pitch compares each note with the nearest one on a piano. It can’t tell if you meant a different note.</p>
+      <p class="help" data-for="tune" hidden>Start with A. The other strings are tuned from it in perfect fifths.</p>
+
+      <div class="fields">
+        <label data-for="scale own">When a note is off
+          <select name="wait"><option value="">Keep going</option><option value="1">Wait until it’s in tune</option></select></label>
+        <label>Count as in tune
+          <select name="tolerance"><option value="25">Within 25 cents (relaxed)</option><option value="15">Within 15 cents (medium)</option><option value="8">Within 8 cents (strict)</option></select></label>
+      </div>
+
+      <div class="go">
+        <button type="submit" class="primary" id="listen">Start listening</button>
+        <button type="submit" class="soft" id="demo">Watch a demo</button>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+      <p class="help">The sound is measured on this device. It is never recorded, saved or sent anywhere.</p>
+
+      <details>
+        <summary>More settings</summary>
+        <div class="fields">
+          <label>Tuning <select name="a4"></select></label>
+          <label>Violin size <select name="size"></select></label>
+          <label>Appearance <select name="scheme"><option value="light">Light</option><option value="dark">Dark</option><option value="light dark">System</option></select></label>
+        </div>
+      </details>
+    </form>
+
+    <section id="play" aria-labelledby="play-title" hidden>
+      <h1 id="play-title" tabindex="-1"></h1>
+      <div class="staff" id="staff" tabindex="0" role="img"></div>
+
+      <div class="live" id="live" data-state="silent">
+        <div class="readout">
+          <p class="now"><span id="note" translate="no"></span><span class="where" id="where"></span></p>
+          <p class="verdict" id="verdict"></p>
+          <p class="advice" id="advice"></p>
+          <progress id="hold" max="1" value="0" aria-label="Held in tune" hidden></progress>
+        </div>
+        <canvas id="lane" role="img" aria-label="Your pitch over the last few seconds. The middle line is the note, higher is sharp and lower is flat."></canvas>
+        <figure><svg id="board" role="img" aria-label="Fingerboard, showing where the note is and where your finger is"></svg></figure>
+      </div>
+
+      <div class="go" id="controls">
+        <button type="button" class="soft" id="hear">Hear the note</button>
+        <button type="button" class="soft" id="previous">Back a note</button>
+        <button type="button" class="soft" id="skip">Skip</button>
+        <button type="button" class="soft" id="restart">Start again</button>
+      </div>
+      <p class="error" id="warning" role="status"></p>
+
+      <div id="summary" hidden>
+        <h2 id="summary-title" tabindex="-1"></h2>
+        <p id="summary-text"></p>
+        <ul id="trouble"></ul>
+        <div class="go">
+          <button type="button" class="primary" id="again">Play it again</button>
+          <button type="button" class="soft" id="drill">Practise these notes</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Marc Cohen</footer>
+</body>
+</html>
