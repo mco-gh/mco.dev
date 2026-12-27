@@ -19,7 +19,7 @@ if (/^#[a-z0-9]{3}-?[a-z0-9]{3}$/i.test(location.hash) || matchMedia("(display-m
 navigator.serviceWorker?.getRegistration("/code/").then((old) => { if (old?.scope.endsWith("/code/")) old.update(); });
 </script>
 
-Nearly everything I build is open source, so you're welcome to read it, copy it or improve it. These are some favorites. The code for my web apps is linked from the [Apps page](/apps/).
+Nearly everything I build is open source, so you're welcome to read it, copy it or improve it. These are some favorites. You can find the code for the rest of my web apps on the [Apps page](/apps/).
 
 ## Projects
 
@@ -46,18 +46,28 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 </section>
 </div>
 
-## Lists
+## Apps
 
 <div class="gh-cards">
 <section class="gh-card">
-<h3>Voices4Justice</h3>
-<p>Writers, journalists, activists and others fighting for a free Palestine.</p>
-<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/Voices4Justice">List<i>: Voices4Justice</i></a></p>
+<h3>Memex</h3>
+<p>Save the articles you read, find them again in seconds, and get suggestions for more like them every night.</p>
+<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/memex">Code<i> for Memex</i></a> <a target="_blank" href="/memex/">App<i>: Memex</i></a></p>
 </section>
 <section class="gh-card">
-<h3>teaching-tools</h3>
-<p>Tools for teaching, especially programming, and the problem each one solves.</p>
-<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/teaching-tools">List<i>: teaching-tools</i></a></p>
+<h3>Starweight</h3>
+<p>A browser extension that re-ranks Amazon's search results by how well-reviewed each product really is.</p>
+<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/starweight">Code<i> for Starweight</i></a> <a target="_blank" href="/starweight/">App<i>: Starweight</i></a></p>
+</section>
+<section class="gh-card">
+<h3>Unequal by Law</h3>
+<p>A close look at 49 Israeli laws and military orders, and how they treat Palestinians differently.</p>
+<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/laws">Code<i> for Unequal by Law</i></a> <a target="_blank" href="/laws/">App<i>: Unequal by Law</i></a></p>
+</section>
+<section class="gh-card">
+<h3>Chess</h3>
+<p>Play a friend anywhere, with video and chat, or take on the computer. Moves go directly between your browsers.</p>
+<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/chess">Code<i> for Chess</i></a> <a target="_blank" href="/chess/">App<i>: Chess</i></a></p>
 </section>
 </div>
 
