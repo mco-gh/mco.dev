@@ -1,0 +1,76 @@
++++
+description = "Marc Cohen's open source projects: a lock for the whole internet, a chat that translates, a link shortener, and more."
+title = "Open Source"
+url = "/github"
+showMeta = false
+showActions = false
+
+# Published at /github but unlisted, like the RSS page: kept out of the home page,
+# tag and archive lists, the RSS feed and the sitemap. (/code is the Code game.)
+[build]
+  list = "never"
++++
+
+Nearly everything I build is open source, so you're welcome to read it, copy it or improve it. These are some favorites. The code for my web apps is linked from the [Apps page](/apps/).
+
+## Projects
+
+<div class="gh-cards">
+<section class="gh-card">
+<h3>gcslock</h3>
+<p>A lock that programs anywhere on the internet can share, so only one of them does a job at a time. It grew out of a grad school homework problem, and it's my most popular project.</p>
+<p class="gh-meta"><span>Go</span> <a href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
+</section>
+<section class="gh-card">
+<h3>polychat</h3>
+<p>A chat that runs directly between people's browsers and translates the messages, so everyone can use their own language.</p>
+<p class="gh-meta"><span>JavaScript</span> <a href="https://github.com/mco-gh/polychat">Code<i> for polychat</i></a></p>
+</section>
+<section class="gh-card">
+<h3>mco.fyi</h3>
+<p>A short link service like bit.ly, in about 300 lines, using Cloud Run and Firestore.</p>
+<p class="gh-meta"><span>Go</span> <a href="https://github.com/mco-gh/mco.fyi">Code<i> for mco.fyi</i></a> <a href="/build-your-own-bit.ly/">Article<i> about mco.fyi</i></a></p>
+</section>
+<section class="gh-card">
+<h3>wikidata</h3>
+<p>How to process 10 TB of Wikipedia page views, to see what the world is reading about.</p>
+<p class="gh-meta"><span>Shell</span> <a href="https://github.com/mco-gh/wikidata">Code<i> for wikidata</i></a> <a href="/processing-10tb-of-wikipedia-page-views-part-1/">Article<i> about wikidata</i></a></p>
+</section>
+<section class="gh-card">
+<h3>Presto</h3>
+<p>A Spotify remote and a clock that sets itself, for the Pimoroni Presto, a small desktop touchscreen.</p>
+<p class="gh-meta"><span>Python</span> <a href="https://github.com/mco-gh/Presto">Code<i> for Presto</i></a></p>
+</section>
+</div>
+
+## Lists
+
+<div class="gh-cards">
+<section class="gh-card">
+<h3>Voices4Justice</h3>
+<p>Writers, journalists, activists and others fighting for a free Palestine.</p>
+<p class="gh-meta"><a href="https://github.com/mco-gh/Voices4Justice">List<i>: Voices4Justice</i></a></p>
+</section>
+<section class="gh-card">
+<h3>teaching-tools</h3>
+<p>Tools for teaching, especially programming, and the problem each one solves.</p>
+<p class="gh-meta"><a href="https://github.com/mco-gh/teaching-tools">List<i>: teaching-tools</i></a></p>
+</section>
+</div>
+
+<p class="gh-all"><a href="https://github.com/mco-gh">See everything on GitHub</a></p>
+
+<style>
+/* The theme sets 1rem = 10px. The cards match the Categories page's (static/css/tags.css). */
+.gh-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr)); gap: 1.6rem; margin: 1.6rem 0 3.2rem; }
+.gh-card { display: flex; flex-direction: column; padding: 1.8rem 2rem 1.4rem; border: 1px solid #e3e9ee; border-top: 4px solid #1a7089; border-radius: 14px; background: #fff; }
+.post .gh-cards .gh-card h3 { margin: 0 0 .6rem; color: #2a3f8c; font-size: 2rem; line-height: 1.3; }
+.post .gh-cards .gh-card p { margin: 0 !important; font-size: 1.6rem; line-height: 1.6; }
+.post .gh-cards .gh-card .gh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.8rem; margin-top: auto !important; padding-top: 1rem; font: 700 1.4rem "Open Sans", sans-serif; }
+.gh-meta span { padding: .3rem 1.1rem; border-radius: 999px; background: #eaf4f7; color: #44525d; font-weight: 600; }
+.post .gh-meta a { padding: .8rem 0; color: #1a7089; text-decoration: none; }
+.post .gh-meta a:hover { text-decoration: underline; }
+.gh-meta i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.post .gh-all a { display: inline-block; padding: 1.1rem 2.2rem; border-radius: 999px; background: linear-gradient(100deg, #1a7089, #2a3f8c); color: #fff; font: 700 1.5rem "Open Sans", sans-serif; text-decoration: none; }
+.post .gh-all a:hover { background: #2a3f8c; }
+</style>
