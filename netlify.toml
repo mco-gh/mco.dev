@@ -8,6 +8,11 @@ publish = "public"
 # Previews and branch deploys have their own commands below, without it.
 command = "bash scripts/clean-removed-apps.sh && hugo && rm -rf public/proto && python3 scripts/check-links.py public && python3 scripts/add-analytics.py public"
 
+# Keep the resized copies of pictures between builds. Making all 900 again takes about a minute.
+# Netlify saves the folder /opt/build/cache for the next build.
+[build.environment]
+HUGO_CACHES_IMAGES_DIR = "/opt/build/cache/hugo_images"
+
 [context.production.environment]
 HUGO_VERSION = "0.173.1"
 HUGO_ENV = "production"
