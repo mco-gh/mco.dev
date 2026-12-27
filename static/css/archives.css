@@ -9,6 +9,12 @@
 .arc-head h1 { font-size: 4rem; line-height: 1.2; }
 .arc-head p { color: var(--soft); font-size: 1.6rem; }
 
+/* The way to the Tags and Categories pages, which aren't in the sidebar. */
+.arc-browse { display: flex; flex-wrap: wrap; gap: 1rem; margin-left: auto; }
+.arc-browse a { display: flex; flex: 1 0 auto; align-items: center; justify-content: center; gap: .8rem; min-height: 4.4rem; padding: 0 1.8rem;
+  border-radius: 999px; background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+.arc-browse a:hover { background: var(--navy); color: #fff; }
+
 .arc-tools label { display: block; margin-bottom: .6rem; font-size: 1.4rem; font-weight: 700; }
 .arc-tools input { box-sizing: border-box; width: 100%; height: 5rem; padding: 0 1.8rem; border: 2px solid #8fa3b0; border-radius: 14px;
   background: #fff; color: inherit; font: 1.7rem "Open Sans", sans-serif; }
@@ -45,6 +51,8 @@
 
 @media (max-width: 600px) {
   .arc { padding: 1.6rem 1.6rem 6rem; }
+  .arc-browse { width: 100%; margin-top: .8rem; }
+  .arc-browse a { padding: 0 1.2rem; }
   .arc-month { display: block; }
   .arc-month h3 { padding: .4rem 0; }
   .arc-month li a { padding-inline: 0; }

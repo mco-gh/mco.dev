@@ -14,6 +14,10 @@
           <header class="arc-head">
             <h1>Archives</h1>
             <p>{{ $.Scratch.Get "posts" }} posts since {{ $.Scratch.Get "first" }}</p>
+            <nav class="arc-browse" aria-label="Other ways to browse">
+              <a href="/tags/"><i class="fa fa-tags" aria-hidden="true"></i>Browse by tags</a>
+              <a href="/categories/"><i class="fa fa-bookmark" aria-hidden="true"></i>Browse by category</a>
+            </nav>
           </header>
 
           {{- /* The buttons are here to hold their place; the script makes them again, working. */ -}}
