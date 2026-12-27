@@ -7,7 +7,7 @@ showMeta = false
 showActions = false
 +++
 
-This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 26 December 2026.*
+This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 27 December 2026.*
 
 <!--more-->
 
@@ -28,7 +28,7 @@ I use [Plausible](https://plausible.io/data-policy), a privacy-friendly analytic
 * your approximate location, worked out from your IP address, which isn't kept;
 * on most pages, if you follow a link to another site, download a file or submit a form (but not what you typed).
 
-Page addresses are trimmed before they're sent, so searches, game codes and sign-in codes in them are left out. In Memex, Playlist and Sheet, the links you follow aren't reported either.
+Page addresses are trimmed before they're sent, so searches, game codes and sign-in codes in them are left out. In Encore, Memex, Playlist and Sheet, the links you follow aren't reported either.
 
 **Don't want to be counted?** Open [mco.dev/?ignore-me](https://mco.dev/?ignore-me) once in each browser you use. To undo it, open [mco.dev/?count-me](https://mco.dev/?count-me).
 
@@ -69,6 +69,7 @@ In **Quiz**, the host can ask Claude to write questions. The topic goes to [Anth
 * <span id="aipac"></span>**AIPAC Money in Congress** loads photos of members of Congress from GitHub.
 * <span id="analyze"></span>**Analyze** runs its chess engine in your browser. If you give it a Lichess link, it fetches that game from Lichess. If you ask it to read a picture of a board, the picture goes to [Anthropic](https://www.anthropic.com/legal/privacy).
 * <span id="bookshelf"></span>**Bookshelf** sends your photo to [Anthropic](https://www.anthropic.com/legal/privacy) to read the spines. It looks up the titles and covers of books at [Open Library](https://openlibrary.org/). If you share a link to a shelf, Bookshelf saves a copy, photo included, in your own [Google Drive](https://policies.google.com/privacy), where anyone with the link can see it. It asks Google only for access to the files it makes itself, uses that only to save, update and delete your shared shelves, and never sends me anything from your Drive. Choosing “Stop sharing” deletes the copy. Opening someone's shared shelf loads it from Google.
+* <span id="encore"></span>**Encore** saves your violin recordings and notes in your own [Google Drive](https://policies.google.com/privacy). It asks Google only for access to the files it makes itself, and uses that only to save, list, play, share and delete your sessions. Only you can open a session until you end it. After that, anyone with its link can watch it and leave written, audio or video comments, which are saved in your Google Drive too. Commenting needs no account, but Google sees the IP address of anyone who opens the link. Your camera and microphone are only on while you're recording or getting ready to. Deleting a session stops its link and moves it to your Drive's bin.
 * <span id="memex"></span>**Memex** saves your articles to your own private GitHub repository. It has its own [privacy policy](https://mco.dev/memex/privacy.html), which also covers the browser extension.
 * <span id="modelage"></span>**Modelage** sends your pictures and instructions to [OpenAI](https://openai.com/policies/privacy-policy/) or [Google](https://policies.google.com/privacy), whichever you choose.
 * <span id="playlist"></span>**Playlist** reads your listening history in your browser and never uploads it. When you make a playlist, its name and songs go to [Spotify](https://www.spotify.com/legal/privacy-policy/).
