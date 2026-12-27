@@ -41,7 +41,7 @@
     {{- $html = replace $html (print "color:" $faint) (print "color:" $dark) -}}
   {{- end -}}
 {{- end -}}
-{{- $html = replace $html "<pre><code>" `<pre><code tabindex="0">` -}}
+{{- $html = replace $html `<pre tabindex="0"><code>` `<pre><code tabindex="0">` -}}
 {{- if or (in $html "tiktok-embed") (in $html "instagram-media") -}}
   {{- $html = print $html `<script>
 new MutationObserver(function () {

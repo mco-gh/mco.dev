@@ -1,0 +1,62 @@
+{{- /* The Tags page (/tags/), used instead of the theme's version. Its styles are in static/css/tags.css,
+       on top of the Archives page's; static/js/tags.js adds the search, the sorting and the list of posts.
+       Without the script, each tag is a plain link to its own page. */ -}}
+{{ partial "head.html" . }}
+  <body>
+    <link rel="stylesheet" href="/css/archives.css">
+    <link rel="stylesheet" href="/css/tags.css">
+    <div id="blog">
+      {{ partial "header.html" . }}
+      {{ partial "sidebar.html" . }}
+      <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
+        {{- /* Hugo lists tags in lower case, so take their spelling from the posts */ -}}
+        {{- $names := dict -}}
+        {{- $posts := slice -}}
+        {{- range (where .Site.RegularPages "Params.tags" "ne" nil).ByDate.Reverse -}}
+          {{- $slugs := slice -}}
+          {{- range .Params.tags -}}
+            {{- $slug := . | urlize -}}
+            {{- $slugs = $slugs | append $slug -}}
+            {{- if not (isset $names $slug) -}}{{- $names = merge $names (dict $slug .) -}}{{- end -}}
+          {{- end -}}
+          {{- $date := "" -}}{{- if gt .Date.Year 1 -}}{{- $date = .Date.Format "Jan 2, 2006" -}}{{- end -}}
+          {{- $posts = $posts | append (dict "t" .Title "u" .RelPermalink "d" $date "g" $slugs) -}}
+        {{- end -}}
+        {{- $rare := 0 -}}{{- range .Data.Terms.ByCount -}}{{- if lt .Count 4 -}}{{- $rare = add $rare 1 -}}{{- end -}}{{- end }}
+        <main class="arc tags">
+          <header class="arc-head">
+            <h1>Tags</h1>
+            <p>{{ len .Data.Terms }} tags on {{ len $posts }} posts and pages</p>
+          </header>
+
+          <noscript><style>.arc-tools, .tag-more { display: none } .tag-cloud:not(.all) .rare { display: inline-flex !important }</style></noscript>
+          <form class="arc-tools" id="tag-tools" role="search" action="/tags/">
+            <label for="tag-q">Find a tag</label>
+            <input id="tag-q" name="q" type="search" placeholder="chess, or puzzles" autocomplete="off" enterkeyhint="search">
+            <div class="arc-topics" id="tag-sort" role="group" aria-label="Sort the tags"><button type="button" data-sort="count" aria-pressed="true">Most used</button><button type="button" data-sort="name" aria-pressed="false">A to Z</button></div>
+          </form>
+
+          <script>if (/[?&](q|tag|sort)=./.test(location.search)) document.documentElement.classList.add('tag-wait');</script>
+          <section class="tag-posts" id="tag-posts" aria-labelledby="tag-posts-name" hidden>
+            <div class="tag-posts-head">
+              <h2 id="tag-posts-name" tabindex="-1"></h2>
+              <button type="button" id="tag-close">Close</button>
+            </div>
+            <ul id="tag-posts-list"></ul>
+            <div class="tag-related" id="tag-related"><h3>Also tagged with</h3><div></div></div>
+          </section>
+
+          <p class="arc-status" id="tag-status" role="status"></p>
+          <div class="tag-cloud" id="tag-cloud">
+            {{- range .Data.Terms.ByCount }}
+            {{- $slug := .Name | urlize }}
+            <a class="{{ if ge .Count 15 }}big{{ else if ge .Count 8 }}mid{{ else if lt .Count 4 }}rare{{ end }}" href="/tags/{{ $slug }}/" data-slug="{{ $slug }}">{{ index $names $slug | default .Name }}<span>{{ .Count }}<i> {{ if eq .Count 1 }}post{{ else }}posts{{ end }}</i></span></a>
+            {{- end }}
+          </div>
+          <p class="tag-more"><button type="button" id="tag-more" aria-expanded="false" aria-controls="tag-cloud">Show {{ $rare }} more tags, used three times or less</button></p>
+          <script type="application/json" id="tag-data">{{ $posts | jsonify | safeJS }}</script>
+        </main>
+      </div>
+    </div>
+    <script src="/js/tags.js" defer></script>
+{{ partial "foot.html" . }}

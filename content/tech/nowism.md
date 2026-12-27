@@ -27,7 +27,7 @@ To get a sense of how big this is, let’s compare it to some other large quanti
 
 <br>
 
-* The number of stars in the observable universe is 10 to the 21st power ([source](http://scienceline.ucsb.edu/getkey.php?key=3775)). This is not even a close match for the observable universe of tweets 
+* The number of stars in the observable universe is 10 to the 21st power ([source](https://web.archive.org/web/20260407120818/http://scienceline.ucsb.edu/getkey.php?key=3775)). This is not even a close match for the observable universe of tweets 
 * The number of possible chess games is 10 to the 120th power ([the Shannon number](https://en.wikipedia.org/wiki/Shannon_number)), and the number of plausible games is only 10 to the 40th power. Compared to our twitter limit, that’s a minor league number.
 * Even the number of atoms in the universe (one followed by 81 zeroes) is dwarfed by the Tweetspace.
 

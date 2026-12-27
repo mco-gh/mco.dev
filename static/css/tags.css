@@ -1,0 +1,45 @@
+/* The Tags page (layouts/taxonomy/tag.terms.html), on top of archives.css. 1rem = 10px. */
+.tag-cloud, .tag-related div { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.tag-cloud { margin-top: 2.4rem; padding-top: 2.4rem; border-top: 1px solid var(--line); }
+.tags .arc-status:not(:empty) { padding-top: 2.4rem; }
+.tags :is(.tag-cloud, .tag-related) a { display: inline-flex; align-items: center; min-height: 3.6rem; padding: 0 .5rem 0 1.4rem; border-radius: 999px;
+  background: var(--tint); color: var(--teal); font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.tags :is(.tag-cloud, .tag-related) a:hover { background: #d5e9ef; color: #135a70; }
+.tag-cloud a span, .tag-related a span { box-sizing: border-box; min-width: 2.6rem; margin-left: .9rem; padding: 0 .7rem; border-radius: 999px; background: #fff; color: #44525d;
+  font-size: 1.2rem; font-weight: 600; line-height: 2.6rem; text-align: center; font-variant-numeric: tabular-nums; }
+.tags a span i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* The more posts a tag has, the bigger and darker it is */
+.tags .tag-cloud a.mid { min-height: 4rem; background: #d3e8ef; color: #135a70; font-size: 1.6rem; }
+.tags .tag-cloud a.mid:hover { background: #bfdde7; }
+.tags .tag-cloud a.big { min-height: 4.6rem; padding-left: 1.8rem; padding-right: .9rem; background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; font-size: 1.9rem; }
+.tags .tag-cloud a.big:hover { background: linear-gradient(100deg, #135a70, #1f3070); }
+.tags .tag-cloud a[aria-current] { outline: 3px solid #349ef3; outline-offset: 2px; }
+.tag-cloud h2 { flex-basis: 100%; margin-top: 1.6rem; color: var(--navy); font-size: 2.2rem; line-height: 1.3; }
+.tag-cloud h2:first-child { margin-top: 0; }
+.tags [hidden], .tag-cloud:not(.all) .rare, .tag-wait .tag-cloud, .tag-wait .tag-more { display: none !important; }
+
+.tag-more { padding-top: 2.4rem; }
+.tag-more button, #tag-close { min-height: 4.4rem; padding: 0 1.8rem; border: 2px solid var(--teal); border-radius: 999px; background: #fff; color: var(--teal);
+  font: 700 1.4rem "Open Sans", sans-serif; cursor: pointer; }
+.tag-more button:hover, #tag-close:hover { background: var(--tint); }
+
+.tag-posts { margin-top: 2.4rem; padding: 2rem 2.4rem 2.4rem; border: 1px solid #c9dde5; border-radius: 18px; background: #f7fbfc; scroll-margin-top: 7rem; }
+.tag-posts-head { display: flex; align-items: center; justify-content: space-between; gap: 1.6rem; margin-bottom: 1rem; }
+.tag-posts h2 { color: var(--teal); font-size: 2.8rem; line-height: 1.3; overflow-wrap: anywhere; }
+.tag-posts h2:focus { outline: none; }
+.tag-posts h2 span { margin-left: .8rem; color: var(--soft); font-size: 1.4rem; font-weight: 400; white-space: nowrap; }
+.tag-posts ul { list-style: none; }
+.tag-posts li { margin: 0; border-top: 1px solid var(--line); }
+.tag-posts li a { display: flex; justify-content: space-between; gap: 1.6rem; padding: 1rem .6rem; color: #2f3a44; font-size: 1.6rem; line-height: 1.5; text-decoration: none; }
+.tag-posts li a:hover { background: var(--tint); color: var(--navy); }
+.tag-posts li time { flex: none; color: var(--soft); font-size: 1.4rem; line-height: 2.4rem; }
+.tag-related { padding-top: 1.6rem; border-top: 1px solid var(--line); }
+.tag-related h3 { margin-bottom: 1rem; color: var(--soft); font-size: 1.4rem; }
+
+@media (max-width: 600px) {
+  .tag-posts { margin-inline: -.6rem; padding: 1.6rem; }
+  .tag-posts li a { flex-direction: column; gap: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tag-cloud a, .tag-related a, .tag-posts li a { transition: background-color .15s; }
+}
