@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Israel", "Palestine", "Gaza", "Activism"]
+tags = ["Poems", "Israel", "Palestine", "Gaza", "Activism"]
 title= "Triggered"
 date = "2024-02-24"
 coverImage = "/img/triggered.png"

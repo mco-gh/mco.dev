@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Math Puzzles", "Graph Theory", "Leonhard Euler", "Bridges"]
+tags = ["Puzzles", "Math Puzzles", "Graph Theory", "Leonhard Euler", "Bridges"]
 date = "2011-01-01"
 title = "The Konigsberg Bridge Problem"
 subtitle = "A classic problem underlying modern graph theory"

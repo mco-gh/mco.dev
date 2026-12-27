@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Mothers", "Mental Illness", "Grief"]
+tags = ["Poems", "Mothers", "Mental Illness", "Grief"]
 title = "Gone"
 date = "2018-01-28"
 coverImage = "/img/gone.jpg"

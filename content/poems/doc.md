@@ -1,6 +1,6 @@
 +++  
 categories = ["Poems"]  
-tags = ["Original Poems", "Dogs"]  
+tags = ["Poems", "Dogs"]  
 title = "Doc"  
 date = "2020-03-13"  
 coverImage = "/img/doc.jpg"  

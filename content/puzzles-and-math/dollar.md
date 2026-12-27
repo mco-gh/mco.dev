@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Math Puzzles", "Money"]
+tags = ["Puzzles", "Math Puzzles", "Money"]
 date = "2011-02-04"
 title = "The Disappearing Dollar"
 sutitle = "What happened to missing money?"

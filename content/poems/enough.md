@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Memory", "Family", "Aging", "Death"]
+tags = ["Poems", "Memory", "Family", "Aging", "Death"]
 title= "Enough"
 date = "2024-02-05"
 coverImage = "/img/enough.jpg"

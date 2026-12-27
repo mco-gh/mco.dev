@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Math Puzzles", "Numbers", "Nob Yoshigahara"]
+tags = ["Puzzles", "Math Puzzles", "Numbers", "Nob Yoshigahara"]
 title = "Not What You Think"
 date = "2020-11-02"
 coverImage = "/img/missingval.jpg"

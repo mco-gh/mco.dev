@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Parenting", "Daughters", "Love"]
+tags = ["Poems", "Parenting", "Daughters", "Love"]
 title = "My Angel"
 date = "2018-01-01"
 coverImage = "/img/myangel.jpg"

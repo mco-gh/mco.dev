@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Trivia", "Word Puzzles", "Pop Culture"]
+tags = ["Puzzles", "Trivia", "Word Puzzles", "Pop Culture"]
 date = "2011-04-15"
 title = "Old Chain Gang"
 subtitle = "An original trivia quiz with a twist."

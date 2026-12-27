@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Logic Puzzles", "Lateral Thinking", "One Great Thing"]
+tags = ["Puzzles", "Logic Puzzles", "Lateral Thinking", "One Great Thing"]
 date = "2025-05-24"
 title = "100 Prisoners Puzzle"
 coverImage = "/img/prisoners.jpg"

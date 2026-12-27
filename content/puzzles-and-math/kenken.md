@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["KenKen", "Math Puzzles", "Short Films", "Teachers", "Japan"]
+tags = ["Puzzles", "KenKen", "Math Puzzles", "Short Films", "Teachers", "Japan"]
 date = "2021-01-31"
 title = "When I disappear, so will my universe."
 coverImage = "/img/kenken.png"

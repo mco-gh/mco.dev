@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Parenting", "Seattle", "Love"]
+tags = ["Poems", "Parenting", "Seattle", "Love"]
 title = "My Morning Sun"
 date = "2021-09-12"
 coverImage = "/img/morningsun.jpg"

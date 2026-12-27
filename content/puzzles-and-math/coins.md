@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Math Puzzles", "Probability", "Simulation", "Programming"]
+tags = ["Puzzles", "Math Puzzles", "Probability", "Simulation", "Programming"]
 date = "2022-01-22"
 title = "The answer to this puzzle will surprise you"
 coverImage = "/img/coins.jpg"

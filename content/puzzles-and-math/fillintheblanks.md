@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Word Puzzles", "Numbers", "Trivia"]
+tags = ["Puzzles", "Word Puzzles", "Numbers", "Trivia"]
 date = "2020-10-21"
 title = "Numerical Phrases"
 coverImage = "/img/fillintheblanks.jpg"

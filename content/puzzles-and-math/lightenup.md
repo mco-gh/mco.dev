@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Logic Puzzles", "Lateral Thinking"]
+tags = ["Puzzles", "Logic Puzzles", "Lateral Thinking"]
 date = "2020-12-19"
 title = "Lighten Up"
 coverImage = "/img/lightenup.jpg"

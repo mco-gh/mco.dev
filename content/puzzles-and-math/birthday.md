@@ -1,7 +1,7 @@
 +++
 categories = ["Puzzles and Math"]
 image = "birthday.jpg"
-tags = ["Math Puzzles", "Probability", "Birthdays"]
+tags = ["Puzzles", "Math Puzzles", "Probability", "Birthdays"]
 date = "2017-04-29"
 title = "What a Coincidence!"
 subtitle = "How surprised should we be to find a common birthday in a random group of people?"

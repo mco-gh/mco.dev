@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Math Puzzles", "Geometry"]
+tags = ["Puzzles", "Math Puzzles", "Geometry"]
 date = "2011-02-25"
 title = "Ring Around the Earth"
 subtitle = "How much material to extend a railroad around the Earth?"

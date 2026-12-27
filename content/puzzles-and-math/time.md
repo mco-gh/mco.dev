@@ -1,6 +1,6 @@
 +++
 categories = ["Puzzles and Math"]
-tags = ["Logic Puzzles", "Time"]
+tags = ["Puzzles", "Logic Puzzles", "Time"]
 date = "2021-01-17"
 title = "Finding the Time"
 coverImage = "/img/time.jpg"

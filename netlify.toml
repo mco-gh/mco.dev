@@ -155,6 +155,13 @@ to = "/delay/"
 status = 301
 force = true
 
+# The "Original Poems" tag became "Poems".
+[[redirects]]
+from = "/tags/original-poems/*"
+to = "/tags/poems/:splat"
+status = 301
+force = true
+
 # Talk is switched off for now. To bring it back, delete these two rules and
 # add it to content/privacy.md (it uses Google's Gemini). It's a prototype
 # (apps/proto/talk), so it has no card on the Apps page.

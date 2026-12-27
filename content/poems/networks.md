@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Original Poems", "Memory", "Neuroscience", "Identity"]
+tags = ["Poems", "Memory", "Neuroscience", "Identity"]
 title = "Networks"
 date = "2018-12-29"
 coverImage = "/img/networks.jpg"
