@@ -27,6 +27,7 @@
           <header class="arc-head">
             <h1>Tags</h1>
             <p>{{ len .Data.Terms }} tags on {{ len $posts }} posts and pages</p>
+            {{ partial "browse.html" "tags" }}
           </header>
 
           <noscript><style>.arc-tools, .tag-more { display: none } .tag-cloud:not(.all) .rare { display: inline-flex !important }</style></noscript>

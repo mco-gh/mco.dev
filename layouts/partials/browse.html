@@ -1,0 +1,11 @@
+{{- /* The buttons beside the title of Archives, Tags and Categories: each page links to the other two.
+       Call it with the page's own name: partial "browse.html" "tags". Styles: static/css/archives.css. */ -}}
+<nav class="arc-browse" aria-label="Other ways to browse">
+  {{- if ne . "archives" }}
+  <a href="/archives/"><i class="fa fa-archive" aria-hidden="true"></i>Browse by date</a>
+  {{- end }}{{ if ne . "tags" }}
+  <a href="/tags/"><i class="fa fa-tags" aria-hidden="true"></i>Browse by tags</a>
+  {{- end }}{{ if ne . "categories" }}
+  <a href="/categories/"><i class="fa fa-bookmark" aria-hidden="true"></i>Browse by category</a>
+  {{- end }}
+</nav>

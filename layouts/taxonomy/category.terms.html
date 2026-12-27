@@ -23,6 +23,7 @@
           <header class="arc-head">
             <h1>Categories</h1>
             <p>{{ len $cats }} topics, {{ $total }} posts</p>
+            {{ partial "browse.html" "categories" }}
           </header>
 
           <script>if (/[?&]category=./.test(location.search)) document.documentElement.classList.add('tag-wait');</script>

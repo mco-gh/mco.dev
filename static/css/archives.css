@@ -9,10 +9,11 @@
 .arc-head h1 { font-size: 4rem; line-height: 1.2; }
 .arc-head p { color: var(--soft); font-size: 1.6rem; }
 
-/* The way to the Tags and Categories pages, which aren't in the sidebar. */
+/* Links between Archives, Tags and Categories (layouts/partials/browse.html). The last two aren't in the sidebar.
+   Squarer than the tag and category pills, so they don't look like more of them. */
 .arc-browse { display: flex; flex-wrap: wrap; gap: 1rem; margin-left: auto; }
 .arc-browse a { display: flex; flex: 1 0 auto; align-items: center; justify-content: center; gap: .8rem; min-height: 4.4rem; padding: 0 1.8rem;
-  border-radius: 999px; background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+  border-radius: 10px; background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
 .arc-browse a:hover { background: var(--navy); color: #fff; }
 
 .arc-tools label { display: block; margin-bottom: .6rem; font-size: 1.4rem; font-weight: 700; }
