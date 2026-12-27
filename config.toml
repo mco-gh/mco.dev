@@ -15,10 +15,6 @@ locale = "en-us"
 defaultContentLanguage = "en-us"
 title = "mco.dev"
 theme = "tranquilpeak"
-# apps/ holds the web apps: apps/chess is published at /chess/, as if it were in static/.
-# apps/proto/ holds the prototypes, published the same way: apps/proto/fb is at /fb/.
-# Hugo also copies them to /proto/fb/, as proto/ is inside apps/; netlify.toml deletes that copy.
-staticDir = ["static", "apps", "apps/proto"]
 #googleAnalytics = "G-YN0ZXJRY95"
 canonifyurls = true
 # Show tag names as the posts write them ("Reina del Cid", not "Reina Del Cid").
@@ -38,6 +34,22 @@ titleCaseStyle = "firstupper"
 [[module.mounts]]
   source = "static/css"
   target = "assets/css"
+
+# Files published as they are. apps/ holds the web apps: apps/chess is published at /chess/.
+# apps/proto/ holds the prototypes, published the same way: apps/proto/fb is at /fb/.
+# Hugo also copies them to /proto/fb/, as proto/ is inside apps/; netlify.toml deletes that copy.
+# The apps' testing tools and results stay out: on your own machine they're over 1 GB.
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "apps"
+  target = "static"
+  files = ["! **/node_modules/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
+[[module.mounts]]
+  source = "apps/proto"
+  target = "static"
+  files = ["! **/node_modules/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
 
 # Short links (data/links.yaml) become public/_redirects, made from
 # layouts/index.redirects alongside the home page.
