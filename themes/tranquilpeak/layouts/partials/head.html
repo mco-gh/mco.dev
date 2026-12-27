@@ -41,7 +41,7 @@
       <link rel="publisher" href="https://plus.google.com/{{ . | urlize }}">
     {{ end }}
 
-    <link rel="canonical" href="{{ .Permalink }}">
+    <link rel="canonical" href="{{ .Scratch.Get "canonical" | default .Permalink }}">
 
     {{- /* These pages are walls of small words: fetch their fonts early, so they don't rearrange when they arrive. */}}
     {{- if eq .Kind "taxonomy" }}

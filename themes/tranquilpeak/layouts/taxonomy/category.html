@@ -1,3 +1,9 @@
+{{- /* Later pages of a list name themselves, not page 1, as the main address (canonical, in head.html).
+       This has to come first: the first .Paginate decides what is on the pages. */ -}}
+{{- if or (not (isset .Site.Params "categoryPagination")) (.Site.Params.categoryPagination) -}}
+{{- $paginator := .Paginate (where .Data.Pages "Type" "post") -}}
+{{- .Scratch.Set "canonical" ($paginator.URL | absURL) -}}
+{{- end -}}
 {{ partial "head.html" . }}
   <body>
     <div id="blog">

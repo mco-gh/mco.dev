@@ -32,6 +32,14 @@ command = "bash scripts/clean-removed-apps.sh && hugo -b $DEPLOY_PRIME_URL && rm
 HUGO_VERSION = "0.173.1"
 
 
+# Netlify also serves the whole site at its own address: send that to mco.dev,
+# so search engines see one copy. Previews have other addresses, so they still work.
+[[redirects]]
+from = "https://mco-dev.netlify.app/*"
+to = "https://mco.dev/:splat"
+status = 301
+force = true
+
 # The course page moved from /build-an-app to /build (Stripe's sold-out
 # messages still point at the old address).
 [[redirects]]
