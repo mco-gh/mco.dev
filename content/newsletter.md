@@ -11,7 +11,7 @@ showActions = false
   list = "never"
 +++
 
-Once a week I share one great thing by email. It might be an article, or a book review, a political opinion, or a movie you should see. It could be a song, or a poem, or a short story. The only common thread is it will be great, according to me!
+Once a week I share one great thing by email. It might be an article, or a book review, a political opinion, or a movie you should see. It could be a song, or a poem, or a puzzle. The only common thread is it will be great, according to me!
 
 <!-- Buttondown's own form, so its bot check and its "confirm your email" message appear here too.
      A plain form would send people to buttondown.com for those. -->
@@ -19,7 +19,7 @@ Once a week I share one great thing by email. It might be an article, or a book 
 <iframe src="https://buttondown.com/mco?as_embed=true" title="Sign up for the newsletter"></iframe>
 </div>
 
-It's free, with no ads, and always will be. You can unsubscribe any time. Why? Because I ❤️ you.
+It's free, with no ads, and you can unsubscribe any time.
 
 **Want a taste first?** Read the [past issues](https://buttondown.com/mco/archive/). If the form above doesn't show up, you can [sign up on Buttondown](https://buttondown.com/mco/), which sends the emails for me. If you'd rather use a feed reader, there's an [RSS feed](/rss) too.
 
