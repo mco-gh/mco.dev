@@ -19,7 +19,7 @@ if (/^#[a-z0-9]{3}-?[a-z0-9]{3}$/i.test(location.hash) || matchMedia("(display-m
 navigator.serviceWorker?.getRegistration("/code/").then((old) => { if (old?.scope.endsWith("/code/")) old.update(); });
 </script>
 
-Nearly everything I build is open source, so you're welcome to read it, copy it or improve it. These are some favorites. You can find the code for the rest of my web apps on the [Apps page](/apps/).
+Nearly everything I build is open source, so you're welcome to read it, copy it (subject to licensing restrictions) or improve it. These are some favorites. You can find the code for the rest of my web apps on the [Apps page](/apps/).
 
 ## Projects
 
