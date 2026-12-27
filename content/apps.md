@@ -397,16 +397,16 @@ These are small, free web apps I've built. They run entirely in your browser: th
 </div>
 
 <div class="app-card" data-tags="games">
-<a href="/code/"><img class="app-shot" src="/img/apps/code.jpg" alt="The Code landing page, with a board of colored guesses and scoring pegs below a hidden code, a level picker and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
+<a href="/pegs/"><img class="app-shot" src="/img/apps/pegs.jpg" alt="The Pegs landing page, with a board of colored guesses and scoring pegs below a hidden code, a level picker and a Start a game button" width="1280" height="860" sizes="(min-width: 800px) 530px, 100vw" loading="lazy"></a>
 <div class="app-card-body">
-<h3 id="code"><a href="/code/"><img class="app-icon" src="/code/icon.svg" alt="" width="32" height="32">Code</a></h3>
+<h3 id="pegs"><a href="/pegs/"><img class="app-icon" src="/pegs/icon.svg" alt="" width="32" height="32">Pegs</a></h3>
 <p class="app-tagline">Crack the code, wherever you are</p>
 <p class="app-tags"><button type="button" data-filter="games"><span aria-hidden="true">🎲</span>Games</button></p>
 <p>A code-breaking race for two. You each hide a secret row of colored pegs, then race to crack each other's code. Every guess tells you how many pegs are the right color in the right place, and how many are the right color in the wrong place. Fewest tries wins. Pick from three levels, start a game and send your friend the code: there's nothing to sign up for. No one around? Play the computer instead, at Easy, Medium or Hard. Your code never leaves your browser until the round is over, and each side's code is checked against a fingerprint at the end, so nobody can fib. Turn on video or chat while you play, and install it on your phone like a native app.</p>
 <div class="app-tech"><strong>Tech stack:</strong> HTML, CSS and JavaScript modules with no build step, WebRTC data and media channels (PeerJS) with a TURN relay fallback, SHA-256 commitments (Web Crypto) for fair play, an installable offline web app (service worker), sessionStorage and localStorage</div>
 <div class="app-actions">
-<a class="app-btn app-btn-primary" href="/code/"><span aria-hidden="true">🚀</span>Live app</a>
-<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/code" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
+<a class="app-btn app-btn-primary" href="/pegs/"><span aria-hidden="true">🚀</span>Live app</a>
+<a class="app-btn app-btn-secondary" href="https://github.com/mco-gh/pegs" target="_blank" rel="noopener"><span aria-hidden="true">💻</span>Source code</a>
 </div>
 </div>
 </div>

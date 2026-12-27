@@ -17,8 +17,8 @@
 	path = apps/riffle
 	url = https://github.com/mco-gh/riffle.git
 [submodule "static/code"]
-	path = apps/code
-	url = https://github.com/mco-gh/code.git
+	path = apps/pegs
+	url = https://github.com/mco-gh/pegs.git
 [submodule "static/four"]
 	path = apps/four
 	url = https://github.com/mco-gh/four.git

@@ -85,15 +85,29 @@ to = "/accent/"
 status = 301
 force = true
 
-# MM was renamed Code.
+# MM was renamed Code, then Pegs. (/code is now the projects page, which sends
+# old game links on to Pegs itself: the game code comes after a #, which only the browser sees.)
 [[redirects]]
 from = "/mm/*"
-to = "/code/:splat"
+to = "/pegs/:splat"
 status = 301
 force = true   # old files can linger in the deploy and would otherwise win
 
 [[redirects]]
 from = "/mm"
+to = "/pegs/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/code/og.png"
+to = "/pegs/og.png"
+status = 301
+force = true
+
+# The projects page was at /github for a few hours.
+[[redirects]]
+from = "/github"
 to = "/code/"
 status = 301
 force = true

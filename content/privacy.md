@@ -52,9 +52,9 @@ AI Progress, Delay, Drum, Frets, Fringe Benefits, Geo, Hush, MPSG, Pomo, Riffle,
 
 ### Games and quizzes with other people {#games}
 
-<span id="bg"></span><span id="bridge"></span><span id="chess"></span><span id="code"></span><span id="four"></span><span id="gin"></span><span id="quiz"></span>
+<span id="bg"></span><span id="bridge"></span><span id="chess"></span><span id="code"></span><span id="four"></span><span id="gin"></span><span id="pegs"></span><span id="quiz"></span>
 
-BG, Bridge, Chess, Code, Four, Gin and Quiz connect players' browsers directly to each other.
+BG, Bridge, Chess, Four, Gin, Pegs and Quiz connect players' browsers directly to each other.
 
 * A public server run by [PeerJS](https://peerjs.com/) introduces the browsers, using the game code.
 * After that, moves, chat, video and sound go straight between you. Connecting this way shows your IP address to the people you play with.

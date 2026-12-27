@@ -135,7 +135,7 @@ titleCaseStyle = "firstupper"
   identifier = "github"
   name = "GitHub"
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-github\"></i>"
-  url = "/github"
+  url = "/code"
 
 [[menu.links]]
   weight = 10 

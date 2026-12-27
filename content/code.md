@@ -1,15 +1,23 @@
 +++
 description = "Marc Cohen's open source projects: a lock for the whole internet, a chat that translates, a link shortener, and more."
 title = "Open Source"
-url = "/github"
+url = "/code"
 showMeta = false
 showActions = false
 
-# Published at /github but unlisted, like the RSS page: kept out of the home page,
-# tag and archive lists, the RSS feed and the sitemap. (/code is the Code game.)
+# Published at /code but unlisted, like the RSS page: kept out of the home page,
+# tag and archive lists, the RSS feed and the sitemap.
 [build]
   list = "never"
 +++
+
+<script>
+// Pegs used to be here. Old invitations (/code/#abc-def) and installed copies of the game go to its new home.
+if (/^#[a-z0-9]{3}-?[a-z0-9]{3}$/i.test(location.hash) || matchMedia("(display-mode: standalone)").matches)
+  location.replace("/pegs/" + location.search + location.hash);
+// Let a returning player's browser replace the game's old offline copy (static/code/sw.js).
+navigator.serviceWorker?.getRegistration("/code/").then((old) => { if (old?.scope.endsWith("/code/")) old.update(); });
+</script>
 
 Nearly everything I build is open source, so you're welcome to read it, copy it or improve it. These are some favorites. The code for my web apps is linked from the [Apps page](/apps/).
 
@@ -19,27 +27,27 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 <section class="gh-card">
 <h3>gcslock</h3>
 <p>A lock that programs anywhere on the internet can share, so only one of them does a job at a time. It grew out of a grad school homework problem, and it's my most popular project.</p>
-<p class="gh-meta"><span>Go</span> <a href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
+<p class="gh-meta"><span>Go</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
 </section>
 <section class="gh-card">
 <h3>polychat</h3>
 <p>A chat that runs directly between people's browsers and translates the messages, so everyone can use their own language.</p>
-<p class="gh-meta"><span>JavaScript</span> <a href="https://github.com/mco-gh/polychat">Code<i> for polychat</i></a></p>
+<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/polychat">Code<i> for polychat</i></a></p>
 </section>
 <section class="gh-card">
 <h3>mco.fyi</h3>
 <p>A short link service like bit.ly, in about 300 lines, using Cloud Run and Firestore.</p>
-<p class="gh-meta"><span>Go</span> <a href="https://github.com/mco-gh/mco.fyi">Code<i> for mco.fyi</i></a> <a href="/build-your-own-bit.ly/">Article<i> about mco.fyi</i></a></p>
+<p class="gh-meta"><span>Go</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/mco.fyi">Code<i> for mco.fyi</i></a> <a href="/build-your-own-bit.ly/">Article<i> about mco.fyi</i></a></p>
 </section>
 <section class="gh-card">
 <h3>wikidata</h3>
 <p>How to process 10 TB of Wikipedia page views, to see what the world is reading about.</p>
-<p class="gh-meta"><span>Shell</span> <a href="https://github.com/mco-gh/wikidata">Code<i> for wikidata</i></a> <a href="/processing-10tb-of-wikipedia-page-views-part-1/">Article<i> about wikidata</i></a></p>
+<p class="gh-meta"><span>Shell</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/wikidata">Code<i> for wikidata</i></a> <a href="/processing-10tb-of-wikipedia-page-views-part-1/">Article<i> about wikidata</i></a></p>
 </section>
 <section class="gh-card">
 <h3>Presto</h3>
 <p>A Spotify remote and a clock that sets itself, for the Pimoroni Presto, a small desktop touchscreen.</p>
-<p class="gh-meta"><span>Python</span> <a href="https://github.com/mco-gh/Presto">Code<i> for Presto</i></a></p>
+<p class="gh-meta"><span>Python</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/Presto">Code<i> for Presto</i></a></p>
 </section>
 </div>
 
@@ -49,16 +57,16 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 <section class="gh-card">
 <h3>Voices4Justice</h3>
 <p>Writers, journalists, activists and others fighting for a free Palestine.</p>
-<p class="gh-meta"><a href="https://github.com/mco-gh/Voices4Justice">List<i>: Voices4Justice</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/Voices4Justice">List<i>: Voices4Justice</i></a></p>
 </section>
 <section class="gh-card">
 <h3>teaching-tools</h3>
 <p>Tools for teaching, especially programming, and the problem each one solves.</p>
-<p class="gh-meta"><a href="https://github.com/mco-gh/teaching-tools">List<i>: teaching-tools</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/teaching-tools">List<i>: teaching-tools</i></a></p>
 </section>
 </div>
 
-<p class="gh-all"><a href="https://github.com/mco-gh">See everything on GitHub</a></p>
+<p class="gh-all"><a target="_blank" rel="noopener" href="https://github.com/mco-gh">See everything on GitHub</a></p>
 
 <style>
 /* The theme sets 1rem = 10px. The cards match the Categories page's (static/css/tags.css). */
