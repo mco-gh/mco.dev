@@ -28,7 +28,7 @@ That's the main trick - if you follow those three simple rules, you'll reduce yo
 
 - Notice all three items entail skimming. Don't get caught up in the "I can't archive it until I've read every word" trap. That's the same instinct that leads you to have 17 books on your bedside table. Skim it quickly enough to decide whether you care enough to read the whole thing. If you do, read it. If not, well, you guessed it, **archive it**!
 
-- Getting lots of newsletters or other promotional emails? I know you had great intentions when you signed up but let's face it - you never read many of these. The unsubscribe button is your friend. Just don't apply this rule to [my newsletter](https://buttondown.com/mco/), because it's amazing.
+- Getting lots of newsletters or other promotional emails? I know you had great intentions when you signed up but let's face it - you never read many of these. The unsubscribe button is your friend. Just don't apply this rule to [my newsletter](/newsletter), because it's amazing.
 
 - Gmail has a pretty good spam filter but once in a while something sneaks through. Whenever that happens, mark it as spam (that's the stop sign button with the exclamation point, right next to the Archive button). Google will remember and make sure you never have to see anything from that sender again.
 

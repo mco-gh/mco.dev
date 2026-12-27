@@ -22,8 +22,8 @@
             </div>
           </div>
           <div id="post-footer" class="post-footer main-content-wrap">
-            {{ if ne .RelPermalink "/rss/" }}
-            <h3 aria-level="2">Like this? Subscribe to my <a href="https://buttondown.com/mco/">newsletter</a> or my <a href="/rss">RSS feed</a>.
+            {{ if not (in (slice "/rss/" "/newsletter/") .RelPermalink) }}
+            <h3 aria-level="2">Like this? Subscribe to my <a href="/newsletter">newsletter</a> or my <a href="/rss">RSS feed</a>.
             </h3>
             {{ end }}
             {{ if (not (eq .Params.showTags false)) }}

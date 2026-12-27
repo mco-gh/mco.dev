@@ -22,7 +22,7 @@ RSS lets you follow lots of sites in one place, with no account here and no algo
 
 The feed has the full text of the 30 latest posts. If you [open it in a browser](/index.xml), you'll see code: it's written for feed readers, not people.
 
-**Don't use a feed reader?** Get the [newsletter](https://buttondown.com/mco/) by email instead.
+**Don't use a feed reader?** Get the [newsletter](/newsletter) by email instead.
 
 <style>
 /* The theme sets 1rem = 10px. */

@@ -130,7 +130,7 @@ titleCaseStyle = "firstupper"
   identifier = "OneGreatThing"
   name = "Newsletter"
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-envelope\"></i>"
-  url = "https://buttondown.com/mco/"
+  url = "/newsletter"
 
 [[menu.links]]
   weight = 11 

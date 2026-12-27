@@ -60,6 +60,6 @@ showActions = false
 <li><a href="/apps/"><strong>Apps</strong> <span>Small, free web apps I've built</span></a></li>
 <li><a href="/build/"><strong>Course</strong> <span>Build an app with AI</span></a></li>
 <li><a href="/archives/"><strong>Archives</strong> <span>Everything I've posted since 2009</span></a></li>
-<li><a href="https://buttondown.com/mco/"><strong>Newsletter</strong> <span>One Great Thing, by email</span></a></li>
+<li><a href="/newsletter/"><strong>Newsletter</strong> <span>One Great Thing, by email</span></a></li>
 </ul>
 </section>
