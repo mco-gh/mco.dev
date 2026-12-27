@@ -1,6 +1,6 @@
 +++
 categories = ["Poems"]
-tags = ["Poetry", "Suicide", "Mental Health", "Lucas Jones", "One Great Thing"]
+tags = ["Poems", "Poetry", "Suicide", "Mental Health", "Lucas Jones", "One Great Thing"]
 title = "Some good news if you wish you were dead"
 date = "2024-10-07"
 coverImage = "/img/lucasjones.png"
