@@ -40,6 +40,13 @@ body { min-height: 100%; display: flex; justify-content: center; align-items: ce
   #sidebar[data-behavior="2"] .sidebar-button-link .sidebar-button-desc { margin-left: -8px; }
 }
 
+/* The icon strip hides the names from view, but screen readers still need them to say what each link is. */
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+  #sidebar[data-behavior="2"] ul.sidebar-buttons li.sidebar-button .sidebar-button-link { position: relative; }
+  #sidebar[data-behavior="2"] ul.sidebar-buttons li.sidebar-button .sidebar-button-link .sidebar-button-desc {
+    display: block; position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
 /* Sidebar logo: the wide "mco" wordmark (static/img/mco-wordmark.png) instead of the theme's round
    picture, on a white card so the teal "m" stands out from the teal sidebar. */
 #sidebar[data-behavior] .sidebar-profile img.mco-wordmark {
