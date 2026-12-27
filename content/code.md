@@ -27,22 +27,22 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 <section class="gh-card">
 <h3>gcslock</h3>
 <p>A lock that programs anywhere on the internet can share, so only one of them does a job at a time. It grew out of a grad school homework problem, and it's my most popular project.</p>
-<p class="gh-meta"><span>Go</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/gcslock">Code<i> for gcslock</i></a></p>
 </section>
 <section class="gh-card">
 <h3>mco.fyi</h3>
 <p>A short link service like bit.ly, in about 300 lines, using Cloud Run and Firestore.</p>
-<p class="gh-meta"><span>Go</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/mco.fyi">Code<i> for mco.fyi</i></a> <a href="/build-your-own-bit.ly/">Article<i> about mco.fyi</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/mco.fyi">Code<i> for mco.fyi</i></a> <a href="/build-your-own-bit.ly/">Article<i> about mco.fyi</i></a></p>
 </section>
 <section class="gh-card">
 <h3>wikidata</h3>
 <p>How to process 10 TB of Wikipedia page views, to see what the world is reading about.</p>
-<p class="gh-meta"><span>Shell</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/wikidata">Code<i> for wikidata</i></a> <a href="/processing-10tb-of-wikipedia-page-views-part-1/">Article<i> about wikidata</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/wikidata">Code<i> for wikidata</i></a> <a href="/processing-10tb-of-wikipedia-page-views-part-1/">Article<i> about wikidata</i></a></p>
 </section>
 <section class="gh-card">
 <h3>Presto</h3>
 <p>A Spotify remote and a clock that sets itself, for the Pimoroni Presto, a small desktop touchscreen.</p>
-<p class="gh-meta"><span>Python</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/Presto">Code<i> for Presto</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/Presto">Code<i> for Presto</i></a></p>
 </section>
 </div>
 
@@ -52,22 +52,22 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 <section class="gh-card">
 <h3>Memex</h3>
 <p>Save the articles you read, find them again in seconds, and get suggestions for more like them every night.</p>
-<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/memex">Code<i> for Memex</i></a> <a target="_blank" href="/memex/">App<i>: Memex</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/memex">Code<i> for Memex</i></a> <a target="_blank" href="/memex/">App<i>: Memex</i></a></p>
 </section>
 <section class="gh-card">
 <h3>Starweight</h3>
 <p>A browser extension that re-ranks Amazon's search results by how well-reviewed each product really is.</p>
-<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/starweight">Code<i> for Starweight</i></a> <a target="_blank" href="/starweight/">App<i>: Starweight</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/starweight">Code<i> for Starweight</i></a> <a target="_blank" href="/starweight/">App<i>: Starweight</i></a></p>
 </section>
 <section class="gh-card">
 <h3>Unequal by Law</h3>
 <p>A close look at 49 Israeli laws and military orders, and how they treat Palestinians differently.</p>
-<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/laws">Code<i> for Unequal by Law</i></a> <a target="_blank" href="/laws/">App<i>: Unequal by Law</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/laws">Code<i> for Unequal by Law</i></a> <a target="_blank" href="/laws/">App<i>: Unequal by Law</i></a></p>
 </section>
 <section class="gh-card">
 <h3>Chess</h3>
 <p>Play a friend anywhere, with video and chat, or take on the computer. Moves go directly between your browsers.</p>
-<p class="gh-meta"><span>JavaScript</span> <a target="_blank" rel="noopener" href="https://github.com/mco-gh/chess">Code<i> for Chess</i></a> <a target="_blank" href="/chess/">App<i>: Chess</i></a></p>
+<p class="gh-meta"><a target="_blank" rel="noopener" href="https://github.com/mco-gh/chess">Code<i> for Chess</i></a> <a target="_blank" href="/chess/">App<i>: Chess</i></a></p>
 </section>
 </div>
 
@@ -80,7 +80,6 @@ Nearly everything I build is open source, so you're welcome to read it, copy it 
 .post .gh-cards .gh-card h3 { margin: 0 0 .6rem; color: #2a3f8c; font-size: 2rem; line-height: 1.3; }
 .post .gh-cards .gh-card p { margin: 0 !important; font-size: 1.6rem; line-height: 1.6; }
 .post .gh-cards .gh-card .gh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.8rem; margin-top: auto !important; padding-top: 1rem; font: 700 1.4rem "Open Sans", sans-serif; }
-.gh-meta span { padding: .3rem 1.1rem; border-radius: 999px; background: #eaf4f7; color: #44525d; font-weight: 600; }
 .post .gh-meta a { padding: .8rem 0; color: #1a7089; text-decoration: none; }
 .post .gh-meta a:hover { text-decoration: underline; }
 .gh-meta i { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
