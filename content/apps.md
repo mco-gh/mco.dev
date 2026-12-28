@@ -4,6 +4,8 @@ summary = "These are small, free web apps I've built. They run entirely in your 
 tags = ["Apps", "Web Development", "AI"]
 title = "Apps"
 url = "/apps"
+shareImage = "img/apps-share.jpg"   # link-preview picture; remake it with scripts/og/render-apps.sh
+shareImageAlt = "Apps: small, free web apps, beside a grid of the apps' colorful icons"
 showMeta = false
 showActions = false
 +++
