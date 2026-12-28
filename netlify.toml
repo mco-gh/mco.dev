@@ -182,6 +182,19 @@ to = "/delay/"
 status = 301
 force = true
 
+# The post "Pure Joy" became "Flamenco Around the Table".
+[[redirects]]
+from = "/pure-joy/*"
+to = "/flamenco-around-the-table/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/pure-joy"
+to = "/flamenco-around-the-table/"
+status = 301
+force = true
+
 # The "Original Poems" tag became "Poems".
 [[redirects]]
 from = "/tags/original-poems/*"
