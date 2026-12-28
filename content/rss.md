@@ -2,6 +2,8 @@
 description = "Follow mco.dev in a feed reader: the address of the RSS feed, and what to do with it."
 title = "RSS"
 url = "/rss"
+shareImage = "img/rss-share.jpg"   # link-preview picture; remake it and the header with scripts/og/render-pages.sh
+shareImageAlt = "RSS: new posts, straight to your feed reader. The RSS symbol, its waves carrying music, films, puzzles, books and tech"
 showMeta = false
 showActions = false
 
@@ -11,6 +13,8 @@ showActions = false
 [build]
   list = "never"
 +++
+
+{{< page-header name="rss" alt="The RSS symbol, its waves carrying music, films, puzzles, books and tech" >}}
 
 RSS lets you follow lots of sites in one place, with no account here and no algorithm choosing what you see. You need a feed reader, such as [Feedly](https://feedly.com), [Inoreader](https://www.inoreader.com) or [NetNewsWire](https://netnewswire.com). Add this address to it, and new posts will show up there:
 

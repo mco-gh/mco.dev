@@ -2,6 +2,8 @@
 description = "One Great Thing: Marc Cohen's free weekly email. Sign up here."
 title = "One Great Thing"
 url = "/newsletter"
+shareImage = "img/newsletter-share.jpg"   # link-preview picture; remake it and the header with scripts/og/render-pages.sh
+shareImageAlt = "One Great Thing: by email, once a week. Free, with no ads. An open envelope with a film, a book, a song, a puzzle and an article coming out"
 showMeta = false
 showActions = false
 
@@ -10,6 +12,8 @@ showActions = false
 [build]
   list = "never"
 +++
+
+{{< page-header name="newsletter" alt="An open envelope with a film, a book, a song, a puzzle and an article coming out" >}}
 
 Once a week I share one great thing by email. It might be an article, or a book review, a political opinion, or a movie you should see. It could be a song, or a poem, or a puzzle. The only common thread is it will be great, according to me 😊. It's free, with no ads, and you can unsubscribe any time.
 

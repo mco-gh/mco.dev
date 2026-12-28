@@ -1,23 +1,2 @@
-{{- /* The picture across the top of the Apps and Code pages: {{< page-header name="apps" alt="..." >}}.
-       It uses two pictures, made by scripts/og/render-<name>.sh: the slim static/img/<name>-header.png, and for
-       phones the taller link preview, <name>-share.jpg, whose words stay big enough to read. The picture shows the
-       page's title, so the title itself is hidden from view but kept for screen readers and search engines.
-       With wide="true" it's as wide as the Apps page's grid (.app-grid in content/apps.md), not the text. */ -}}
-{{- $wide := eq (.Get "wide") "true" -}}
-{{- $slimSrc := printf "/img/%s-header.png" (.Get "name") -}}
-{{- $slim := partial "image/copies.html" (dict "src" $slimSrc "widths" (slice 800 1200 1600 2400)) -}}
-{{- $tall := partial "image/copies.html" (dict "src" (printf "/img/%s-share.jpg" (.Get "name")) "widths" (slice 480 800 1200)) -}}
-<style>
-.post-title { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.page-header { display: block; }
-.page-header img { display: block; width: 100%; height: auto; margin: 0 0 2.4rem; border-radius: 4px; }
-{{- if $wide }}
-@media (min-width: 800px) { .page-header { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
-@media (min-width: 800px) and (max-width: 1023px) { .page-header { inline-size: min(calc(100vw - 75px - 4rem), 120rem); } }
-@media (min-width: 1024px) { .page-header { inline-size: min(calc(100vw - 180px - 4rem), 120rem); } }
-{{- end }}
-</style>
-<picture class="page-header">
-<source media="(max-width: 599px)" srcset="{{ range $i, $c := $tall }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="100vw" width="1200" height="630">
-<img src="{{ $slimSrc }}" srcset="{{ range $i, $c := $slim }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="{{ if $wide }}(max-width: 1023px) 100vw, min(1200px, 100vw - 220px){{ else }}min(100vw, 750px){{ end }}" width="2400" height="600" fetchpriority="high" alt="{{ .Get "alt" }}">
-</picture>
+{{- /* The picture across the top of a page: see layouts/partials/page-header.html. */ -}}
+{{ partial "page-header.html" (dict "name" (.Get "name") "alt" (.Get "alt") "wide" (eq (.Get "wide") "true")) }}

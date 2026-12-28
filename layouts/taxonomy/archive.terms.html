@@ -1,6 +1,9 @@
 {{- /* The Archives page (/archives/), used instead of the theme's version. Its styles are in
        static/css/archives.css; static/js/archives.js adds the search box and topic buttons.
        Pages with no date (About, Apps...) come out of Hugo as year 1, and are listed at the end. */ -}}
+{{- /* The link-preview picture, for meta.html. Remake it and the header with scripts/og/render-pages.sh. */ -}}
+{{- .Scratch.Set "shareImage" "img/archives-share.jpg" -}}
+{{- .Scratch.Set "shareImageAlt" "Archives: everything I've posted since 2009. A shelf with a volume for each year I've posted, 2020 the tallest" -}}
 {{ partial "head.html" . }}
   <body>
     <link rel="stylesheet" href="/css/archives.css">
@@ -11,8 +14,9 @@
         {{- $years := (where .Site.RegularPages "Type" "post").GroupByDate "2006" -}}
         {{- range $years }}{{ if ne .Key "0001" }}{{ $.Scratch.Add "posts" (len .Pages) }}{{ $.Scratch.Set "first" .Key }}{{ end }}{{ end }}
         <main class="arc">
+          {{ partial "page-header.html" (dict "name" "archives" "alt" "A shelf with a volume for each year I've posted, 2020 the tallest") }}
           <header class="arc-head">
-            <h1>Archives</h1>
+            <h1 class="post-title">Archives</h1>
             <p>{{ $.Scratch.Get "posts" }} posts since {{ $.Scratch.Get "first" }}</p>
             {{ partial "browse.html" "archives" }}
           </header>
