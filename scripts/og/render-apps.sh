@@ -1,7 +1,7 @@
 #!/bin/bash
 # Make the Apps page's two pictures:
 #   static/img/apps-share.jpg   1200x630, shown when the page is shared, and as its header on phones
-#   static/img/apps-header.png  2400x600, its header on wider screens (layouts/shortcodes/apps-header.html)
+#   static/img/apps-header.png  2400x600, its header on wider screens (layouts/shortcodes/page-header.html)
 # They show the icon of every app that has a card in content/apps.md, so run it again after
 # adding or removing an app:  bash scripts/og/render-apps.sh
 set -euo pipefail

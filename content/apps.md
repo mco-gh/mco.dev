@@ -10,7 +10,7 @@ showMeta = false
 showActions = false
 +++
 
-{{< apps-header >}}
+{{< page-header name="apps" alt="The colorful icons of all the apps" wide="true" >}}
 
 These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server ([more about privacy](/privacy)). If you'd like to learn how to build your own apps, like these, check out [my course](https://mco.dev/build).
 
@@ -43,7 +43,8 @@ These are small, free web apps I've built. They run entirely in your browser: th
 /* Each card is a column, so the buttons line up along the bottom of every card in a row. */
 .app-card { display: flex; flex-direction: column; margin: 0; border: 1px solid #e3e7ea; border-radius: 18px; background: #fff; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.06), 0 1px 3px rgba(0,0,0,.04); }
 .app-card > a { display: block; border-bottom: 1px solid #e3e7ea; }
-.app-card .app-shot { display: block; width: 100%; height: auto; }
+/* Scoped under .post .post-content to outrank the theme's width: auto, which left a gap beside the picture in wide cards. */
+.post .post-content .app-card .app-shot { display: block; width: 100%; height: auto; }
 .app-card-body { flex: 1; display: flex; flex-direction: column; padding: 2.4rem 2.8rem 2.8rem; }
 .app-card h3 { margin: 0; font-size: 2.6rem; line-height: 1.3; }
 .app-card h3 a, .app-card h3 a:visited { color: #0b6bb8; }

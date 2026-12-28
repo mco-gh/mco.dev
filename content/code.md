@@ -2,6 +2,8 @@
 description = "Marc Cohen's open source projects: a lock for the whole internet, a link shortener, and more."
 title = "Open Source"
 url = "/code"
+shareImage = "img/code-share.jpg"   # link-preview picture; remake it and the header with scripts/og/render-code.sh
+shareImageAlt = "Open Source: read it, copy it, improve it, beside a code editor showing gcslock, a lock written as a shell script"
 showMeta = false
 showActions = false
 
@@ -10,6 +12,8 @@ showActions = false
 [build]
   list = "never"
 +++
+
+{{< page-header name="code" alt="A code editor showing part of gcslock, a lock written as a shell script" >}}
 
 <script>
 // Pegs used to be here. Old invitations (/code/#abc-def) and installed copies of the game go to its new home.
