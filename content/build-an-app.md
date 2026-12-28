@@ -68,6 +68,17 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
 .post .post-content .bab-cal-foot a { color: #1a7089; }
 @media (max-width: 560px) { .post .post-content .bab-cal-row { flex-wrap: wrap; } .bab-cal-info { flex-basis: calc(100% - 8rem); } .post .post-content .bab-cal-info > * { line-height: 1.5; } .bab a.bab-cal-btn, .bab-cal-tag { margin-left: 7.2rem; } .bab-cal-panel { padding: .4rem 1.4rem 1.4rem; } }
 
+/* With room, the charity line sits to the right of the dates button. Both share one grid cell, so the
+   open list still gets the full width below; the button's fixed width says where the line starts. */
+.bab-book { container-type: inline-size; display: grid; }
+.bab-book > * { grid-area: 1 / 1; min-width: 0; }
+.post .post-content .bab-book p.bab-charity { grid-row: 2; }
+@container (min-width: 700px) {
+  .bab .bab-cal > summary.bab-btn { width: 31rem; justify-content: center; padding-left: 1rem; padding-right: 1rem; white-space: nowrap; }
+  .post .post-content .bab-book p.bab-charity { grid-row: 1; align-self: start; display: flex; align-items: center; min-height: 48px; margin: 0 0 0 33rem; line-height: 1.3; }
+  .post .post-content .bab-charity a { margin-left: .4rem; }
+}
+
 .bab-three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.6rem; margin: 2.4rem 0 4rem; }
 .bab-tile { padding: 2.2rem 2.2rem 2rem; border-radius: 16px; border-top: 5px solid var(--c); background: color-mix(in srgb, var(--c) 7%, #fff); }
 .post .post-content .bab-tile h3 { margin: 0 0 .8rem; font-size: 1.9rem; color: var(--ink); }
@@ -121,11 +132,13 @@ price = "£100 · $100 · €100"   # shown in the dates list; Stripe charges th
     <li>Live online</li>
     <li>Beginner friendly</li>
   </ul>
+  <div class="bab-book">
   <details class="bab-cal" id="dates">
     <summary class="bab-btn"><span aria-hidden="true">📅</span> Upcoming dates &amp; sign up</summary>
     {{< offerings >}}
   </details>
   <p class="bab-charity"><span role="img" aria-label="Palestinian flag">🇵🇸</span> All proceeds go to <a target="_blank" href="https://palestinelegal.org/">Palestine Legal</a></p>
+  </div>
 </div>
 
 ## Is this course for you?
