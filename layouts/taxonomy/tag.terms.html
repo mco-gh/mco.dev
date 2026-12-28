@@ -24,6 +24,8 @@
         {{- end -}}
         {{- $rare := 0 -}}{{- range .Data.Terms.ByCount -}}{{- if lt .Count 7 -}}{{- $rare = add $rare 1 -}}{{- end -}}{{- end }}
         <main class="arc tags">
+          {{- /* The Archives page's picture. It doesn't show this page's title, so the title stays in view below it. */}}
+          {{ partial "page-header.html" (dict "name" "archives" "alt" "Archives: a shelf with a volume for each year I've posted, 2020 the tallest") }}
           <header class="arc-head">
             <h1>Tags</h1>
             <p>{{ len .Data.Terms }} tags on {{ len $posts }} posts and pages</p>

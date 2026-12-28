@@ -20,6 +20,8 @@
           {{- $total = add $total .Count -}}
         {{- end }}
         <main class="arc tags">
+          {{- /* The Archives page's picture. It doesn't show this page's title, so the title stays in view below it. */}}
+          {{ partial "page-header.html" (dict "name" "archives" "alt" "Archives: a shelf with a volume for each year I've posted, 2020 the tallest") }}
           <header class="arc-head">
             <h1>Categories</h1>
             <p>{{ len $cats }} topics, {{ $total }} posts</p>
