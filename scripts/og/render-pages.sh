@@ -1,5 +1,5 @@
 #!/bin/bash
-# Make the pictures for the Code, Archives, RSS and Newsletter pages from scripts/og/pages.html. For each:
+# Make the pictures for the Code, Archives, RSS, Newsletter and Course (build) pages from scripts/og/pages.html. For each:
 #   static/img/<page>-share.jpg   1200x630, shown when the page is shared, and as its header on phones
 #   static/img/<page>-header.png  2400x600, its header on wider screens (layouts/partials/page-header.html)
 # Run it for all of them, or name some:  bash scripts/og/render-pages.sh archives rss
@@ -19,7 +19,7 @@ shoot() { # output, page, height, scale, header
   "$CHROME" --headless --disable-gpu --hide-scrollbars --force-device-scale-factor="$4" --window-size="1200,$3" \
     --screenshot="$1" "file://$PWD/scripts/og/pages.html?page=$2&years=$years${5:-}" 2>/dev/null
 }
-[ $# -gt 0 ] || set -- code archives rss newsletter
+[ $# -gt 0 ] || set -- code archives rss newsletter build
 for page in "$@"; do
   shoot "$tmp/share.png" "$page" 630 1
   shoot "$tmp/header.png" "$page" 300 2 "&header"
