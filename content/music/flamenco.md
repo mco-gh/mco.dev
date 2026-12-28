@@ -10,9 +10,9 @@ My good friend Jose shared this video with me a few years ago. The whole perform
 
 <!--more-->
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SW6L_lTrIFg?start=243" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<br>
 
-&nbsp;<br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SW6L_lTrIFg?start=243" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 * It's a style of music I'm not accustomed to. I think we tend to form musical bubbles, just like we do with politics and culture, and it's really healthy to step outside your comfort zone once in a while.
 * I love how hand clapping drives the rhythm.
