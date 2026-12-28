@@ -20,7 +20,7 @@ My good friend Jose shared this video with me a few years ago. The whole perform
 * I love how hand clapping drives the rhythm.
 * It immediately made me wonder, "Who are all these people?" Most of the people sitting at the table are famous musicians and producers in their own right. The guy sitting at the center of the table is C. Tangana, who is a popular Spanish rapper. Singing with him is Kiko Veneno, and if the song sounds familiar, that's because it borrows from New Order's *Bizarre Love Triangle*.
 * The two singers behind the table on the right are C. Tangana's mother and aunt.
-* The whole scene feels like a family singing and playing together. The joy in this room is palpable, and watching it makes me happy.
+* The whole scene feels like a family singing and playing together. The joy in the room is contagious, and it makes me happy every time I watch.
 
 If you're interested in learning more about flamenco, check out this video, also from Jose, in which classical musician Nahre Sol explores the music:
 
