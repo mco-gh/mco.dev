@@ -1,0 +1,18 @@
+{{- /* The picture across the top of the Apps page. scripts/og/render-apps.sh makes both versions: a slim one,
+       and for phones the taller link-preview one, whose words stay big enough to read. The picture says
+       "Apps", so the page's own title is hidden from view but kept for screen readers and search engines. */ -}}
+<style>
+.post-title { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.apps-header { display: block; }
+.apps-header img { display: block; width: 100%; height: auto; margin: 0 0 2.4rem; border-radius: 4px; }
+/* As wide as the grid of apps below it (.app-grid in content/apps.md). */
+@media (min-width: 800px) { .apps-header { inline-size: min(calc(100vw - 4rem), 120rem); margin-inline-start: 50%; translate: -50% 0; } }
+@media (min-width: 800px) and (max-width: 1023px) { .apps-header { inline-size: min(calc(100vw - 75px - 4rem), 120rem); } }
+@media (min-width: 1024px) { .apps-header { inline-size: min(calc(100vw - 180px - 4rem), 120rem); } }
+</style>
+{{- $wide := partial "image/copies.html" (dict "src" "/img/apps-header.png" "widths" (slice 800 1200 1600 2400)) }}
+{{- $tall := partial "image/copies.html" (dict "src" "/img/apps-share.jpg" "widths" (slice 480 800 1200)) }}
+<picture class="apps-header">
+<source media="(max-width: 599px)" srcset="{{ range $i, $c := $tall }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="100vw" width="1200" height="630">
+<img src="/img/apps-header.png" srcset="{{ range $i, $c := $wide }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="(max-width: 1023px) 100vw, min(1200px, 100vw - 220px)" width="2400" height="600" fetchpriority="high" alt="The colorful icons of all the apps">
+</picture>

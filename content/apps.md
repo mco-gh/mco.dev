@@ -4,11 +4,13 @@ summary = "These are small, free web apps I've built. They run entirely in your 
 tags = ["Apps", "Web Development", "AI"]
 title = "Apps"
 url = "/apps"
-shareImage = "img/apps-share.jpg"   # link-preview picture; remake it with scripts/og/render-apps.sh
+shareImage = "img/apps-share.jpg"   # link-preview picture; remake it and the header with scripts/og/render-apps.sh
 shareImageAlt = "Apps: small, free web apps, beside a grid of the apps' colorful icons"
 showMeta = false
 showActions = false
 +++
+
+{{< apps-header >}}
 
 These are small, free web apps I've built. They run entirely in your browser: there's nothing to install, no account to create and no ads. Your progress and settings are saved in your browser, not on a server ([more about privacy](/privacy)). If you'd like to learn how to build your own apps, like these, check out [my course](https://mco.dev/build).
 
