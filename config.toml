@@ -38,18 +38,18 @@ titleCaseStyle = "firstupper"
 # Files published as they are. apps/ holds the web apps: apps/chess is published at /chess/.
 # apps/proto/ holds the prototypes, published the same way: apps/proto/fb is at /fb/.
 # Hugo also copies them to /proto/fb/, as proto/ is inside apps/; netlify.toml deletes that copy.
-# The apps' testing tools and results stay out: on your own machine they're over 1 GB.
+# The apps' testing tools, results and download caches (.cache) stay out: on your own machine they're over 2 GB.
 [[module.mounts]]
   source = "static"
   target = "static"
 [[module.mounts]]
   source = "apps"
   target = "static"
-  files = ["! **/node_modules/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
+  files = ["! **/node_modules/**", "! **/.cache/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
 [[module.mounts]]
   source = "apps/proto"
   target = "static"
-  files = ["! **/node_modules/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
+  files = ["! **/node_modules/**", "! **/.cache/**", "! **/test-results/**", "! **/playwright-report/**", "! **/.git/**"]
 
 # Short links (data/links.yaml) become public/_redirects, made from
 # layouts/index.redirects alongside the home page.

@@ -1,3 +1,6 @@
+# Download the apps eight at a time, which makes a fresh copy of the site much quicker to fetch.
+[submodule]
+	fetchJobs = 8
 [submodule "static/chess"]
 	path = apps/chess
 	url = https://github.com/mco-gh/chess.git
