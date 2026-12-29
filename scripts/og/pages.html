@@ -1,19 +1,20 @@
 <!doctype html>
 <!-- The pictures for the Code, Archives, RSS, Newsletter, Course (build) and My Memex pages, made by scripts/og/render-pages.sh.
      ?page=code draws that page's 1200x630 link preview; adding &header draws its slim 1200x300 header.
-     The Archives picture also needs the number of posts in each year: &years=2009:9,2010:9 -->
+     The Archives picture also needs the number of posts in each year: &years=2009:9,2010:9
+     The background is the one at the top of the About page (static/css/about.css). render-apps.sh has it too. -->
 <meta charset="utf-8">
 <style>
   html, body { margin: 0; }
-  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #14283a; color: #fff;
+  body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: linear-gradient(110deg, #1a7089, #2a3f8c); color: #fff;
     font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; }
   .text { position: absolute; left: 76px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; }
   h1 { margin: 0; font-size: 128px; font-weight: 800; letter-spacing: -.045em; line-height: .95; }
-  p { margin: 30px 0 0; font-size: 40px; font-weight: 600; line-height: 1.3; color: #d5e3ef; white-space: nowrap; }
+  p { margin: 30px 0 0; font-size: 40px; font-weight: 600; line-height: 1.3; color: #e6f1f7; white-space: nowrap; }
   .url { margin-top: 44px; font-size: 34px; font-weight: 700; color: #ffd27a; }
   /* The editor window runs off the right edge, so its long lines can stay big. */
   .win { position: absolute; left: 600px; right: -20px; top: 44px; bottom: 44px; border-radius: 16px; overflow: hidden;
-    background: #0b1722; box-shadow: 0 0 0 1px #2c465c, 0 18px 40px rgb(0 0 0 / .35); }
+    background: #0b1722; box-shadow: 0 0 0 1px rgb(255 255 255 / .25), 0 18px 40px rgb(0 0 0 / .35); }
   .bar { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; background: #1d364b; color: #b9cddd; font-size: 20px; font-weight: 600; }
   .bar i { width: 14px; height: 14px; border-radius: 50%; }
   .bar span { margin-left: 10px; }

@@ -24,12 +24,13 @@ cat > "$tmp/card.html" <<HTML
   html, body { margin: 0; }
   body { width: 1200px; height: 630px; overflow: hidden; display: flex; align-items: center;
     justify-content: space-between; box-sizing: border-box; padding: 0 60px 0 76px;
-    background: #14283a; color: #fff; font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; }
+    background: linear-gradient(110deg, #1a7089, #2a3f8c); color: #fff; font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; }
   h1 { margin: 0; font-size: 168px; font-weight: 800; letter-spacing: -.045em; line-height: .95; }
-  p { margin: 30px 0 0; font-size: 40px; font-weight: 600; line-height: 1.3; color: #d5e3ef; }
+  p { margin: 30px 0 0; font-size: 40px; font-weight: 600; line-height: 1.3; color: #e6f1f7; }
   .url { margin-top: 44px; font-size: 34px; font-weight: 700; color: #ffd27a; }
   .grid { display: grid; grid-template-columns: repeat($cols, 1fr); gap: 18px; width: 530px; flex: none; }
-  .grid img { width: 100%; aspect-ratio: 1; display: block; border-radius: 22%; }
+  .grid img { width: 100%; aspect-ratio: 1; display: block; border-radius: 22%;
+    filter: drop-shadow(0 0 1px rgb(255 255 255 / .75)) drop-shadow(0 5px 9px rgb(0 0 0 / .4)); } /* some icons are as blue as the background */
 </style>
 <body>
   <div>
@@ -56,13 +57,14 @@ cat > "$tmp/header.html" <<HTML
   html, body { margin: 0; }
   body { width: 1200px; height: 300px; overflow: hidden; display: flex; align-items: center;
     justify-content: space-between; box-sizing: border-box; padding: 0 30px 0 48px;
-    background: #14283a; color: #fff; font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; }
+    background: linear-gradient(110deg, #1a7089, #2a3f8c); color: #fff; font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; }
   h1 { margin: 0; font-size: 116px; font-weight: 800; letter-spacing: -.045em; line-height: .95; }
-  p { margin: 20px 0 0; font-size: 26px; font-weight: 600; line-height: 1.3; color: #d5e3ef; white-space: nowrap; }
+  p { margin: 20px 0 0; font-size: 26px; font-weight: 600; line-height: 1.3; color: #e6f1f7; white-space: nowrap; }
   .rows { --gap: 14px; --size: min(72px, calc((760px - ($most - 1) * var(--gap)) / $most));
     display: flex; flex-direction: column; gap: var(--gap); }
   .rows div { display: flex; justify-content: center; gap: var(--gap); }
-  .rows img { width: var(--size); height: var(--size); display: block; border-radius: 22%; }
+  .rows img { width: var(--size); height: var(--size); display: block; border-radius: 22%;
+    filter: drop-shadow(0 0 1px rgb(255 255 255 / .75)) drop-shadow(0 5px 9px rgb(0 0 0 / .4)); } /* some icons are as blue as the background */
 </style>
 <body>
   <div>

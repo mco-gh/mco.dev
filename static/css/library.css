@@ -1,8 +1,8 @@
 /* The My Memex page (layouts/_default/library.html), on top of archives.css and tags.css. 1rem = 10px. */
-/* The banner: the header picture with the Memex plug joined to its foot, in the picture's own color */
-.lib-banner { overflow: hidden; margin-bottom: 2.8rem; border-radius: 14px; background: #14283a; }
+/* The banner: the header picture with the Memex plug joined to its foot, in a darker blue */
+.lib-banner { overflow: hidden; margin-bottom: 2.8rem; border-radius: 14px; background: #1f2d66; }
 .lib-banner .page-header img { margin: 0; border-radius: 0; }
-.lib-plug { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem 2.4rem; padding: 1.6rem 2.4rem 2rem 3.4rem; border-top: 1px solid #2c465c; color: #d5e3ef; }
+.lib-plug { display: flex; align-items: center; justify-content: space-between; gap: 1.4rem 2.4rem; padding: 1.6rem 2.4rem 2rem 3.4rem; color: #e6f1f7; }
 .lib-plug p { font-size: 1.5rem; line-height: 1.55; }
 .lib-plug b { color: #fff; }
 .lib .lib-links { display: flex; flex: none; flex-wrap: wrap; gap: .8rem; }
