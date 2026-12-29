@@ -10,12 +10,18 @@
       {{ partial "header.html" . }}
       {{ partial "sidebar.html" . }}
       <div id="main" data-behavior="{{ .Scratch.Get "sidebarBehavior" }}">
-        <main class="arc tags lib lib-loading" id="lib">
-          {{ partial "page-header.html" (dict "name" "my-memex" "alt" .Params.shareImageAlt) }}
+        <main class="arc tags lib">
           <h1 class="post-title">{{ .Title }}</h1>
-          <p class="lib-intro">These are the articles, videos and pages I've saved, newest first. I keep them with <a href="/memex/" target="_blank">Memex</a>, a free app I built, which you can use too.</p>
+          {{- /* One banner: the picture, and joined to it a plug for the app. It's at the top because the list gets long. */}}
+          <div class="lib-banner">
+            {{ partial "page-header.html" (dict "name" "my-memex" "alt" .Params.shareImageAlt) }}
+            <aside class="lib-plug" aria-label="About the Memex app">
+              <p><b>Make a Memex of your own.</b> It's the free app I built to save what I read, find it again in seconds, and discover more like it every night.</p>
+              <p class="lib-links"><a class="main" href="/memex/" target="_blank">Try Memex</a><a href="https://chromewebstore.google.com/detail/memex/llafjejginlonnohdbomalmhmbahanbl" target="_blank" rel="noopener">Add to Chrome</a><a href="https://addons.mozilla.org/firefox/addon/memex-library/" target="_blank" rel="noopener">Add to Firefox</a></p>
+            </aside>
+          </div>
 
-          <noscript><style>.lib-body { display: none } .lib-loading .lib-plug { visibility: visible !important }</style><p class="lib-intro">Showing the list needs JavaScript.</p></noscript>
+          <noscript><style>.lib-body { display: none }</style><p class="lib-nojs">Showing the list needs JavaScript.</p></noscript>
           <div class="lib-body">
             <form class="arc-tools" id="lib-tools" role="search" action="/my-memex">
               <label for="lib-q">Search my library</label>
@@ -26,15 +32,6 @@
             <div class="lib-bar"><p id="lib-status" role="status">Loading…</p><button type="button" id="lib-clear" hidden>Clear</button></div>
             <div class="lib-items" id="lib-items"></div>
           </div>
-
-          <aside class="lib-plug" aria-labelledby="lib-plug-name">
-            <img src="/memex/icons/icon.svg" alt="" width="72" height="72">
-            <div>
-              <h2 id="lib-plug-name">Make a Memex of your own</h2>
-              <p>Save what you read in one click, tag it, and find it again in seconds. Every night, Memex checks the sites you like and suggests new articles that match what you've saved. It's free, and your library is private: it lives in your own GitHub account.</p>
-              <p class="lib-links"><a class="main" href="/memex/" target="_blank">Try Memex</a><a href="https://chromewebstore.google.com/detail/memex/llafjejginlonnohdbomalmhmbahanbl" target="_blank" rel="noopener">Add to Chrome</a><a href="https://addons.mozilla.org/firefox/addon/memex-library/" target="_blank" rel="noopener">Add to Firefox</a></p>
-            </div>
-          </aside>
         </main>
       </div>
     </div>

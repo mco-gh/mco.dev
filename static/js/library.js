@@ -116,6 +116,5 @@
   fetch('/api/library')
     .then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
     .then(function (library) { start(library.items); })
-    .catch(function () { status.textContent = 'My library can’t be shown right now. Please try again later.'; $('lib-tools').hidden = true; })
-    .finally(function () { $('lib').classList.remove('lib-loading'); });
+    .catch(function () { status.textContent = 'My library can’t be shown right now. Please try again later.'; $('lib-tools').hidden = true; });
 })();
