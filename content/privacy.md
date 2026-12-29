@@ -7,7 +7,7 @@ showMeta = false
 showActions = false
 +++
 
-This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 27 December 2026.*
+This page covers mco.dev: the blog, the course pages and all the apps. *Last updated 29 December 2026.*
 
 <!--more-->
 
@@ -38,6 +38,7 @@ Page addresses are trimmed before they're sent, so searches, game codes and sign
 * **Fonts and code:** blog pages load some standard code from public libraries such as Cloudflare's cdnjs, so those services see your IP address too. Of the apps, only Modelage and Riffle load fonts from Google.
 * **Search:** the search box on the home page works in your browser. What you type there isn't sent to me or anyone else.
 * **Embeds:** some posts include videos, music or posts from sites like YouTube, Vimeo, Spotify and Twitter. Those sites may set cookies and count your visit under their own policies.
+* **My Memex:** the pictures on the [My Memex page](/my-memex) come from the sites the articles are on, so those sites see your IP address when you open it.
 * **Newsletter and course:** these are handled by [Buttondown](https://buttondown.com/legal/privacy) and [Stripe](https://stripe.com/privacy). The sign-up form on the [newsletter page](/newsletter) comes from Buttondown, so it sees your IP address when you open that page. If you sign up, they pass me what I need to run them, such as your email address. I never see your card number.
 
 ## The apps {#apps}

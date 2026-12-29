@@ -1,0 +1,50 @@
+/* The My Memex page (layouts/_default/library.html), on top of archives.css and tags.css. 1rem = 10px. */
+.lib .lib-intro { margin-bottom: 2.4rem; font-size: 1.7rem; line-height: 1.6; }
+.lib-intro a { color: var(--teal); font-weight: 700; text-decoration: underline; }
+.lib button:focus-visible { outline: 3px solid #349ef3; outline-offset: 2px; }
+.lib #lib-tools { scroll-margin-top: 7rem; }
+.lib .tag-cloud { margin-top: 1.6rem; padding-top: 0; border-top: 0; }
+.lib .tag-cloud button { display: inline-flex; align-items: center; min-height: 3.6rem; padding: 0 .5rem 0 1.4rem; border: 0; border-radius: 999px;
+  background: var(--tint); color: var(--teal); font: 700 1.4rem "Open Sans", sans-serif; cursor: pointer; }
+.lib .tag-cloud button:hover { background: #d5e9ef; color: #135a70; }
+.lib .tag-cloud button[aria-pressed="true"] { background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; }
+.lib .tag-cloud button span { box-sizing: border-box; min-width: 2.6rem; margin-left: .9rem; padding: 0 .7rem; border-radius: 999px; background: #fff; color: #44525d;
+  font-size: 1.2rem; font-weight: 600; line-height: 2.6rem; text-align: center; }
+.lib .tag-more { padding-top: 1.2rem; }
+.lib-bar { display: flex; align-items: center; gap: 1.6rem; min-height: 4.4rem; margin-top: 1.6rem; color: var(--soft); font-size: 1.5rem; }
+.lib-bar button { min-height: 3.6rem; padding: 0 1.4rem; border: 2px solid var(--teal); border-radius: 999px; background: #fff; color: var(--teal);
+  font: 700 1.4rem "Open Sans", sans-serif; cursor: pointer; }
+.lib-bar button:hover { background: var(--tint); }
+
+.lib-item { display: flex; gap: 2rem; padding: 2rem 0; border-top: 1px solid var(--line); }
+.lib-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.lib-item > img { flex: none; width: 16rem; height: 10.6rem; border-radius: 10px; object-fit: cover; background: var(--tint); }
+.lib .lib-item h2 { font-size: 2rem; line-height: 1.35; }
+.lib-item h2 a { color: var(--navy); text-decoration: none; }
+.lib-item h2 a:hover { text-decoration: underline; }
+.lib .lib-meta { margin-top: .3rem; color: var(--soft); font-size: 1.4rem; }
+.lib-meta span::after { content: " · "; }
+.lib .lib-summary { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-top: .6rem; font-size: 1.5rem; line-height: 1.6; }
+.lib .lib-note { margin-top: .8rem; padding: .8rem 1.2rem; border-left: 4px solid var(--teal); border-radius: 0 8px 8px 0; background: #f7fbfc; font-size: 1.5rem; line-height: 1.6; white-space: pre-line; }
+.lib .lib-tags { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.lib-tags button { min-height: 2.8rem; padding: 0 1.1rem; border: 0; border-radius: 999px; background: var(--tint); color: var(--teal); font: 600 1.3rem "Open Sans", sans-serif; cursor: pointer; }
+.lib-tags button:hover { background: #d5e9ef; }
+/* Until the articles arrive, what comes below them waits out of sight, so nothing jumps. */
+.lib-loading .lib-items { min-height: 100vh; }
+.lib-loading .lib-plug { visibility: hidden; }
+
+.lib-plug { display: flex; gap: 2.4rem; margin-top: 3.2rem; padding: 2.8rem; border-radius: 18px; background: linear-gradient(100deg, var(--teal), var(--navy)); color: #fff; }
+.lib-plug > img { flex: none; width: 7.2rem; height: 7.2rem; }
+.lib .lib-plug h2 { margin-bottom: .8rem; color: #fff; font-size: 2.4rem; line-height: 1.3; }
+.lib-plug p { font-size: 1.6rem; line-height: 1.6; }
+.lib .lib-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.8rem; }
+.lib-links a { display: inline-flex; align-items: center; min-height: 4.4rem; padding: 0 2rem; border: 2px solid #fff; border-radius: 999px; box-sizing: border-box; color: #fff; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+.lib-links a:hover { background: rgb(255 255 255 / .15); color: #fff; }
+.lib-links a.main, .lib-links a.main:hover { background: #fff; color: var(--navy); }
+
+@media (max-width: 600px) {
+  .lib-item { gap: 1.4rem; }
+  .lib-item > img { width: 9rem; height: 7rem; }
+  .lib .lib-item h2 { font-size: 1.8rem; }
+  .lib-plug { flex-direction: column; gap: 1.4rem; padding: 2.2rem; }
+}

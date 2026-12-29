@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- The pictures for the Code, Archives, RSS, Newsletter and Course (build) pages, made by scripts/og/render-pages.sh.
+<!-- The pictures for the Code, Archives, RSS, Newsletter, Course (build) and My Memex pages, made by scripts/og/render-pages.sh.
      ?page=code draws that page's 1200x630 link preview; adding &header draws its slim 1200x300 header.
      The Archives picture also needs the number of posts in each year: &years=2009:9,2010:9 -->
 <meta charset="utf-8">
@@ -78,6 +78,7 @@
       rss: ['RSS', 'New posts, straight<br>to your feed reader.', 190, 120, drawWaves],
       newsletter: ['One Great<br>Thing', 'By email, once a week.<br>Free, with no ads.', 104, 80, drawEnvelope],
       build: ['Build <br class="tall">an App<br>with AI', 'Bring an idea, leave<br>with a working app.', 112, 80, drawChat],
+      'my-memex': ['My<br>Memex', 'What I read, saved<br>and searchable.', 128, 92, drawMemex],
     };
     const [title, tag, big, small, draw] = pages[page];
     document.querySelector('h1').innerHTML = title;
@@ -156,6 +157,15 @@
         : [['📚', -215, -85, -14], ['🎵', -150, -210, -8], ['🧩', 150, -210, 8], ['📰', 215, -85, 14]];
       put('<div class="art">' + svg(back) + spots.map(([e, dx, dy, turn]) => tile(e, x + dx, y + dy, side, `rotate:${turn}deg`)).join('')
         + tile('🎬', x, y - (header ? 42 : 70), header ? 136 : 200, 'box-shadow:0 0 0 6px #ffd27a, 0 0 60px rgb(255 210 122 / .55)') + svg(front) + '</div>');
+    }
+
+    // The Memex app's logo, with some of the library's topics around it.
+    function drawMemex() {
+      const [x, y, size, side] = header ? [370, 150, 170, 68] : [285, 315, 230, 96];
+      const spots = header ? [['🎵', -270, -62, -8], ['🔭', -155, -88, 6], ['📰', -205, 62, 8], ['♟️', 155, -88, -6], ['🧮', 270, -62, 8], ['🤖', 205, 62, -8]]
+        : [['🎵', -195, -150, -8], ['🔭', 0, -215, 6], ['♟️', 195, -150, 8], ['📰', -195, 150, 8], ['🧮', 0, 215, -6], ['🤖', 195, 150, -8]];
+      put('<div class="art">' + spots.map(([e, dx, dy, turn]) => tile(e, x + dx, y + dy, side, `rotate:${turn}deg`)).join('')
+        + `<img src="../../apps/memex/icons/icon.svg" alt="" style="position:absolute;left:${x - size / 2}px;top:${y - size / 2}px;width:${size}px;height:${size}px;filter:drop-shadow(0 0 38px rgb(232 51 111 / .6))"></div>`);
     }
 
     // Asking an AI for an app, and the app it makes.
