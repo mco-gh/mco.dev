@@ -9,8 +9,9 @@ Only the production build runs it (see netlify.toml), so previews and local
 runs are not counted.
 
 Skipped: redirect pages (the visit counts on the page they lead to), pages
-with no </head>, the apps' own build files, which nobody visits, and sites
-made for other people (NOT_COUNTED).
+with no </head>, the apps' own build files, which nobody visits, sites
+made for other people (NOT_COUNTED), and pages shown inside other people's
+websites (EMBEDS).
 
 To leave your own visits out, open mco.dev/?ignore-me once in each browser
 (mco.dev/?count-me undoes it).
@@ -62,6 +63,8 @@ MARKER = b"plausible.io/js/"
 SKIP_DIRS = {"build", "dist", "store-assets", "node_modules", ".git"}
 # Sites made for other people, whose visits aren't counted.
 NOT_COUNTED = {"djam", "lmt", "mcd", "migal"}
+# Pages other websites show in a frame: their visitors aren't ours to count.
+EMBEDS = {os.path.join("memex", "embed.html")}
 HEAD_END = re.compile(rb"</head\s*>", re.I)
 REFRESH = re.compile(rb"<meta[^>]+http-equiv=[\"']?refresh", re.I)
 
@@ -80,6 +83,9 @@ for folder, dirs, files in os.walk(public):
         if not name.endswith(".html"):
             continue
         path = os.path.join(folder, name)
+        if os.path.relpath(path, public) in EMBEDS:
+            skipped += 1
+            continue
         with open(path, "rb") as f:
             page = f.read()
         if MARKER in page:
