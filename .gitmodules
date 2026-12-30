@@ -98,5 +98,5 @@
 	path = apps/snippet
 	url = https://github.com/mco-gh/snippet.git
 [submodule "static/encore"]
-	path = apps/proto/encore
-	url = https://github.com/mco-gh/encore.git
+	path = apps/proto/practice
+	url = https://github.com/mco-gh/practice.git

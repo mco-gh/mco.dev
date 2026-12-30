@@ -182,6 +182,19 @@ to = "/delay/"
 status = 301
 force = true
 
+# Encore was renamed Practice.
+[[redirects]]
+from = "/encore/*"
+to = "/practice/:splat"
+status = 301
+force = true   # old files can linger in the deploy and would otherwise win
+
+[[redirects]]
+from = "/encore"
+to = "/practice/"
+status = 301
+force = true
+
 # The post "Pure Joy" became "Flamenco Around the Table".
 [[redirects]]
 from = "/pure-joy/*"

@@ -57,7 +57,7 @@ SNIPPET = b"""<!-- Privacy-friendly analytics by Plausible -->
 """
 # Apps where the links people open give away private things (saved articles,
 # music, searches, recordings), so clicks on links aren't reported.
-PRIVATE_LINKS = {"encore", "memex", "playlist", "sheet"}
+PRIVATE_LINKS = {"memex", "playlist", "practice", "sheet"}
 NO_LINKS = b" outboundLinks: false, fileDownloads: false,"
 MARKER = b"plausible.io/js/"
 SKIP_DIRS = {"build", "dist", "store-assets", "node_modules", ".git"}
