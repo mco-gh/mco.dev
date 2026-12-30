@@ -114,16 +114,16 @@ titleCaseStyle = "firstupper"
   url = "/build"
 [[menu.main]]
   weight = 5
-  identifier = "archives"
-  name = "Archives"
-  pre = "<i class=\"sidebar-button-icon fa fa-lg fa-archive\" aria-hidden=\"true\"></i>"
-  url = "/archives"
-[[menu.main]]
-  weight = 6
   identifier = "my-memex"
   name = "My Memex"
   pre = "<i class=\"sidebar-button-icon fa fa-lg fa-bookmark\" aria-hidden=\"true\"></i>"
   url = "/my-memex"
+[[menu.main]]
+  weight = 6
+  identifier = "archives"
+  name = "Archives"
+  pre = "<i class=\"sidebar-button-icon fa fa-lg fa-archive\" aria-hidden=\"true\"></i>"
+  url = "/archives"
 #[[menu.main]]
 #  weight = 6
 #  identifier = "tags"
