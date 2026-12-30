@@ -11,9 +11,11 @@
 <style>
 .post-title { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .page-header { display: block; }
+/* These pages use the column of Archives and My Memex (860px wide), not the 750px one of the posts. */
+#main .main-content-wrap { box-sizing: border-box; max-width: 900px; }
 .page-header img { display: block; width: 100%; height: auto; margin: 0 0 2.4rem; border-radius: 4px; }
 </style>
 <picture class="page-header">
 <source media="(max-width: 599px)" srcset="{{ range $i, $c := $tall }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="100vw" width="1200" height="630">
-<img src="{{ $slimSrc }}" srcset="{{ range $i, $c := $slim }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="min(100vw, 812px)" width="2400" height="600" fetchpriority="high" alt="{{ .alt }}">
+<img src="{{ $slimSrc }}" srcset="{{ range $i, $c := $slim }}{{ if $i }}, {{ end }}{{ $c.url }} {{ $c.width }}w{{ end }}" sizes="min(100vw, 860px)" width="2400" height="600" fetchpriority="high" alt="{{ .alt }}">
 </picture>
