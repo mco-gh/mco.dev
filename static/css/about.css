@@ -33,7 +33,10 @@
 .abt-apps strong { display: block; padding: 0 1.6rem; font-size: 1.7rem; line-height: 1.4; color: var(--navy); }
 .abt-apps span { display: block; padding: .3rem 1.6rem 0; font-size: 1.4rem; line-height: 1.5; color: var(--soft); }
 
-.abt-likes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 3.2rem 4rem; margin: 4rem 0; }
+/* The interests get enough width to fit on two lines; the contact details drop below when there's no room. */
+.abt-likes { display: flex; flex-wrap: wrap; gap: 3.2rem 4rem; margin: 4rem 0; }
+.abt-likes section { flex: 2 1 21rem; }
+.abt-likes section:first-child { flex: 3 1 50rem; }
 .abt-likes p { margin-top: 1.4rem; }
 .abt-pills { display: flex; flex-wrap: wrap; gap: .8rem; }
 .abt .abt-pills { margin-top: 1.4rem; }

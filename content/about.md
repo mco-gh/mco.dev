@@ -51,9 +51,9 @@ showActions = false
 <h2>Things I'm interested in</h2>
 <ul class="abt-pills">
 <li>Productivity and study hacks</li>
-<li>Playing guitar</li>
 <li>Puzzles, chess, and bridge</li>
 <li>Books, music, theater, and films</li>
+<li>Playing guitar</li>
 </ul>
 </section>
 <section>
