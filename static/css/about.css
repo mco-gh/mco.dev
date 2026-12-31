@@ -14,27 +14,40 @@
 .abt-hero h1 { margin-bottom: 1rem; font-size: 4rem; line-height: 1.2; color: #fff; }
 .abt-hero div { font-size: 1.8rem; }
 
+.abt :is(.abt-story, .abt-facts, .abt-apps > p, .abt-likes) a { color: var(--teal); font-weight: 600; text-decoration: underline; }
+
+.abt-story { max-width: 72rem; margin: 4rem 0; font-size: 1.7rem; }
+.abt-story p { margin-top: 1.2rem; }
+
 .abt-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 2.8rem 4rem; margin: 4rem 0; }
 .abt-facts section { padding-top: 1.4rem; border-top: 3px solid var(--teal); }
 .abt-facts p { margin-top: .6rem; }
 
 .abt .abt-photo { width: 100%; border-radius: 18px; }
 
+.abt-apps { margin: 4rem 0; }
+.abt .abt-apps ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem; margin: 1.6rem 0; }
+.abt-apps li a { display: block; box-sizing: border-box; height: 100%; overflow: hidden; padding-bottom: 1.6rem; border: 1px solid #c5d3dc; border-radius: 14px; color: inherit; text-decoration: none; }
+.abt-apps li a:hover { border-color: var(--teal); background: var(--tint); }
+.abt .abt-apps img { width: 100%; margin-bottom: 1.4rem; border-bottom: 1px solid var(--line); }
+.abt-apps strong { display: block; padding: 0 1.6rem; font-size: 1.7rem; line-height: 1.4; color: var(--navy); }
+.abt-apps span { display: block; padding: .3rem 1.6rem 0; font-size: 1.4rem; line-height: 1.5; color: var(--soft); }
+
 .abt-likes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 3.2rem 4rem; margin: 4rem 0; }
+.abt-likes p { margin-top: 1.4rem; }
 .abt-pills { display: flex; flex-wrap: wrap; gap: .8rem; }
 .abt .abt-pills { margin-top: 1.4rem; }
 .abt .abt-pills li { padding: .6rem 1.5rem; border-radius: 18px; background: var(--tint); color: #1a5f75; font-size: 1.5rem; font-weight: 600; line-height: 1.5; }
 
 .abt-more { padding-top: 3.2rem; border-top: 1px solid var(--line); }
-.abt .abt-more ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; margin-top: 1.6rem; }
+.abt .abt-more ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 1.6rem; }
 .abt-more a { display: block; box-sizing: border-box; height: 100%; padding: 1.6rem 1.8rem; border: 1px solid #c5d3dc; border-radius: 14px; color: inherit; text-decoration: none; }
 .abt-more a:hover { border-color: var(--teal); background: var(--tint); }
 .abt-more strong { display: block; font-size: 1.7rem; color: var(--navy); }
 .abt-more span { display: block; font-size: 1.4rem; line-height: 1.5; color: var(--soft); }
 
-@media (max-width: 1000px) { .abt .abt-more ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 700px) { .abt :is(.abt-apps, .abt-more) ul { grid-template-columns: 1fr; } }
 @media (max-width: 600px) {
-  .abt .abt-more ul { grid-template-columns: 1fr; }
   .abt { padding: 1.6rem 1.6rem 6rem; }
   .abt-hero { flex-direction: column; gap: 2rem; padding: 2.8rem 2.2rem; text-align: center; }
   .abt-hero img { width: 16rem; }
@@ -42,5 +55,5 @@
   .abt-hero div { font-size: 1.7rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .abt-more a { transition: background-color .15s, border-color .15s; }
+  .abt-more a, .abt-apps li a { transition: background-color .15s, border-color .15s; }
 }
