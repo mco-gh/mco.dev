@@ -11,7 +11,7 @@
           <header class="abt-hero">
             <img src="/img/marc.jpg" width="480" height="471" fetchpriority="high" alt="Marc Cohen, smiling">
             <div>
-              <h1>{{ .Title }}</h1>
+              <h1 class="visually-hidden">{{ .Title }}</h1>
               {{ .RawSummary | markdownify }}
             </div>
           </header>
