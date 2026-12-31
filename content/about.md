@@ -1,6 +1,6 @@
 +++
 description = ""
-summary = "I'm a retired American software engineer based in London. My mission is building tools, apps, tutorials, and courses to make computing and data science more accessible and inclusive. I'm also an anti-Zionist Jew for a Free Palestine. 🇵🇸"
+summary = "I'm a retired American software engineer based in London. My mission is building tools, apps, tutorials, and courses to make computing and data science more accessible and inclusive. I'm an anti-Zionist Jew for a Free Palestine. 🇵🇸"
 tags = ["Personal", "Software Engineering", "Teaching"]
 title = "About Marc"
 url = "/about"
