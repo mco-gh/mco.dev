@@ -26,7 +26,7 @@ showActions = false
 </section>
 <section>
 <h2>Teaching</h2>
-<p>Instructor or guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Rutgers, Surrey, UCL, and the London School of Economics.</p>
+<p>Instructor or guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Lehman College, Rutgers, Surrey, UCL, and the London School of Economics.</p>
 </section>
 <section>
 <h2>Writing and patents</h2>
@@ -58,7 +58,7 @@ showActions = false
 </section>
 <section>
 <h2>Get in touch</h2>
-<p>I'd love to hear from you. Email me at <a href="mailto:marc@mco.dev">marc@mco.dev</a>.</p>
+<p>Email me at <a href="mailto:marc@mco.dev">marc@mco.dev</a>.</p>
 </section>
 </div>
 
