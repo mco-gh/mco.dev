@@ -16,7 +16,7 @@
 
 .abt :is(.abt-story, .abt-facts, .abt-apps > p, .abt-likes) a { color: var(--teal); font-weight: 600; text-decoration: underline; }
 
-.abt-story { max-width: 72rem; margin: 4rem 0; font-size: 1.7rem; }
+.abt-story { margin: 4rem 0; font-size: 1.7rem; }
 .abt-story p { margin-top: 1.2rem; }
 
 .abt-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 2.8rem 4rem; margin: 4rem 0; }

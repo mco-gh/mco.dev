@@ -27,7 +27,7 @@ showActions = false
 </section>
 <section>
 <h2>Teaching</h2>
-<p>Instructor or guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Surrey, UCL, and the London School of Economics.</p>
+<p>Instructor or guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Rutgers, Surrey, UCL, and the London School of Economics.</p>
 </section>
 <section>
 <h2>Writing and patents</h2>
@@ -54,7 +54,7 @@ showActions = false
 <li>Productivity and study hacks</li>
 <li>Playing guitar</li>
 <li>Puzzles, chess, and bridge</li>
-<li>Great books, music, theater, and films (especially documentaries)</li>
+<li>Great books, music, theater, and films</li>
 </ul>
 </section>
 <section>
