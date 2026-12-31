@@ -30,7 +30,7 @@ showActions = false
 </section>
 <section>
 <h2>Writing and patents</h2>
-<p>Co-author of <a href="https://www.oreilly.com/library/view/google-compute-engine/9781449361488/" target="_blank"><cite>Google Compute Engine</cite></a> (O'Reilly), and holder of three patents.</p>
+<p>Co-author of <a href="https://www.oreilly.com/library/view/google-compute-engine/9781449361488/" target="_blank"><cite>Google Compute Engine</cite></a> (O'Reilly), and holder of two US patents: <a href="https://patents.google.com/patent/US6782541B1/en" target="_blank">6,782,541</a> and <a href="https://patents.google.com/patent/US7515701B2/en" target="_blank">7,515,701</a>.</p>
 </section>
 </div>
 
@@ -53,7 +53,7 @@ showActions = false
 <li>Productivity and study hacks</li>
 <li>Playing guitar</li>
 <li>Puzzles, chess, and bridge</li>
-<li>Great books, music, theater, and films</li>
+<li>Books, music, theater, and films</li>
 </ul>
 </section>
 <section>
