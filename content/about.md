@@ -12,8 +12,7 @@ showActions = false
 
 <section class="abt-story">
 <h2>Why I build and teach</h2>
-<p>I started at <a href="/no-tie-no-problem/">Bell Labs</a> in 1982, writing system programs for IBM mainframes and, once, crashing one. Then I discovered Unix and C, and there was no going back. I loved the work so much that I often didn't want to go home.</p>
-<p>When I retired, I had to figure out what came next. The answer was to keep creating, in ways that connect me with other people. So now I build free apps, and I teach, to help take the mystery out of technology.</p>
+<p>I started at <a href="/no-tie-no-problem/">Bell Labs</a> in 1982, writing system programs for IBM mainframes and, once, crashing one. Then I discovered Unix and C, and there was no going back. I loved the work so much that I often didn't want to go home. When I retired, I had to figure out what came next. The answer was to keep creating, in ways that connect me with other people. So now I build free apps, and I teach, to help take the mystery out of technology.</p>
 </section>
 
 <div class="abt-facts">
@@ -23,7 +22,7 @@ showActions = false
 </section>
 <section>
 <h2>Education</h2>
-<p>An MEng degree in Computer Science from Cornell University and a BA in Mathematics from Rutgers University.</p>
+<p>An MEng degree in Computer Science from Cornell and a BA in Mathematics from Rutgers.</p>
 </section>
 <section>
 <h2>Teaching</h2>
