@@ -12,7 +12,7 @@ showActions = false
 
 <section class="abt-story">
 <h2>Why I build and teach</h2>
-<p>I started at <a href="/no-tie-no-problem/">Bell Labs</a> in 1982, writing system programs for IBM mainframes and, once, crashing one. Then I discovered Unix and C, and there was no going back. I loved the work so much that I often didn't want to go home. When I retired, I had to figure out what came next. The answer was to keep creating, in ways that connect me with other people. So now I build free apps, and I teach, to help take the mystery out of technology.</p>
+<p>I started at <a href="/no-tie-no-problem/">Bell Labs</a> in 1982, writing system programs for IBM mainframes and, once, crashing one. Then I discovered Unix and C, and there was no going back. I loved the work so much that I often didn't want to go home. In 2011, I joined Google, where I became a Developer Advocate, teaching and writing about cloud computing. When I retired, I had to figure out what came next. The answer was to keep creating, in ways that connect me with other people. So now I build free apps, and I teach, to help take the mystery out of technology.</p>
 </section>
 
 <div class="abt-facts">
@@ -26,7 +26,7 @@ showActions = false
 </section>
 <section>
 <h2>Teaching</h2>
-<p>Instructor or guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Lehman College, Rutgers, Surrey, UCL, and the London School of Economics.</p>
+<p>Guest lecturer at universities in the US and UK, including Edinburgh, Exeter, Lehman College, Rutgers, Surrey, UCL, and the London School of Economics.</p>
 </section>
 <section>
 <h2>Writing and patents</h2>
